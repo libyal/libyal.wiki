@@ -4,7 +4,7 @@ This is an overview of the projects, check the project sites themselves for more
 Several libraries for cross-platform C functions:
 * [libcdata](https://code.google.com/p/libcdata/); generic data functions
 * [libcdatetime](https://code.google.com/p/libcdatetime/); date and time functions
-* [libcerror](https://code.google.com/p/libcerror/); error functions
+* [libcerror](https://github.com/libyal/libcerror/); error functions
 * [libclocale](https://code.google.com/p/libclocale/); locale functions
 * [libcnotify](https://code.google.com/p/libcnotify/); notification functions
 * [libcfile](https://code.google.com/p/libcfile/); file functions
