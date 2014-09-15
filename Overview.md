@@ -32,7 +32,7 @@ Several libraries for different types of file format data:
 
 [libhmac](https://code.google.com/p/libhmac/); Hash-based Message Authentication Codes (HMAC)
 
-[libuna](https://code.google.com/p/libuna/); Unicode and ASCII (byte string) conversions
+[libuna](https://github.com/libyal/libuna/wiki/); Unicode and ASCII (byte string) conversions
 
 # File formats
 Several libraries for different types of file formats:
