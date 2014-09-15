@@ -15,7 +15,7 @@ python msvscpp-convert.py --to 2010 msvscpp\solution.sln
 
 This will create a sub directory vs2010 that contains the Visual Studio 2010 solution and project files.
 
-## Generating Visual Studio 2008 files form source
+## Generating Visual Studio 2008 files from source
 ```
 python msvscpp-convert.py --to 2008 .
 ```
