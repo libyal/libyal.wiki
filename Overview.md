@@ -7,7 +7,7 @@ Several libraries for cross-platform C functions:
 * [libcerror](https://github.com/libyal/libcerror/wiki/); error functions
 * [libclocale](https://github.com/libyal/libclocale/wiki/); locale functions
 * [libcnotify](https://github.com/libyal/libcnotify/wiki/); notification functions
-* [libcfile](https://code.google.com/p/libcfile/); file functions
+* [libcfile](https://github.com/libyal/libcfile/wiki/); file functions
 * [libcpath](https://code.google.com/p/libcpath/); path functions
 * [libcsplit](https://code.google.com/p/libcsplit/); split string functions
 * [libcthreads](https://github.com/libyal/libcthreads/wiki/); threads functions
