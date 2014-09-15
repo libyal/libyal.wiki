@@ -1,1 +1,115 @@
-**TODO**
+This is an overview of the projects, check the project sites themselves for more information about the status of the projects.
+
+# Cross-platform functionality
+Several libraries for cross-platform C functions:
+* [libcdata](https://code.google.com/p/libcdata/); generic data functions
+* [libcdatetime](https://code.google.com/p/libcdatetime/); date and time functions
+* [libcerror](https://code.google.com/p/libcerror/); error functions
+* [libclocale](https://code.google.com/p/libclocale/); locale functions
+* [libcnotify](https://code.google.com/p/libcnotify/); notification functions
+* [libcfile](https://code.google.com/p/libcfile/); file functions
+* [libcpath](https://code.google.com/p/libcpath/); path functions
+* [libcsplit](https://code.google.com/p/libcsplit/); split string functions
+* [libcthreads](https://code.google.com/p/libcthreads/); threads functions
+
+# Data formats
+Several libraries for different types of file format data:
+* [libfcache](https://code.google.com/p/libfcache/); generic file data cache functions
+* [libfdata](https://code.google.com/p/libfdata/); generic file data functions
+* [libfdatetime](https://code.google.com/p/libfdatetime/); for date and time data types
+* [libfguid](https://code.google.com/p/libfguid/); for GUID/UUID data types
+* [libfmapi](https://code.google.com/p/libfmapi/); for MAPI data types
+* [libfole](https://code.google.com/p/libfole/); for OLE data types
+* [libfvalue](https://code.google.com/p/libfvalue/); generic file value functions
+* [libfwevt](https://code.google.com/p/libfwevt/); for Windows XML Event Log (EVTX) data types
+* [libfwnt](https://code.google.com/p/libfwnt/); for Windows NT data types
+* [libfwsi](https://code.google.com/p/libfwsi/); for Windows Shell Item data types
+* [libfwps](https://code.google.com/p/libfwps/); for Windows Property Store data types
+
+**Note that some of these are not a stand-alone library yet.**
+
+[libcaes](https://code.google.com/p/libcaes/); AES encryption functions
+
+[libhmac](https://code.google.com/p/libhmac/); Hash-based Message Authentication Codes (HMAC)
+
+[libuna](https://code.google.com/p/libuna/); Unicode and ASCII (byte string) conversions
+
+# File formats
+Several libraries for different types of file formats:
+* [libagdb](https://code.google.com/p/libagdb/); Windows SuperFetch database format
+  * at the moment documentation only
+* [libcreg](https://code.google.com/p/libcreg/); Windows 9x/Me Registry File (CREG) format
+  * at the moment documentation only
+* [libesedb](https://code.google.com/p/libesedb/); Extensible Storage Engine (ESE) Database File (EDB) format
+* [libevt](https://code.google.com/p/libevt/); Windows Event Log (EVT) format
+* [libevtx](https://code.google.com/p/libevtx/); Windows XML Event Log (EVTX) format
+* [libexe](https://code.google.com/p/libexe/); PE/COFF Executable (EXE) format
+* [liblnk](https://code.google.com/p/liblnk/); Windows Shortcut File (LNK) format
+* [libmdmp](https://code.google.com/p/libmdmp/); Windows Minidump (MDPM) format
+  * at the moment documentation only
+* [libmsiecf](https://code.google.com/p/libmsiecf/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
+* [libnk2](https://code.google.com/p/libnk2/); Microsoft Outlook Nickfile (NK2) format
+* [libnsfdb](https://code.google.com/p/libnsfdb/); Notes Storage Facility (NSF) database file format
+* [libolecf](https://code.google.com/p/libolecf/); OLE 2 Compound File (OLECF) format
+* [libpff](https://code.google.com/p/libpff/); Personal Folder File (PFF) format
+* [libregf](https://code.google.com/p/libregf/); Windows NT Registry File (REGF) format
+* [libscca](https://code.google.com/p/libscca/); Windows Prefetch File (SCCA) format
+  * at the moment documentation only
+* [libwrc](https://code.google.com/p/libwrc/); Windows Resource Compiler (WRC) format
+* [libwtcdb](https://code.google.com/p/libwtcdb/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
+  * at the moment documentation only
+
+# File systems
+Several libraries for different types of file systems.
+* [libfsclfs](https://code.google.com/p/libfsclfs/); Common Log File System (CLFS) format
+* [libfshfs](https://code.google.com/p/libfshfs/); Hierarchical File System (HFS) format
+  * at the moment documentation only
+* [libfsntfs](https://code.google.com/p/libfsntfs/); New Technology File System (NTFS) format
+  * at the moment documentation only
+* [libfsrefs](https://code.google.com/p/libfsrefs/); Resilient File System (ReFS) format
+  * at the moment documentation only
+
+# Volume (system) formats
+[libbde](https://code.google.com/p/libbde/); BitLocker drive encryption (BDE)
+
+[libfvde](https://code.google.com/p/libfvde/); FileVault drive encryption (FVDE)
+
+[libluksde](https://code.google.com/p/libluksde/); LUKS Disk Encryption
+* at the moment documentation only
+
+[libvslvm](https://code.google.com/p/libvslvm/); Linux Logical Volume Manager (LVM) volume system format
+* at the moment documentation only
+
+[libvshadow](https://code.google.com/p/libvshadow/); Volume Shadow Snapshot (VSS) format
+
+[libvslibs](https://code.google.com/p/libvslibs/); several libraries for different types of volume systems.
+* at the moment documentation only
+
+# Image formats
+Several libraries for accessing different types of storage media:
+* [libodraw](https://code.google.com/p/libodraw/); optical disc (split) RAW image format (bin/cue, iso/cue)
+* [libsmdev](https://code.google.com/p/libsmdev/); storage media devices
+* [libsmraw](https://code.google.com/p/libsmraw/); (split) RAW image format
+
+[libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
+
+[libqcow](https://code.google.com/p/libqcow/); QEMU Copy-On-Write (QCOW) image format
+
+[libvhdi](https://code.google.com/p/libvhdi/); Virtual Hard Disk (VHD) image format
+
+[libvmdk](https://code.google.com/p/libvmdk/); VMware Virtual Disk (VMDK) format
+
+# Other
+
+[libbfio](https://code.google.com/p/libbfio/); basic file input/output abstraction
+
+[libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
+
+# Not libraries
+[ReviveIt (revit)](https://code.google.com/p/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
+
+[esedb-kb](https://code.google.com/p/esedb-kb/); Extensible Storage Engine (ESE) Database File Knowledge Base
+
+[winevt-kb](https://code.google.com/p/winevt-kb/); Windows Event Log Knowledge Base
+
+[winreg-kb](https://code.google.com/p/winreg-kb/); Windows Registry Knowledge Base
