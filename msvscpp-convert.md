@@ -5,7 +5,7 @@ msvscpp-convert is a Python script to create Microsoft Visual Studio solution an
 
 # Getting the script
 ```
-git clone https://code.google.com/p/libyal/
+git clone https://github.com/libyal/libyal.git
 ```
 
 ## Generating Visual Studio 2010 files from 2008 files
