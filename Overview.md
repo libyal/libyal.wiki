@@ -1,4 +1,4 @@
-This is an overview of the projects, check the project sites themselves for more information about the status of the projects.
+This is an overview of the libyal projects, check the project sites themselves for more information about the status of the individual projects.
 
 # Cross-platform functionality
 Several libraries for cross-platform C functions:
