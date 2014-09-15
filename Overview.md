@@ -2,7 +2,7 @@ This is an overview of the projects, check the project sites themselves for more
 
 # Cross-platform functionality
 Several libraries for cross-platform C functions:
-* [libcdata](https://code.google.com/p/libcdata/); generic data functions
+* [libcdata](https://github.com/libyal/libcdata/); generic data functions
 * [libcdatetime](https://code.google.com/p/libcdatetime/); date and time functions
 * [libcerror](https://github.com/libyal/libcerror/); error functions
 * [libclocale](https://code.google.com/p/libclocale/); locale functions
@@ -10,7 +10,7 @@ Several libraries for cross-platform C functions:
 * [libcfile](https://code.google.com/p/libcfile/); file functions
 * [libcpath](https://code.google.com/p/libcpath/); path functions
 * [libcsplit](https://code.google.com/p/libcsplit/); split string functions
-* [libcthreads](https://code.google.com/p/libcthreads/); threads functions
+* [libcthreads](https://github.com/libyal/libcthreads/); threads functions
 
 # Data formats
 Several libraries for different types of file format data:
