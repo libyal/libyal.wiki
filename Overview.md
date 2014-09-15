@@ -2,15 +2,15 @@ This is an overview of the libyal projects, check the project sites themselves f
 
 # Cross-platform functionality
 Several libraries for cross-platform C functions:
-* [libcdata](https://github.com/libyal/libcdata/wiki); generic data functions
-* [libcdatetime](https://github.com/libyal/libcdatetime/wiki); date and time functions
-* [libcerror](https://github.com/libyal/libcerror/wiki); error functions
-* [libclocale](https://github.com/libyal/libclocale/wiki); locale functions
-* [libcnotify](https://code.google.com/p/libcnotify/); notification functions
+* [libcdata](https://github.com/libyal/libcdata/wiki/); generic data functions
+* [libcdatetime](https://github.com/libyal/libcdatetime/wiki/); date and time functions
+* [libcerror](https://github.com/libyal/libcerror/wiki/); error functions
+* [libclocale](https://github.com/libyal/libclocale/wiki/); locale functions
+* [libcnotify](https://github.com/libyal/libcnotify/wiki/); notification functions
 * [libcfile](https://code.google.com/p/libcfile/); file functions
 * [libcpath](https://code.google.com/p/libcpath/); path functions
 * [libcsplit](https://code.google.com/p/libcsplit/); split string functions
-* [libcthreads](https://github.com/libyal/libcthreads/wiki); threads functions
+* [libcthreads](https://github.com/libyal/libcthreads/wiki/); threads functions
 
 # Data formats
 Several libraries for different types of file format data:
