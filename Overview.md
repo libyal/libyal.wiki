@@ -81,7 +81,7 @@ Several libraries for different types of file systems.
 # Image formats
 * [libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
 * [libodraw](https://code.google.com/p/libodraw/); optical disc (split) RAW image format (bin/cue, iso/cue)
-* [libqcow](https://code.google.com/p/libqcow/); QEMU Copy-On-Write (QCOW) image format
+* [libqcow](https://github.com/libyal/libqcow/wiki/); QEMU Copy-On-Write (QCOW) image format
 * [libsmdev](https://code.google.com/p/libsmdev/); storage media devices
 * [libsmraw](https://code.google.com/p/libsmraw/); (split) RAW image format
 * [libvhdi](https://code.google.com/p/libvhdi/); Virtual Hard Disk (VHD) image format
