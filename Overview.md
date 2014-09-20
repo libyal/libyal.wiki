@@ -28,7 +28,7 @@ Several libraries for different types of file format data:
 
 **Note that some of these are not a stand-alone library yet.**
 
-[libcaes](https://code.google.com/p/libcaes/); AES encryption functions
+[libcaes](https://github.com/libyal/libcaes/wiki/); AES encryption functions
 
 [libhmac](https://code.google.com/p/libhmac/); Hash-based Message Authentication Codes (HMAC)
 
