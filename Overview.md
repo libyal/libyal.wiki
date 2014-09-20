@@ -68,20 +68,15 @@ Several libraries for different types of file systems.
   * at the moment documentation only
 
 # Volume (system) formats
-[libbde](https://code.google.com/p/libbde/); BitLocker drive encryption (BDE)
-
-[libfvde](https://code.google.com/p/libfvde/); FileVault drive encryption (FVDE)
-
-[libluksde](https://code.google.com/p/libluksde/); LUKS Disk Encryption
-* at the moment documentation only
-
-[libvslvm](https://code.google.com/p/libvslvm/); Linux Logical Volume Manager (LVM) volume system format
-* at the moment documentation only
-
-[libvshadow](https://code.google.com/p/libvshadow/); Volume Shadow Snapshot (VSS) format
-
-[libvslibs](https://code.google.com/p/libvslibs/); several libraries for different types of volume systems.
-* at the moment documentation only
+* [libbde](https://code.google.com/p/libbde/); BitLocker drive encryption (BDE)
+* [libfvde](https://code.google.com/p/libfvde/); FileVault drive encryption (FVDE)
+* [libluksde](https://code.google.com/p/libluksde/); LUKS Disk Encryption
+  * at the moment documentation only
+* [libvslvm](https://code.google.com/p/libvslvm/); Linux Logical Volume Manager (LVM) volume system format
+  * at the moment documentation only
+* [libvshadow](https://code.google.com/p/libvshadow/); Volume Shadow Snapshot (VSS) format
+* [libvslibs](https://code.google.com/p/libvslibs/); several libraries for different types of volume systems.
+  * at the moment documentation only
 
 # Image formats
 Several libraries for accessing different types of storage media:
