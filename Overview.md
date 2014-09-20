@@ -79,7 +79,6 @@ Several libraries for different types of file systems.
   * at the moment documentation only
 
 # Image formats
-Several libraries for accessing different types of storage media:
 * [libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
 * [libodraw](https://code.google.com/p/libodraw/); optical disc (split) RAW image format (bin/cue, iso/cue)
 * [libqcow](https://code.google.com/p/libqcow/); QEMU Copy-On-Write (QCOW) image format
