@@ -28,11 +28,9 @@ Several libraries for different types of file format data:
 
 **Note that some of these are not a stand-alone library yet.**
 
-[libcaes](https://github.com/libyal/libcaes/wiki/); AES encryption functions
-
-[libhmac](https://code.google.com/p/libhmac/); Hash-based Message Authentication Codes (HMAC)
-
-[libuna](https://github.com/libyal/libuna/wiki/); Unicode and ASCII (byte string) conversions
+* [libcaes](https://github.com/libyal/libcaes/wiki/); AES encryption functions
+* [libhmac](https://github.com/libyal/libhmac/wiki/); Hash-based Message Authentication Codes (HMAC)
+* [libuna](https://github.com/libyal/libuna/wiki/); Unicode and ASCII (byte string) conversions
 
 # File formats
 Several libraries for different types of file formats:
