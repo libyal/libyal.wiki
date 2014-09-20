@@ -16,8 +16,8 @@ Several libraries for cross-platform C functions:
 Several libraries for different types of file format data:
 * [libfcache](https://github.com/libyal/libfcache/wiki/); generic file data cache functions
 * [libfdata](https://github.com/libyal/libfdata/wiki/); generic file data functions
-* [libfdatetime](https://code.google.com/p/libfdatetime/); for date and time data types
-* [libfguid](https://code.google.com/p/libfguid/); for GUID/UUID data types
+* [libfdatetime](https://github.com/libyal/libfdatetime/wiki/); for date and time data types
+* [libfguid](https://github.com/libyal/libfguid/wiki/); for GUID/UUID data types
 * [libfmapi](https://code.google.com/p/libfmapi/); for MAPI data types
 * [libfole](https://code.google.com/p/libfole/); for OLE data types
 * [libfvalue](https://code.google.com/p/libfvalue/); generic file value functions
