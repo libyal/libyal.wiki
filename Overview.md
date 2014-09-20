@@ -19,9 +19,12 @@ Several libraries for different types of file format data:
 * [libfdatetime](https://github.com/libyal/libfdatetime/wiki/); for date and time data types
 * [libfguid](https://github.com/libyal/libfguid/wiki/); for GUID/UUID data types
 * [libfmapi](https://code.google.com/p/libfmapi/); for MAPI data types
+  * not a stand-alone library yet
 * [libfole](https://github.com/libyal/libfole/wiki/); for OLE data types
 * [libfvalue](https://code.google.com/p/libfvalue/); generic file value functions
+  * not a stand-alone library yet
 * [libfwevt](https://code.google.com/p/libfwevt/); for Windows XML Event Log (EVTX) data types
+  * not a stand-alone library yet
 * [libfwnt](https://code.google.com/p/libfwnt/); for Windows NT data types
 * [libfwsi](https://code.google.com/p/libfwsi/); for Windows Shell Item data types
 * [libfwps](https://code.google.com/p/libfwps/); for Windows Property Store data types
