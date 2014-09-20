@@ -80,29 +80,22 @@ Several libraries for different types of file systems.
 
 # Image formats
 Several libraries for accessing different types of storage media:
+* [libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
 * [libodraw](https://code.google.com/p/libodraw/); optical disc (split) RAW image format (bin/cue, iso/cue)
+* [libqcow](https://code.google.com/p/libqcow/); QEMU Copy-On-Write (QCOW) image format
 * [libsmdev](https://code.google.com/p/libsmdev/); storage media devices
 * [libsmraw](https://code.google.com/p/libsmraw/); (split) RAW image format
-
-[libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
-
-[libqcow](https://code.google.com/p/libqcow/); QEMU Copy-On-Write (QCOW) image format
-
-[libvhdi](https://code.google.com/p/libvhdi/); Virtual Hard Disk (VHD) image format
-
-[libvmdk](https://code.google.com/p/libvmdk/); VMware Virtual Disk (VMDK) format
+* [libvhdi](https://code.google.com/p/libvhdi/); Virtual Hard Disk (VHD) image format
+* [libvmdk](https://code.google.com/p/libvmdk/); VMware Virtual Disk (VMDK) format
 
 # Other
-
-[libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
-
-[libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
+* [libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
+* [libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
 
 # Not libraries
-[ReviveIt (revit)](https://code.google.com/p/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
+* [ReviveIt (revit)](https://code.google.com/p/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
 
-[esedb-kb](https://code.google.com/p/esedb-kb/); Extensible Storage Engine (ESE) Database File Knowledge Base
-
-[winevt-kb](https://code.google.com/p/winevt-kb/); Windows Event Log Knowledge Base
-
-[winreg-kb](https://code.google.com/p/winreg-kb/); Windows Registry Knowledge Base
+## Knowledge base
+* [esedb-kb](https://code.google.com/p/esedb-kb/); Extensible Storage Engine (ESE) Database File Knowledge Base
+* [winevt-kb](https://code.google.com/p/winevt-kb/); Windows Event Log Knowledge Base
+* [winreg-kb](https://code.google.com/p/winreg-kb/); Windows Registry Knowledge Base
