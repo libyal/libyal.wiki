@@ -101,7 +101,7 @@ Several libraries for accessing different types of storage media:
 
 # Other
 
-[libbfio](https://code.google.com/p/libbfio/); basic file input/output abstraction
+[libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
 
 [libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
 
