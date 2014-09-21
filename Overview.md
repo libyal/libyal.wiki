@@ -25,7 +25,7 @@ Several libraries for different types of file format data:
   * not a stand-alone library yet
 * [libfwevt](https://code.google.com/p/libfwevt/); for Windows XML Event Log (EVTX) data types
   * not a stand-alone library yet
-* [libfwnt](https://code.google.com/p/libfwnt/); for Windows NT data types
+* [libfwnt](https://github.com/libyal/libfwnt/wiki/); for Windows NT data types
 * [libfwsi](https://github.com/libyal/libfwsi/wiki/); for Windows Shell Item data types
 * [libfwps](https://github.com/libyal/libfwps/wiki/); for Windows Property Store data types
 
