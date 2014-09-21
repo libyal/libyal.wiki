@@ -45,7 +45,7 @@ Several libraries for different types of file formats:
 * [libevt](https://code.google.com/p/libevt/); Windows Event Log (EVT) format
 * [libevtx](https://code.google.com/p/libevtx/); Windows XML Event Log (EVTX) format
 * [libexe](https://code.google.com/p/libexe/); PE/COFF Executable (EXE) format
-* [liblnk](https://code.google.com/p/liblnk/); Windows Shortcut File (LNK) format
+* [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
 * [libmdmp](https://code.google.com/p/libmdmp/); Windows Minidump (MDPM) format
   * at the moment documentation only
 * [libmsiecf](https://code.google.com/p/libmsiecf/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
