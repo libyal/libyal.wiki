@@ -18,8 +18,7 @@ Several libraries for different types of file format data:
 * [libfdata](https://github.com/libyal/libfdata/wiki/); generic file data functions
 * [libfdatetime](https://github.com/libyal/libfdatetime/wiki/); for date and time data types
 * [libfguid](https://github.com/libyal/libfguid/wiki/); for GUID/UUID data types
-* [libfmapi](https://code.google.com/p/libfmapi/); for MAPI data types
-  * not a stand-alone library yet
+* [libfmapi](https://github.com/libyal/libfmapi/wiki/); for MAPI data types
 * [libfole](https://github.com/libyal/libfole/wiki/); for OLE data types
 * [libfvalue](https://code.google.com/p/libfvalue/); generic file value functions
   * not a stand-alone library yet
