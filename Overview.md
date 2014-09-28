@@ -66,6 +66,7 @@ Several libraries for different types of file systems.
   * at the moment documentation only
 
 # Volume (system) formats
+Several libraries for different types of volume (system) formats:
 * [libbde](https://github.com/libyal/libbde/wiki/); BitLocker drive encryption (BDE)
 * [libfvde](https://code.google.com/p/libfvde/); FileVault drive encryption (FVDE)
 * [libluksde](https://code.google.com/p/libluksde/); LUKS Disk Encryption
@@ -76,7 +77,8 @@ Several libraries for different types of file systems.
 * [libvslibs](https://code.google.com/p/libvslibs/); several libraries for different types of volume systems.
   * at the moment documentation only
 
-# Image formats
+# Storage media image formats
+Several libraries for different types of storage media image formats:
 * [libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
 * [libodraw](https://code.google.com/p/libodraw/); optical disc (split) RAW image format (bin/cue, iso/cue)
 * [libqcow](https://github.com/libyal/libqcow/wiki/); QEMU Copy-On-Write (QCOW) image format
@@ -86,6 +88,7 @@ Several libraries for different types of file systems.
 * [libvmdk](https://code.google.com/p/libvmdk/); VMware Virtual Disk (VMDK) format
 
 # Other
+Other libraries:
 * [libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
 * [libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
 
