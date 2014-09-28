@@ -37,9 +37,9 @@ Several libraries for different types of file formats:
 * [libcreg](https://code.google.com/p/libcreg/); Windows 9x/Me Registry File (CREG) format
   * at the moment documentation only
 * [libesedb](https://code.google.com/p/libesedb/); Extensible Storage Engine (ESE) Database File (EDB) format
-* [libevt](https://code.google.com/p/libevt/); Windows Event Log (EVT) format
+* [libevt](https://github.com/libyal/libevt/wiki/); Windows Event Log (EVT) format
 * [libevtx](https://code.google.com/p/libevtx/); Windows XML Event Log (EVTX) format
-* [libexe](https://code.google.com/p/libexe/); PE/COFF Executable (EXE) format
+* [libexe](https://github.com/libyal/libexe/wiki/); PE/COFF Executable (EXE) format
 * [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
 * [libmdmp](https://code.google.com/p/libmdmp/); Windows Minidump (MDPM) format
   * at the moment documentation only
@@ -51,7 +51,7 @@ Several libraries for different types of file formats:
 * [libregf](https://code.google.com/p/libregf/); Windows NT Registry File (REGF) format
 * [libscca](https://code.google.com/p/libscca/); Windows Prefetch File (SCCA) format
   * at the moment documentation only
-* [libwrc](https://code.google.com/p/libwrc/); Windows Resource Compiler (WRC) format
+* [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
 * [libwtcdb](https://code.google.com/p/libwtcdb/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
   * at the moment documentation only
 
