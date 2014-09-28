@@ -93,7 +93,7 @@ Other libraries:
 * [libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
 
 # Not libraries
-* [ReviveIt (revit)]((https://github.com/libyal/reviveit/wiki/); proof of concept file carver that uses the concept of Smart Carving.
+* [ReviveIt (revit)](https://github.com/libyal/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
 
 ## Knowledge base
 * [esedb-kb](https://code.google.com/p/esedb-kb/); Extensible Storage Engine (ESE) Database File Knowledge Base
