@@ -14,23 +14,19 @@ Several libraries for cross-platform C functions:
 
 # Data formats
 Several libraries for different types of file format data:
+* [libcaes](https://github.com/libyal/libcaes/wiki/); AES encryption functions
 * [libfcache](https://github.com/libyal/libfcache/wiki/); generic file data cache functions
 * [libfdata](https://github.com/libyal/libfdata/wiki/); generic file data functions
 * [libfdatetime](https://github.com/libyal/libfdatetime/wiki/); for date and time data types
 * [libfguid](https://github.com/libyal/libfguid/wiki/); for GUID/UUID data types
 * [libfmapi](https://github.com/libyal/libfmapi/wiki/); for MAPI data types
 * [libfole](https://github.com/libyal/libfole/wiki/); for OLE data types
-* [libfvalue](https://code.google.com/p/libfvalue/); generic file value functions
-  * not a stand-alone library yet
+* [libfvalue](https://github.com/libyal/libfvalue/wiki/); generic file value functions
 * [libfwevt](https://code.google.com/p/libfwevt/); for Windows XML Event Log (EVTX) data types
   * not a stand-alone library yet
 * [libfwnt](https://github.com/libyal/libfwnt/wiki/); for Windows NT data types
 * [libfwsi](https://github.com/libyal/libfwsi/wiki/); for Windows Shell Item data types
 * [libfwps](https://github.com/libyal/libfwps/wiki/); for Windows Property Store data types
-
-**Note that some of these are not a stand-alone library yet.**
-
-* [libcaes](https://github.com/libyal/libcaes/wiki/); AES encryption functions
 * [libhmac](https://github.com/libyal/libhmac/wiki/); Hash-based Message Authentication Codes (HMAC)
 * [libuna](https://github.com/libyal/libuna/wiki/); Unicode and ASCII (byte string) conversions
 
