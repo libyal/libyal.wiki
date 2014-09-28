@@ -22,8 +22,7 @@ Several libraries for different types of file format data:
 * [libfmapi](https://github.com/libyal/libfmapi/wiki/); for MAPI data types
 * [libfole](https://github.com/libyal/libfole/wiki/); for OLE data types
 * [libfvalue](https://github.com/libyal/libfvalue/wiki/); generic file value functions
-* [libfwevt](https://code.google.com/p/libfwevt/); for Windows XML Event Log (EVTX) data types
-  * not a stand-alone library yet
+* [libfwevt](https://github.com/libyal/libfwevt/wiki/); for Windows XML Event Log (EVTX) data types
 * [libfwnt](https://github.com/libyal/libfwnt/wiki/); for Windows NT data types
 * [libfwsi](https://github.com/libyal/libfwsi/wiki/); for Windows Shell Item data types
 * [libfwps](https://github.com/libyal/libfwps/wiki/); for Windows Property Store data types
