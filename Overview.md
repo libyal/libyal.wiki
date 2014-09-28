@@ -4,6 +4,7 @@ This is an overview of the libyal projects, check the project sites themselves f
 Several libraries for cross-platform C functions:
 * [libcdata](https://github.com/libyal/libcdata/wiki/); generic data functions
 * [libcdatetime](https://github.com/libyal/libcdatetime/wiki/); date and time functions
+* [libcdirectory](https://github.com/libyal/libcdirectory/wiki/); directory functions
 * [libcerror](https://github.com/libyal/libcerror/wiki/); error functions
 * [libclocale](https://github.com/libyal/libclocale/wiki/); locale functions
 * [libcnotify](https://github.com/libyal/libcnotify/wiki/); notification functions
