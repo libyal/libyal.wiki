@@ -71,7 +71,7 @@ Several libraries for different types of file systems.
   * at the moment documentation only
 
 # Volume (system) formats
-* [libbde](https://code.google.com/p/libbde/); BitLocker drive encryption (BDE)
+* [libbde](https://github.com/libyal/libbde/wiki/); BitLocker drive encryption (BDE)
 * [libfvde](https://code.google.com/p/libfvde/); FileVault drive encryption (FVDE)
 * [libluksde](https://code.google.com/p/libluksde/); LUKS Disk Encryption
   * at the moment documentation only
@@ -99,5 +99,5 @@ Several libraries for different types of file systems.
 
 ## Knowledge base
 * [esedb-kb](https://code.google.com/p/esedb-kb/); Extensible Storage Engine (ESE) Database File Knowledge Base
-* [winevt-kb](https://code.google.com/p/winevt-kb/); Windows Event Log Knowledge Base
-* [winreg-kb](https://code.google.com/p/winreg-kb/); Windows Registry Knowledge Base
+* [winevt-kb](https://github.com/libyal/winevt-kb/wiki/); Windows Event Log Knowledge Base
+* [winreg-kb](https://github.com/libyal/winreg-kb/wiki/); Windows Registry Knowledge Base
