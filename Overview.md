@@ -38,7 +38,7 @@ Several libraries for different types of file formats:
   * at the moment documentation only
 * [libesedb](https://code.google.com/p/libesedb/); Extensible Storage Engine (ESE) Database File (EDB) format
 * [libevt](https://github.com/libyal/libevt/wiki/); Windows Event Log (EVT) format
-* [libevtx](https://code.google.com/p/libevtx/); Windows XML Event Log (EVTX) format
+* [libevtx](https://github.com/libyal/libevtx/wiki/); Windows XML Event Log (EVTX) format
 * [libexe](https://github.com/libyal/libexe/wiki/); PE/COFF Executable (EXE) format
 * [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
 * [libmdmp](https://code.google.com/p/libmdmp/); Windows Minidump (MDPM) format
