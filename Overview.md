@@ -82,7 +82,7 @@ Several libraries for different types of storage media image formats:
 * [libqcow](https://github.com/libyal/libqcow/wiki/); QEMU Copy-On-Write (QCOW) image format
 * [libsmdev](https://github.com/libyal/libsmdev/wiki/); storage media devices
 * [libsmraw](https://code.google.com/p/libsmraw/); (split) RAW image format
-* [libvhdi](https://code.google.com/p/libvhdi/); Virtual Hard Disk (VHD) image format
+* [libvhdi](https://github.com/libyal/libvhdi/wiki/); Virtual Hard Disk (VHD) image format
 * [libvmdk](https://github.com/libyal/libvmdk/wiki/); VMware Virtual Disk (VMDK) format
 
 # Other
