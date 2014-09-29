@@ -74,8 +74,6 @@ Several libraries for different types of volume (system) formats:
 * [libvslvm](https://code.google.com/p/libvslvm/); Linux Logical Volume Manager (LVM) volume system format
   * at the moment documentation only
 * [libvshadow](https://github.com/libyal/libvshadow/wiki/); Volume Shadow Snapshot (VSS) format
-* [libvslibs](https://code.google.com/p/libvslibs/); several libraries for different types of volume systems.
-  * at the moment documentation only
 
 # Storage media image formats
 Several libraries for different types of storage media image formats:
