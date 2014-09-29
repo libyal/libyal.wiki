@@ -83,7 +83,7 @@ Several libraries for different types of storage media image formats:
 * [libsmdev](https://github.com/libyal/libsmdev/wiki/); storage media devices
 * [libsmraw](https://code.google.com/p/libsmraw/); (split) RAW image format
 * [libvhdi](https://code.google.com/p/libvhdi/); Virtual Hard Disk (VHD) image format
-* [libvmdk](https://code.google.com/p/libvmdk/); VMware Virtual Disk (VMDK) format
+* [libvmdk](https://github.com/libyal/libvmdk/wiki/); VMware Virtual Disk (VMDK) format
 
 # Other
 Other libraries:
