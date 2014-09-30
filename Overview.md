@@ -46,7 +46,7 @@ Several libraries for different types of file formats:
 * [libmsiecf](https://code.google.com/p/libmsiecf/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
 * [libnk2](https://code.google.com/p/libnk2/); Microsoft Outlook Nickfile (NK2) format
 * [libnsfdb](https://code.google.com/p/libnsfdb/); Notes Storage Facility (NSF) database file format
-* [libolecf](https://code.google.com/p/libolecf/); OLE 2 Compound File (OLECF) format
+* [libolecf](https://github.com/libyal/libolecf/wiki/); OLE 2 Compound File (OLECF) format
 * [libpff](https://code.google.com/p/libpff/); Personal Folder File (PFF) format
 * [libregf](https://github.com/libyal/libregf/wiki/); Windows NT Registry File (REGF) format
 * [libscca](https://code.google.com/p/libscca/); Windows Prefetch File (SCCA) format
