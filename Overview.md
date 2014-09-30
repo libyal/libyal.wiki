@@ -43,7 +43,7 @@ Several libraries for different types of file formats:
 * [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
 * [libmdmp](https://code.google.com/p/libmdmp/); Windows Minidump (MDPM) format
   * at the moment documentation only
-* [libmsiecf](https://code.google.com/p/libmsiecf/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
+* [libmsiecf](https://github.com/libyal/libmsiecf/wiki/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
 * [libnk2](https://code.google.com/p/libnk2/); Microsoft Outlook Nickfile (NK2) format
 * [libnsfdb](https://code.google.com/p/libnsfdb/); Notes Storage Facility (NSF) database file format
 * [libolecf](https://github.com/libyal/libolecf/wiki/); OLE 2 Compound File (OLECF) format
