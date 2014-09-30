@@ -81,7 +81,7 @@ Several libraries for different types of storage media image formats:
 * [libodraw](https://code.google.com/p/libodraw/); optical disc (split) RAW image format (bin/cue, iso/cue)
 * [libqcow](https://github.com/libyal/libqcow/wiki/); QEMU Copy-On-Write (QCOW) image format
 * [libsmdev](https://github.com/libyal/libsmdev/wiki/); storage media devices
-* [libsmraw](https://code.google.com/p/libsmraw/); (split) RAW image format
+* [libsmraw](https://github.com/libyal/libsmraw/wiki/); (split) RAW image format
 * [libvhdi](https://github.com/libyal/libvhdi/wiki/); Virtual Hard Disk (VHD) image format
 * [libvmdk](https://github.com/libyal/libvmdk/wiki/); VMware Virtual Disk (VMDK) format
 
