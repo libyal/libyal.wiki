@@ -11,6 +11,7 @@ Several libraries for cross-platform C functions:
 * [libcfile](https://github.com/libyal/libcfile/wiki/); file functions
 * [libcpath](https://github.com/libyal/libcpath/wiki/); path functions
 * [libcsplit](https://github.com/libyal/libcsplit/wiki/); split string functions
+* [libcstring](https://github.com/libyal/libcstring/wiki/); string functions
 * [libcthreads](https://github.com/libyal/libcthreads/wiki/); threads functions
 
 # Data formats
