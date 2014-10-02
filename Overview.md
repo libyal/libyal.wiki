@@ -94,6 +94,6 @@ Other libraries:
 * [ReviveIt (revit)](https://github.com/libyal/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
 
 ## Knowledge base
-* [esedb-kb](https://code.google.com/p/esedb-kb/); Extensible Storage Engine (ESE) Database File Knowledge Base
+* [esedb-kb](https://github.com/libyal/esedb-kb/wiki/); Extensible Storage Engine (ESE) Database File Knowledge Base
 * [winevt-kb](https://github.com/libyal/winevt-kb/wiki/); Windows Event Log Knowledge Base
 * [winreg-kb](https://github.com/libyal/winreg-kb/wiki/); Windows Registry Knowledge Base
