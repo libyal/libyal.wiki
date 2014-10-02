@@ -77,7 +77,7 @@ Several libraries for different types of volume (system) formats:
 
 # Storage media image formats
 Several libraries for different types of storage media image formats:
-* [libewf](https://code.google.com/p/libewf/); Expert Witness Compression Format (EWF) image format
+* [libewf](https://github.com/libyal/libewf/wiki/); Expert Witness Compression Format (EWF) image format
 * [libodraw](https://github.com/libyal/libodraw/wiki/); optical disc (split) RAW image format (bin/cue, iso/cue)
 * [libqcow](https://github.com/libyal/libqcow/wiki/); QEMU Copy-On-Write (QCOW) image format
 * [libsmdev](https://github.com/libyal/libsmdev/wiki/); storage media devices
