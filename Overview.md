@@ -49,7 +49,7 @@ Several libraries for different types of file formats:
 * [libnk2](https://github.com/libyal/libnk2/wiki/); Microsoft Outlook Nickfile (NK2) format
 * [libnsfdb](https://code.google.com/p/libnsfdb/); Notes Storage Facility (NSF) database file format
 * [libolecf](https://github.com/libyal/libolecf/wiki/); OLE 2 Compound File (OLECF) format
-* [libpff](https://code.google.com/p/libpff/); Personal Folder File (PFF) format
+* [libpff](https://github.com/libyal/libpff/wiki/); Personal Folder File (PFF) format
 * [libregf](https://github.com/libyal/libregf/wiki/); Windows NT Registry File (REGF) format
 * [libscca](https://code.google.com/p/libscca/); Windows Prefetch File (SCCA) format
   * at the moment documentation only
