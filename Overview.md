@@ -60,7 +60,7 @@ Several libraries for different types of in-file formats:
 * [libmapidb](https://github.com/libyal/libmapidb/wiki/); Exchange MAPI database format
 * [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
 
-# File systems
+# File system formats
 Several libraries for different types of file systems.
 * [libfsclfs](https://code.google.com/p/libfsclfs/); Common Log File System (CLFS) format
 * [libfshfs](https://code.google.com/p/libfshfs/); Hierarchical File System (HFS) format
