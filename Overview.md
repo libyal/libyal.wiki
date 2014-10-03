@@ -51,8 +51,7 @@ Several libraries for different types of file formats:
 * [libolecf](https://github.com/libyal/libolecf/wiki/); OLE 2 Compound File (OLECF) format
 * [libpff](https://github.com/libyal/libpff/wiki/); Personal Folder File (PFF) format
 * [libregf](https://github.com/libyal/libregf/wiki/); Windows NT Registry File (REGF) format
-* [libscca](https://code.google.com/p/libscca/); Windows Prefetch File (SCCA) format
-  * at the moment documentation only
+* [libscca](https://github.com/libyal/libscca/wiki/); Windows Prefetch File (SCCA) format
 * [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
 * [libwtcdb](https://code.google.com/p/libwtcdb/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
   * at the moment documentation only
