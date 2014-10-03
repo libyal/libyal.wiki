@@ -85,14 +85,14 @@ Several libraries for different types of storage media image formats:
 * [libvmdk](https://github.com/libyal/libvmdk/wiki/); VMware Virtual Disk (VMDK) format
 
 # Other
-Other libraries:
+## Assorted libraries
 * [libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
 * [libtableau](https://github.com/libyal/libtableau/wiki/); read metadata from Tableau(TM) forensic bridges (write blockers)
 
-# Not libraries
+## Non-library projects
 * [ReviveIt (revit)](https://github.com/libyal/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
 
-## Knowledge base
+## Knowledge base projects
 * [esedb-kb](https://github.com/libyal/esedb-kb/wiki/); Extensible Storage Engine (ESE) Database File Knowledge Base
 * [winevt-kb](https://github.com/libyal/winevt-kb/wiki/); Windows Event Log Knowledge Base
 * [winreg-kb](https://github.com/libyal/winreg-kb/wiki/); Windows Registry Knowledge Base
