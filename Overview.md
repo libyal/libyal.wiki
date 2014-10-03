@@ -52,9 +52,12 @@ Several libraries for different types of file formats:
 * [libpff](https://github.com/libyal/libpff/wiki/); Personal Folder File (PFF) format
 * [libregf](https://github.com/libyal/libregf/wiki/); Windows NT Registry File (REGF) format
 * [libscca](https://github.com/libyal/libscca/wiki/); Windows Prefetch File (SCCA) format
-* [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
 * [libwtcdb](https://code.google.com/p/libwtcdb/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
   * at the moment documentation only
+
+Several libraries for different types of sub file formats:
+* [libmapidb](https://github.com/libyal/libmapidb/wiki/); Exchange MAPI database format
+* [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
 
 # File systems
 Several libraries for different types of file systems.
