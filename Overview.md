@@ -88,7 +88,7 @@ Several libraries for different types of storage media image formats:
 # Other
 Other libraries:
 * [libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
-* [libtableau](https://code.google.com/p/libtableau/); read metadata from Tableau(TM) forensic bridges (write blockers)
+* [libtableau](https://github.com/libyal/libtableau/wiki/); read metadata from Tableau(TM) forensic bridges (write blockers)
 
 # Not libraries
 * [ReviveIt (revit)](https://github.com/libyal/reviveit/); proof of concept file carver that uses the concept of Smart Carving.
