@@ -55,7 +55,8 @@ Several libraries for different types of file formats:
 * [libwtcdb](https://code.google.com/p/libwtcdb/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
   * at the moment documentation only
 
-Several libraries for different types of sub file formats:
+# In-file formats
+Several libraries for different types of in-file formats:
 * [libmapidb](https://github.com/libyal/libmapidb/wiki/); Exchange MAPI database format
 * [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
 
