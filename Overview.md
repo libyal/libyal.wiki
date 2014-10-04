@@ -24,6 +24,7 @@ Several libraries for different types of file format data:
 * [libfguid](https://github.com/libyal/libfguid/wiki/); for GUID/UUID data types
 * [libfmapi](https://github.com/libyal/libfmapi/wiki/); for MAPI data types
 * [libfole](https://github.com/libyal/libfole/wiki/); for OLE data types
+* [libfusn](https://github.com/libyal/libfusn/wiki/); for Update Sequence Number (USN) Journal data types
 * [libfvalue](https://github.com/libyal/libfvalue/wiki/); generic file value functions
 * [libfwevt](https://github.com/libyal/libfwevt/wiki/); for Windows XML Event Log (EVTX) data types
 * [libfwnt](https://github.com/libyal/libfwnt/wiki/); for Windows NT data types
