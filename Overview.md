@@ -63,7 +63,7 @@ Several libraries for different types of in-file formats:
 
 # File system formats
 Several libraries for different types of file systems.
-* [libfsclfs](https://code.google.com/p/libfsclfs/); Common Log File System (CLFS) format
+* [libfsclfs](https://github.com/libyal/libfsclfs/wiki/); Common Log File System (CLFS) format
 * [libfshfs](https://code.google.com/p/libfshfs/); Hierarchical File System (HFS) format
   * at the moment documentation only
 * [libfsntfs](https://code.google.com/p/libfsntfs/); New Technology File System (NTFS) format
