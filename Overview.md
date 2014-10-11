@@ -64,8 +64,8 @@ Several libraries for different types of in-file formats:
 # File system formats
 Several libraries for different types of file systems.
 * [libfsclfs](https://github.com/libyal/libfsclfs/wiki/); Common Log File System (CLFS) format
-* [libfshfs](https://code.google.com/p/libfshfs/); Hierarchical File System (HFS) format
-  * at the moment documentation only
+* [libfshfs](https://github.com/libyal/libfshfs/wiki/); Hierarchical File System (HFS) format
+  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSTXUyRFBlNTBSV1k/) only**
 * [libfsntfs](https://github.com/libyal/libfsntfs/wiki/); New Technology File System (NTFS) format
 * [libfsrefs](https://github.com/libyal/libfsrefs/wiki/); Resilient File System (ReFS) format
 
