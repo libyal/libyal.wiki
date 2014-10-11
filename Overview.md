@@ -68,8 +68,7 @@ Several libraries for different types of file systems.
   * at the moment documentation only
 * [libfsntfs](https://code.google.com/p/libfsntfs/); New Technology File System (NTFS) format
   * at the moment documentation only
-* [libfsrefs](https://code.google.com/p/libfsrefs/); Resilient File System (ReFS) format
-  * at the moment documentation only
+* [libfsrefs](https://github.com/libyal/libfsrefs/wiki/); Resilient File System (ReFS) format
 
 # Volume (system) formats
 Several libraries for different types of volume (system) formats:
