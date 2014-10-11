@@ -35,8 +35,7 @@ Several libraries for different types of file format data:
 
 # File formats
 Several libraries for different types of file formats:
-* [libagdb](https://code.google.com/p/libagdb/); Windows SuperFetch database format
-  * at the moment documentation only
+* [libagdb](https://github.com/libyal/libagdb/wiki/); Windows SuperFetch database format
 * [libcreg](https://code.google.com/p/libcreg/); Windows 9x/Me Registry File (CREG) format
   * at the moment documentation only
 * [libesedb](https://github.com/libyal/libesedb/wiki/); Extensible Storage Engine (ESE) Database File (EDB) format
