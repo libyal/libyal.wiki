@@ -8,7 +8,7 @@ libyal-build is a Python script to ease keeping builds of libyal libraries up to
 git clone https://github.com/libyal/libyal.git
 ```
 
-Before running libyal-build make sure to customize 'LIBYAL_LIBRARIES' to contain the library names that fit your needs.
+Before running libyal-build make sure to customize libraries.ini to fit your needs.
 
 # Running the script
 Make sure your build environment is set-up correct.
