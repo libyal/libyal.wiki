@@ -49,6 +49,11 @@ The libyal-build script expects these scripts to be located in the current worki
 
 The resulting packages can be found in the current working directory.
 
+## Build target: git
+The git build target can be used to build the source from git repositories.
+
+**Note that this feature is still work in progress.**
+
 ## Build target: pkg
 The pkg build target can be used to build Mac OS X package files. For this the libyal-build script uses "pkgbuild".
 
