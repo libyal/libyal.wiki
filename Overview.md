@@ -71,7 +71,7 @@ Several libraries for different types of file systems.
 # Volume (system) formats
 Several libraries for different types of volume (system) formats:
 * [libbde](https://github.com/libyal/libbde/wiki/); BitLocker drive encryption (BDE)
-* [libfvde](https://code.google.com/p/libfvde/); FileVault drive encryption (FVDE)
+* [libfvde](https://github.com/libyal/libfvde/wiki/); FileVault drive encryption (FVDE)
 * [libluksde](https://github.com/libyal/libluksde/wiki/); LUKS Disk Encryption
 * [libvslvm](https://github.com/libyal/libvslvm/wiki/); Linux Logical Volume Manager (LVM) volume system format
 * [libvshadow](https://github.com/libyal/libvshadow/wiki/); Volume Shadow Snapshot (VSS) format
