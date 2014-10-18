@@ -33,7 +33,7 @@ The dpkg build target can be used to build deb files. For this the libyal-build 
 
 Make sure that build dependencies are installed on your build system at the moment the libyal-build script does not install these for you and the batch build will be interrupted.
 ```
-sudo apt-get install build-essential autoconf automake autopoint libtool gettext debhelper fakeroot quilt autotools-dev zlib1g-dev libssl-dev libfuse-dev libfuse-dev python-dev python-setuptools
+sudo apt-get install build-essential autoconf automake autopoint libtool gettext pkg-config debhelper fakeroot quilt autotools-dev zlib1g-dev libssl-dev libfuse-dev libfuse-dev python-dev python-setuptools
 ```
 
 To run:
