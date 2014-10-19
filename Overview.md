@@ -53,7 +53,6 @@ Several libraries for different types of file formats:
 * [libregf](https://github.com/libyal/libregf/wiki/); Windows NT Registry File (REGF) format
 * [libscca](https://github.com/libyal/libscca/wiki/); Windows Prefetch File (SCCA) format
 * [libwtcdb](https://github.com/libyal/libwtcdb/wiki/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
-  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSaFgwS2JYNUo2OUU/) only**
 
 # In-file formats
 Several libraries for different types of in-file formats:
