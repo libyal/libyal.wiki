@@ -36,15 +36,15 @@ Several libraries for different types of file format data:
 # File formats
 Several libraries for different types of file formats:
 * [libagdb](https://github.com/libyal/libagdb/wiki/); Windows SuperFetch database format
-* [libcreg](https://code.google.com/p/libcreg/); Windows 9x/Me Registry File (CREG) format
-  * at the moment documentation only
+* [libcreg](https://github.com/libyal/libcreg/wiki/); Windows 9x/Me Registry File (CREG) format
+  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**
 * [libesedb](https://github.com/libyal/libesedb/wiki/); Extensible Storage Engine (ESE) Database File (EDB) format
 * [libevt](https://github.com/libyal/libevt/wiki/); Windows Event Log (EVT) format
 * [libevtx](https://github.com/libyal/libevtx/wiki/); Windows XML Event Log (EVTX) format
 * [libexe](https://github.com/libyal/libexe/wiki/); PE/COFF Executable (EXE) format
 * [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
-* [libmdmp](https://code.google.com/p/libmdmp/); Windows Minidump (MDPM) format
-  * at the moment documentation only
+* [libmdmp](https://github.com/libyal/libmdmp/wiki/); Windows Minidump (MDPM) format
+  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSUl9PX3Rxd0lqWEE/) only**
 * [libmsiecf](https://github.com/libyal/libmsiecf/wiki/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
 * [libnk2](https://github.com/libyal/libnk2/wiki/); Microsoft Outlook Nickfile (NK2) format
 * [libnsfdb](https://github.com/libyal/libnsfdb/wiki/); Notes Storage Facility (NSF) database file format
