@@ -28,8 +28,8 @@ Several libraries for different types of file format data:
 * [libfvalue](https://github.com/libyal/libfvalue/wiki/); generic file value functions
 * [libfwevt](https://github.com/libyal/libfwevt/wiki/); for Windows XML Event Log (EVTX) data types
 * [libfwnt](https://github.com/libyal/libfwnt/wiki/); for Windows NT data types
-* [libfwsi](https://github.com/libyal/libfwsi/wiki/); for Windows Shell Item data types
 * [libfwps](https://github.com/libyal/libfwps/wiki/); for Windows Property Store data types
+* [libfwsi](https://github.com/libyal/libfwsi/wiki/); for Windows Shell Item data types
 * [libhmac](https://github.com/libyal/libhmac/wiki/); Hash-based Message Authentication Codes (HMAC)
 * [libuna](https://github.com/libyal/libuna/wiki/); Unicode and ASCII (byte string) conversions
 
