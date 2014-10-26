@@ -44,7 +44,6 @@ Several libraries for different types of file formats:
 * [libexe](https://github.com/libyal/libexe/wiki/); PE/COFF Executable (EXE) format
 * [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
 * [libmdmp](https://github.com/libyal/libmdmp/wiki/); Windows Minidump (MDPM) format
-  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSUl9PX3Rxd0lqWEE/) only**
 * [libmsiecf](https://github.com/libyal/libmsiecf/wiki/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
 * [libnk2](https://github.com/libyal/libnk2/wiki/); Microsoft Outlook Nickfile (NK2) format
 * [libnsfdb](https://github.com/libyal/libnsfdb/wiki/); Notes Storage Facility (NSF) database file format
