@@ -1,19 +1,28 @@
+<style>
+table {
+    width: 100%;
+}
+</style>
+
 This is an overview of the libyal projects, check the project sites themselves for more information about the status of the individual projects.
 
 # Cross-platform functionality
 Several libraries for cross-platform C functions:
-* [libcdata](https://github.com/libyal/libcdata/wiki/); generic data functions
-* [libcdatetime](https://github.com/libyal/libcdatetime/wiki/); date and time functions
-* [libcdirectory](https://github.com/libyal/libcdirectory/wiki/); directory functions
-* [libcerror](https://github.com/libyal/libcerror/wiki/); error functions
-* [libclocale](https://github.com/libyal/libclocale/wiki/); locale functions
-* [libcnotify](https://github.com/libyal/libcnotify/wiki/); notification functions
-* [libcfile](https://github.com/libyal/libcfile/wiki/); file functions
-* [libcpath](https://github.com/libyal/libcpath/wiki/); path functions
-* [libcsplit](https://github.com/libyal/libcsplit/wiki/); split string functions
-* [libcstring](https://github.com/libyal/libcstring/wiki/); string functions
-* [libcsystem](https://github.com/libyal/libcsystem/wiki/); system functions
-* [libcthreads](https://github.com/libyal/libcthreads/wiki/); threads functions
+
+Project | Description | Build status
+--- | --- | ---
+[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | 
+[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | 
+[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | 
+[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | ![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)
+[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | 
+[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | 
+[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | 
+[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | 
+[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | 
+[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | 
+[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | 
+[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | 
 
 # Data formats
 Several libraries for different types of file format data:
