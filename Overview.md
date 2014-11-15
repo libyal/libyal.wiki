@@ -24,16 +24,16 @@ Several libraries for different types of file format data:
 Project | Description | Build status
 --- | --- | ---
 [libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | ![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)
-[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | 
-[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | 
-[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | 
-[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | 
+[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | ![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)
+[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | ![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)
+[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | ![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)
+[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | ![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)
 [libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | 
 [libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | 
 [libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | 
 [libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | 
 [libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | 
-[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | 
+[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | ![build status](https://travis-ci.org/libyal/libfwnt.svg?branch=master)
 [libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | 
 [libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | 
 [libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | ![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)
