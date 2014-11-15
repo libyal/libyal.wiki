@@ -57,7 +57,7 @@ Project | Description | Build status
 [libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | 
 [libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | ![build status](https://travis-ci.org/libyal/libolecf.svg?branch=master)
 [libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | 
-[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | ![build status](https://travis-ci.org/libyal/librgef.svg?branch=master)
+[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | ![build status](https://travis-ci.org/libyal/libregf.svg?branch=master)
 [libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | 
 [libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | 
 
