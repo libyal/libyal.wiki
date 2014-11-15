@@ -28,14 +28,14 @@ Project | Description | Build status
 [libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | ![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)
 [libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | ![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)
 [libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | ![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)
-[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | 
-[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | 
-[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | 
-[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | 
-[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | 
+[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | ![build status](https://travis-ci.org/libyal/libfmapi.svg?branch=master)
+[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | ![build status](https://travis-ci.org/libyal/libfole.svg?branch=master)
+[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | ![build status](https://travis-ci.org/libyal/libfusn.svg?branch=master)
+[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | ![build status](https://travis-ci.org/libyal/libfvalue.svg?branch=master)
+[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | ![build status](https://travis-ci.org/libyal/libfwevt.svg?branch=master)
 [libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | ![build status](https://travis-ci.org/libyal/libfwnt.svg?branch=master)
-[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | 
-[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | 
+[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | ![build status](https://travis-ci.org/libyal/libfwps.svg?branch=master)
+[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | ![build status](https://travis-ci.org/libyal/libfwsi.svg?branch=master)
 [libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | ![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)
 [libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | ![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)
 
