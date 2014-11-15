@@ -81,21 +81,27 @@ Project | Description | Build status
 
 # Volume (system) formats
 Several libraries for different types of volume (system) formats:
-* [libbde](https://github.com/libyal/libbde/wiki/); BitLocker drive encryption (BDE)
-* [libfvde](https://github.com/libyal/libfvde/wiki/); FileVault drive encryption (FVDE)
-* [libluksde](https://github.com/libyal/libluksde/wiki/); LUKS Disk Encryption
-* [libvslvm](https://github.com/libyal/libvslvm/wiki/); Linux Logical Volume Manager (LVM) volume system format
-* [libvshadow](https://github.com/libyal/libvshadow/wiki/); Volume Shadow Snapshot (VSS) format
+
+Project | Description | Build status
+--- | --- | ---
+[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | 
+[libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | 
+[libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | 
+[libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | 
+[libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | 
 
 # Storage media image formats
 Several libraries for different types of storage media image formats:
-* [libewf](https://github.com/libyal/libewf/wiki/); Expert Witness Compression Format (EWF) image format
-* [libodraw](https://github.com/libyal/libodraw/wiki/); optical disc (split) RAW image format (bin/cue, iso/cue)
-* [libqcow](https://github.com/libyal/libqcow/wiki/); QEMU Copy-On-Write (QCOW) image format
-* [libsmdev](https://github.com/libyal/libsmdev/wiki/); storage media devices
-* [libsmraw](https://github.com/libyal/libsmraw/wiki/); (split) RAW image format
-* [libvhdi](https://github.com/libyal/libvhdi/wiki/); Virtual Hard Disk (VHD) image format
-* [libvmdk](https://github.com/libyal/libvmdk/wiki/); VMware Virtual Disk (VMDK) format
+
+Project | Description | Build status
+--- | --- | ---
+[libewf](https://github.com/libyal/libewf/wiki/) | Expert Witness Compression Format (EWF) image format | 
+[libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | 
+[libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | 
+[libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | 
+[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | 
+[libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | 
+[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | 
 
 # Assorted libraries
 Project | Description | Build status
