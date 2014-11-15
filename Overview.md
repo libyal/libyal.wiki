@@ -41,36 +41,43 @@ Project | Description | Build status
 
 # File formats
 Several libraries for different types of file formats:
-* [libagdb](https://github.com/libyal/libagdb/wiki/); Windows SuperFetch database format
-* [libcreg](https://github.com/libyal/libcreg/wiki/); Windows 9x/Me Registry File (CREG) format
-  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**
-* [libesedb](https://github.com/libyal/libesedb/wiki/); Extensible Storage Engine (ESE) Database File (EDB) format
-* [libevt](https://github.com/libyal/libevt/wiki/); Windows Event Log (EVT) format
-* [libevtx](https://github.com/libyal/libevtx/wiki/); Windows XML Event Log (EVTX) format
-* [libexe](https://github.com/libyal/libexe/wiki/); PE/COFF Executable (EXE) format
-* [liblnk](https://github.com/libyal/liblnk/wiki/); Windows Shortcut File (LNK) format
-* [libmdmp](https://github.com/libyal/libmdmp/wiki/); Windows Minidump (MDPM) format
-* [libmsiecf](https://github.com/libyal/libmsiecf/wiki/); Microsoft Internet Explorer (MSIE) Cache File (index.dat) format
-* [libnk2](https://github.com/libyal/libnk2/wiki/); Microsoft Outlook Nickfile (NK2) format
-* [libnsfdb](https://github.com/libyal/libnsfdb/wiki/); Notes Storage Facility (NSF) database file format
-* [libolecf](https://github.com/libyal/libolecf/wiki/); OLE 2 Compound File (OLECF) format
-* [libpff](https://github.com/libyal/libpff/wiki/); Personal Folder File (PFF) format
-* [libregf](https://github.com/libyal/libregf/wiki/); Windows NT Registry File (REGF) format
-* [libscca](https://github.com/libyal/libscca/wiki/); Windows Prefetch File (SCCA) format
-* [libwtcdb](https://github.com/libyal/libwtcdb/wiki/); Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db)
+
+Project | Description | Build status
+--- | --- | ---
+[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | 
+[libcreg](https://github.com/libyal/libcreg/wiki/) | Windows 9x/Me Registry File (CREG) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**) |  
+[libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format |
+[libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | 
+[libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | 
+[libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | 
+[liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | 
+[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDPM) format | 
+[libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | 
+[libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | 
+[libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | 
+[libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | 
+[libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | 
+[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | 
+[libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | 
+[libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | 
 
 # In-file formats
 Several libraries for different types of in-file formats:
-* [libmapidb](https://github.com/libyal/libmapidb/wiki/); Exchange MAPI database format
-* [libwrc](https://github.com/libyal/libwrc/wiki/); Windows Resource Compiler (WRC) format
+
+Project | Description | Build status
+--- | --- | ---
+[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | 
+[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | 
 
 # File system formats
 Several libraries for different types of file systems.
-* [libfsclfs](https://github.com/libyal/libfsclfs/wiki/); Common Log File System (CLFS) format
-* [libfshfs](https://github.com/libyal/libfshfs/wiki/); Hierarchical File System (HFS) format
-  * **at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSTXUyRFBlNTBSV1k/) only**
-* [libfsntfs](https://github.com/libyal/libfsntfs/wiki/); New Technology File System (NTFS) format
-* [libfsrefs](https://github.com/libyal/libfsrefs/wiki/); Resilient File System (ReFS) format
+
+Project | Description | Build status
+--- | --- | ---
+[libfsclfs](https://github.com/libyal/libfsclfs/wiki/) | Common Log File System (CLFS) format | 
+[libfshfs](https://github.com/libyal/libfshfs/wiki/) | Hierarchical File System (HFS) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSTXUyRFBlNTBSV1k/) only**) | 
+[libfsntfs](https://github.com/libyal/libfsntfs/wiki/) | New Technology File System (NTFS) format | 
+[libfsrefs](https://github.com/libyal/libfsrefs/wiki/) | Resilient File System (ReFS) format | 
 
 # Volume (system) formats
 Several libraries for different types of volume (system) formats:
