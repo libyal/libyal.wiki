@@ -44,9 +44,9 @@ Several libraries for different types of file formats:
 
 Project | Description | Build status
 --- | --- | ---
-[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | 
+[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | ![build status](https://travis-ci.org/libyal/libagdb.svg?branch=master)
 [libcreg](https://github.com/libyal/libcreg/wiki/) | Windows 9x/Me Registry File (CREG) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**) |  
-[libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format |
+[libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format | ![build status](https://travis-ci.org/libyal/libesedb.svg?branch=master)
 [libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | ![build status](https://travis-ci.org/libyal/libevt.svg?branch=master)
 [libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | ![build status](https://travis-ci.org/libyal/libevtx.svg?branch=master)
 [libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | ![build status](https://travis-ci.org/libyal/libexe.svg?branch=master)
