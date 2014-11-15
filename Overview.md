@@ -5,36 +5,39 @@ Several libraries for cross-platform C functions:
 
 Project | Description | Build status
 --- | --- | ---
-[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | 
-[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | 
-[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | 
+[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | ![build status](https://travis-ci.org/libyal/libcdata.svg?branch=master)
+[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | ![build status](https://travis-ci.org/libyal/libcdatetime.svg?branch=master)
+[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | ![build status](https://travis-ci.org/libyal/libcdirectory.svg?branch=master)
 [libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | ![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)
-[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | 
-[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | 
-[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | 
-[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | 
-[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | 
-[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | 
-[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | 
-[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | 
+[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | ![build status](https://travis-ci.org/libyal/libclocale.svg?branch=master)
+[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | ![build status](https://travis-ci.org/libyal/libcnotify.svg?branch=master)
+[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | ![build status](https://travis-ci.org/libyal/libcfile.svg?branch=master)
+[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | ![build status](https://travis-ci.org/libyal/libcpath.svg?branch=master)
+[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | ![build status](https://travis-ci.org/libyal/libcsplit.svg?branch=master)
+[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | ![build status](https://travis-ci.org/libyal/libcstring.svg?branch=master)
+[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | ![build status](https://travis-ci.org/libyal/libcsystem.svg?branch=master)
+[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | ![build status](https://travis-ci.org/libyal/libcthreads.svg?branch=master)
 
 # Data formats
 Several libraries for different types of file format data:
-* [libcaes](https://github.com/libyal/libcaes/wiki/); AES encryption functions
-* [libfcache](https://github.com/libyal/libfcache/wiki/); generic file data cache functions
-* [libfdata](https://github.com/libyal/libfdata/wiki/); generic file data functions
-* [libfdatetime](https://github.com/libyal/libfdatetime/wiki/); for date and time data types
-* [libfguid](https://github.com/libyal/libfguid/wiki/); for GUID/UUID data types
-* [libfmapi](https://github.com/libyal/libfmapi/wiki/); for MAPI data types
-* [libfole](https://github.com/libyal/libfole/wiki/); for OLE data types
-* [libfusn](https://github.com/libyal/libfusn/wiki/); for Update Sequence Number (USN) Journal data types
-* [libfvalue](https://github.com/libyal/libfvalue/wiki/); generic file value functions
-* [libfwevt](https://github.com/libyal/libfwevt/wiki/); for Windows XML Event Log (EVTX) data types
-* [libfwnt](https://github.com/libyal/libfwnt/wiki/); for Windows NT data types
-* [libfwps](https://github.com/libyal/libfwps/wiki/); for Windows Property Store data types
-* [libfwsi](https://github.com/libyal/libfwsi/wiki/); for Windows Shell Item data types
-* [libhmac](https://github.com/libyal/libhmac/wiki/); Hash-based Message Authentication Codes (HMAC)
-* [libuna](https://github.com/libyal/libuna/wiki/); Unicode and ASCII (byte string) conversions
+
+Project | Description | Build status
+--- | --- | ---
+[libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | ![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)
+[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | 
+[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | 
+[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | 
+[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | 
+[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | 
+[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | 
+[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | 
+[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | 
+[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | 
+[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | 
+[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | 
+[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | 
+[libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | ![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)
+[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | ![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)
 
 # File formats
 Several libraries for different types of file formats:
@@ -88,8 +91,10 @@ Several libraries for different types of storage media image formats:
 * [libvmdk](https://github.com/libyal/libvmdk/wiki/); VMware Virtual Disk (VMDK) format
 
 # Assorted libraries
-* [libbfio](https://github.com/libyal/libbfio/wiki/); basic file input/output abstraction
-* [libtableau](https://github.com/libyal/libtableau/wiki/); read metadata from Tableau(TM) forensic bridges (write blockers)
+Project | Description | Build status
+--- | --- | ---
+[libbfio](https://github.com/libyal/libbfio/wiki/) | basic file input/output abstraction | ![build status](https://travis-ci.org/libyal/libbfio.svg?branch=master)
+[libtableau](https://github.com/libyal/libtableau/wiki/) | read metadata from Tableau(TM) forensic bridges (write blockers) | 
 
 # Non-library projects
 * [Documentation](https://github.com/libyal/documentation); documentation on various formats
