@@ -1,9 +1,3 @@
-<style>
-table {
-    width: 100%;
-}
-</style>
-
 This is an overview of the libyal projects, check the project sites themselves for more information about the status of the individual projects.
 
 # Cross-platform functionality
