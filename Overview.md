@@ -51,15 +51,15 @@ Project | Description | Build status
 [libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | ![build status](https://travis-ci.org/libyal/libevtx.svg?branch=master)
 [libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | ![build status](https://travis-ci.org/libyal/libexe.svg?branch=master)
 [liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | ![build status](https://travis-ci.org/libyal/liblnk.svg?branch=master)
-[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDPM) format | 
+[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDPM) format | ![build status](https://travis-ci.org/libyal/libmdmp.svg?branch=master)
 [libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | ![build status](https://travis-ci.org/libyal/libmsiecf.svg?branch=master)
 [libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | ![build status](https://travis-ci.org/libyal/libnk2.svg?branch=master)
-[libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | 
+[libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | ![build status](https://travis-ci.org/libyal/libnsfdb.svg?branch=master)
 [libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | ![build status](https://travis-ci.org/libyal/libolecf.svg?branch=master)
-[libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | 
+[libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | ![build status](https://travis-ci.org/libyal/libpff.svg?branch=master)
 [libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | ![build status](https://travis-ci.org/libyal/libregf.svg?branch=master)
-[libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | 
-[libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | 
+[libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | ![build status](https://travis-ci.org/libyal/libscca.svg?branch=master)
+[libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | ![build status](https://travis-ci.org/libyal/libwtcdb.svg?branch=master)
 
 # In-file formats
 Several libraries for different types of in-file formats:
