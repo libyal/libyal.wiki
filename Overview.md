@@ -47,17 +47,17 @@ Project | Description | Build status
 [libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | 
 [libcreg](https://github.com/libyal/libcreg/wiki/) | Windows 9x/Me Registry File (CREG) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**) |  
 [libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format |
-[libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | 
-[libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | 
-[libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | 
-[liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | 
+[libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | ![build status](https://travis-ci.org/libyal/libevt.svg?branch=master)
+[libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | ![build status](https://travis-ci.org/libyal/libevtx.svg?branch=master)
+[libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | ![build status](https://travis-ci.org/libyal/libexe.svg?branch=master)
+[liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | ![build status](https://travis-ci.org/libyal/liblnk.svg?branch=master)
 [libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDPM) format | 
-[libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | 
-[libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | 
+[libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | ![build status](https://travis-ci.org/libyal/libmsiecf.svg?branch=master)
+[libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | ![build status](https://travis-ci.org/libyal/libnk2.svg?branch=master)
 [libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | 
-[libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | 
+[libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | ![build status](https://travis-ci.org/libyal/libolecf.svg?branch=master)
 [libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | 
-[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | 
+[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | ![build status](https://travis-ci.org/libyal/librgef.svg?branch=master)
 [libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | 
 [libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | 
 
@@ -67,7 +67,7 @@ Several libraries for different types of in-file formats:
 Project | Description | Build status
 --- | --- | ---
 [libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | 
-[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | 
+[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | ![build status](https://travis-ci.org/libyal/libwrc.svg?branch=master)
 
 # File system formats
 Several libraries for different types of file systems.
@@ -84,11 +84,11 @@ Several libraries for different types of volume (system) formats:
 
 Project | Description | Build status
 --- | --- | ---
-[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | 
+[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | ![build status](https://travis-ci.org/libyal/libbde.svg?branch=master)
 [libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | 
-[libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | 
-[libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | 
-[libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | 
+[libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | ![build status](https://travis-ci.org/libyal/libluksde.svg?branch=master)
+[libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | ![build status](https://travis-ci.org/libyal/libvslvm.svg?branch=master)
+[libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | ![build status](https://travis-ci.org/libyal/libvshadow.svg?branch=master)
 
 # Storage media image formats
 Several libraries for different types of storage media image formats:
@@ -96,12 +96,12 @@ Several libraries for different types of storage media image formats:
 Project | Description | Build status
 --- | --- | ---
 [libewf](https://github.com/libyal/libewf/wiki/) | Expert Witness Compression Format (EWF) image format | 
-[libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | 
-[libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | 
-[libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | 
-[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | 
-[libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | 
-[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | 
+[libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | ![build status](https://travis-ci.org/libyal/libodraw.svg?branch=master)
+[libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | ![build status](https://travis-ci.org/libyal/libqcow.svg?branch=master)
+[libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | ![build status](https://travis-ci.org/libyal/libsmdev.svg?branch=master)
+[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | ![build status](https://travis-ci.org/libyal/libsmraw.svg?branch=master)
+[libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | ![build status](https://travis-ci.org/libyal/libvhdi.svg?branch=master)
+[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | ![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)
 
 # Assorted libraries
 Project | Description | Build status
