@@ -85,7 +85,7 @@ Several libraries for different types of volume (system) formats:
 Project | Description | Build status
 --- | --- | ---
 [libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | ![build status](https://travis-ci.org/libyal/libbde.svg?branch=master)
-[libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | 
+[libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | ![build status](https://travis-ci.org/libyal/libfvde.svg?branch=master)
 [libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | ![build status](https://travis-ci.org/libyal/libluksde.svg?branch=master)
 [libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | ![build status](https://travis-ci.org/libyal/libvslvm.svg?branch=master)
 [libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | ![build status](https://travis-ci.org/libyal/libvshadow.svg?branch=master)
