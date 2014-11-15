@@ -66,7 +66,7 @@ Several libraries for different types of in-file formats:
 
 Project | Description | Build status
 --- | --- | ---
-[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | 
+[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | ![build status](https://travis-ci.org/libyal/libmapidb.svg?branch=master)
 [libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | ![build status](https://travis-ci.org/libyal/libwrc.svg?branch=master)
 
 # File system formats
