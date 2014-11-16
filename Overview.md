@@ -74,10 +74,10 @@ Several libraries for different types of file systems.
 
 Project | Description | Build status
 --- | --- | ---
-[libfsclfs](https://github.com/libyal/libfsclfs/wiki/) | Common Log File System (CLFS) format | 
+[libfsclfs](https://github.com/libyal/libfsclfs/wiki/) | Common Log File System (CLFS) format | ![build status](https://travis-ci.org/libyal/libfsclfs.svg?branch=master)
 [libfshfs](https://github.com/libyal/libfshfs/wiki/) | Hierarchical File System (HFS) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSTXUyRFBlNTBSV1k/) only**) | 
-[libfsntfs](https://github.com/libyal/libfsntfs/wiki/) | New Technology File System (NTFS) format | 
-[libfsrefs](https://github.com/libyal/libfsrefs/wiki/) | Resilient File System (ReFS) format | 
+[libfsntfs](https://github.com/libyal/libfsntfs/wiki/) | New Technology File System (NTFS) format | ![build status](https://travis-ci.org/libyal/libfsntfs.svg?branch=master)
+[libfsrefs](https://github.com/libyal/libfsrefs/wiki/) | Resilient File System (ReFS) format | ![build status](https://travis-ci.org/libyal/libfsrefs.svg?branch=master)
 
 # Volume (system) formats
 Several libraries for different types of volume (system) formats:
