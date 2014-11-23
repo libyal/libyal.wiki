@@ -5,39 +5,39 @@ Several libraries for cross-platform C functions:
 
 Project | Description | Build status
 --- | --- | ---
-[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | ![build status](https://travis-ci.org/libyal/libcdata.svg?branch=master)
-[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | ![build status](https://travis-ci.org/libyal/libcdatetime.svg?branch=master)
-[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | ![build status](https://travis-ci.org/libyal/libcdirectory.svg?branch=master)
-[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | ![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)
-[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | ![build status](https://travis-ci.org/libyal/libclocale.svg?branch=master)
-[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | ![build status](https://travis-ci.org/libyal/libcnotify.svg?branch=master)
-[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | ![build status](https://travis-ci.org/libyal/libcfile.svg?branch=master)
-[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | ![build status](https://travis-ci.org/libyal/libcpath.svg?branch=master)
-[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | ![build status](https://travis-ci.org/libyal/libcsplit.svg?branch=master)
-[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | ![build status](https://travis-ci.org/libyal/libcstring.svg?branch=master)
-[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | ![build status](https://travis-ci.org/libyal/libcsystem.svg?branch=master)
-[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | ![build status](https://travis-ci.org/libyal/libcthreads.svg?branch=master)
+[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | [![build status](https://travis-ci.org/libyal/libcdata.svg?branch=master)](https://travis-ci.org/libyal/libcdata)
+[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | [![build status](https://travis-ci.org/libyal/libcdatetime.svg?branch=master)](https://travis-ci.org/libyal/libcdatetime)
+[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | [![build status](https://travis-ci.org/libyal/libcdirectory.svg?branch=master)](https://travis-ci.org/libyal/libcdirectory)
+[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | [![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)](https://travis-ci.org/libyal/libcerror)
+[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | [![build status](https://travis-ci.org/libyal/libclocale.svg?branch=master)](https://travis-ci.org/libyal/libclocale)
+[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | [![build status](https://travis-ci.org/libyal/libcnotify.svg?branch=master)](https://travis-ci.org/libyal/libcnotify)
+[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | [![build status](https://travis-ci.org/libyal/libcfile.svg?branch=master)](https://travis-ci.org/libyal/libcfile)
+[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | [![build status](https://travis-ci.org/libyal/libcpath.svg?branch=master)](https://travis-ci.org/libyal/libcpath)
+[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | [![build status](https://travis-ci.org/libyal/libcsplit.svg?branch=master)](https://travis-ci.org/libyal/libcsplit)
+[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | [![build status](https://travis-ci.org/libyal/libcstring.svg?branch=master)](https://travis-ci.org/libyal/libcstring)
+[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | [![build status](https://travis-ci.org/libyal/libcsystem.svg?branch=master)](https://travis-ci.org/libyal/libcsystem)
+[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | [![build status](https://travis-ci.org/libyal/libcthreads.svg?branch=master)](https://travis-ci.org/libyal/libcthreads)
 
 # Data formats
 Several libraries for different types of file format data:
 
 Project | Description | Build status
 --- | --- | ---
-[libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | ![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)
-[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | ![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)
-[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | ![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)
-[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | ![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)
-[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | ![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)
-[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | ![build status](https://travis-ci.org/libyal/libfmapi.svg?branch=master)
-[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | ![build status](https://travis-ci.org/libyal/libfole.svg?branch=master)
-[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | ![build status](https://travis-ci.org/libyal/libfusn.svg?branch=master)
-[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | ![build status](https://travis-ci.org/libyal/libfvalue.svg?branch=master)
-[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | ![build status](https://travis-ci.org/libyal/libfwevt.svg?branch=master)
-[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | ![build status](https://travis-ci.org/libyal/libfwnt.svg?branch=master)
-[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | ![build status](https://travis-ci.org/libyal/libfwps.svg?branch=master)
-[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | ![build status](https://travis-ci.org/libyal/libfwsi.svg?branch=master)
-[libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | ![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)
-[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | ![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)
+[libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | [![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)](https://travis-ci.org/libyal/libcaes)
+[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | [![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)](https://travis-ci.org/libyal/libfcache)
+[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | [![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)](https://travis-ci.org/libyal/libfdata)
+[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | [![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)](https://travis-ci.org/libyal/libfdatetime)
+[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | [![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)](https://travis-ci.org/libyal/libfguid)
+[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | [![build status](https://travis-ci.org/libyal/libfmapi.svg?branch=master)](https://travis-ci.org/libyal/libfmapi)
+[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | [![build status](https://travis-ci.org/libyal/libfole.svg?branch=master)](https://travis-ci.org/libyal/libfole)
+[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | [![build status](https://travis-ci.org/libyal/libfusn.svg?branch=master)](https://travis-ci.org/libyal/libfusn)
+[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | [![build status](https://travis-ci.org/libyal/libfvalue.svg?branch=master)](https://travis-ci.org/libyal/libfvalue)
+[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | [![build status](https://travis-ci.org/libyal/libfwevt.svg?branch=master)](https://travis-ci.org/libyal/libfwevt)
+[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | [![build status](https://travis-ci.org/libyal/libfwnt.svg?branch=master)](https://travis-ci.org/libyal/libfwnt)
+[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | [![build status](https://travis-ci.org/libyal/libfwps.svg?branch=master)](https://travis-ci.org/libyal/libfwps)
+[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | [![build status](https://travis-ci.org/libyal/libfwsi.svg?branch=master)](https://travis-ci.org/libyal/libfwsi)
+[libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | [![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)](https://travis-ci.org/libyal/libhmac)
+[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | [![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)](https://travis-ci.org/libyal/libuna)
 
 # File formats
 Several libraries for different types of file formats:
