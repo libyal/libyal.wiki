@@ -99,7 +99,7 @@ Project | Description | Build status
 [libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | [![build status](https://travis-ci.org/libyal/libodraw.svg?branch=master)](https://travis-ci.org/libyal/libodraw)
 [libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | [![build status](https://travis-ci.org/libyal/libqcow.svg?branch=master)](https://travis-ci.org/libyal/libqcow)
 [libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | [![build status](https://travis-ci.org/libyal/libsmdev.svg?branch=master)](https://travis-ci.org/libyal/libsmdev)
-[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | [![build status](https://travis-ci.org/libyal/libsmraw.svg?branch=master)]](https://travis-ci.org/libyal/libsmraw)
+[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | [![build status](https://travis-ci.org/libyal/libsmraw.svg?branch=master)](https://travis-ci.org/libyal/libsmraw)
 [libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | [![build status](https://travis-ci.org/libyal/libvhdi.svg?branch=master)](https://travis-ci.org/libyal/libvhdi)
 [libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk)
 
