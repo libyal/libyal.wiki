@@ -98,6 +98,7 @@ Several libraries for different types of storage media image formats:
 Project | Description | Build status
 --- | --- | ---
 [libewf](https://github.com/libyal/libewf/wiki/) | Expert Witness Compression Format (EWF) image format | [![build status](https://travis-ci.org/libyal/libewf.svg?branch=master)](https://travis-ci.org/libyal/libewf)
+[libhibr](https://github.com/libyal/libhibr/wiki/) | Windows Hibernation File (hiberfil.sys) format | [![build status](https://travis-ci.org/libyal/libhibr.svg?branch=master)](https://travis-ci.org/libyal/libhibr)
 [libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | [![build status](https://travis-ci.org/libyal/libodraw.svg?branch=master)](https://travis-ci.org/libyal/libodraw)
 [libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | [![build status](https://travis-ci.org/libyal/libqcow.svg?branch=master)](https://travis-ci.org/libyal/libqcow)
 [libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | [![build status](https://travis-ci.org/libyal/libsmdev.svg?branch=master)](https://travis-ci.org/libyal/libsmdev)
