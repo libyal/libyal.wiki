@@ -1,5 +1,5 @@
 # Introduction
-msvscpp-convert is a Python script to create Microsoft Visual Studio solution and project files based on other versions of Visual Studio or the libyal source.
+msvscpp-convert is a Python script to convert source directory (autoconf and automake files) into Visual Studio express solution and project files. It is also possible to convert from one version of Visual Studio to another.
 
 **Note that the primary purpose of msvscpp-convert to be used by [libyal-build](https://github.com/libyal/libyal/wiki/libyal-build).**
 
