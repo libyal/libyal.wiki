@@ -20,3 +20,5 @@ This will create:
 * a Makefile.bcc file in every sub directory;
 * make.bat, to run run "make" in every sub directory;
 * make_clean.bat, to run run "make clean" in every sub directory.
+
+**Note that the script assumes the .c (source) and .h (header) file for .l (lex) and .y (yacc) files have been generated.**
