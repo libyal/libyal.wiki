@@ -18,5 +18,5 @@ sh generate-bcc32.sh
 This will create:
 
 * a Makefile.bcc file in every sub directory;
-* make.bat, to run run "make" in every sub directory, in the current directory;
-* make_clean.bat, to run run "make clean" in every sub directory, in the current directory.
+* make.bat, to run run "make" in every sub directory;
+* make_clean.bat, to run run "make clean" in every sub directory.
