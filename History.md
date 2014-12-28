@@ -115,6 +115,24 @@ The [libqcow project](https://github.com/libyal/libqcow) provides a library and 
 The [libodraw project](https://github.com/libyal/libodraw) provides a library to support the RAW optical disc images. These images a typical 'dd' or raw copies of optical discs like CD-ROM, DVD, BD that come in the form of BIN/CUE or ISO/CUE. It was initially created to be used in the tooling provided by libewf.
 
 #### 2010
+##### libwtcdb
+The [libwtcdb project](https://github.com/libyal/libwtcdb) provides a library to support the Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db). The thumbcache.db format has not been made public by Microsoft.
+
+##### libnsfdb
+The [libnsfdb project](https://github.com/libyal/libnsfdb) provides a library and tools to read the Notes Storage Facility (NSF) database file format. The NSF database format is used in Lotus Notes/Domino files which contain useful artifacts for forensic analysis. The NSF format has not been made public by Lotus/IBM.
+This project currently only provides basic format access.
+
+##### libfwsi
+The [libfwsi project](https://github.com/libyal/libfwsi) provides a Windows Shell Item format as used in other file formats like Windows Shortcut files and the Windows Registry. The Shell Item format has not been made public by Microsoft.
+
+##### libfguid
+The [libfguid project](https://github.com/libyal/libfguid) provides a library to support the GUID/UUID format as used in other file formats. It was initially created to support the GUID format in libpff but proved to be useful in nearly every library that read a Windows format.
+
+##### libsmdev
+The [libsmdev project](https://github.com/libyal/libsmdev) provides a library to read from storage media devices on multiple platforms like Linux, MacOS-X, Windows. It was initially created to be used in the tooling provided by libewf.
+
+##### libsmraw
+The [libsmraw project](https://github.com/libyal/libsmraw) provides a library and tooling to support the (split) RAW storage media images. These images a typical 'dd' or raw copies of hard drives, flash drives, floppies. It was initially created to be used in the tooling provided by libewf, but was extended with a tool to easily FUSE mount split RAW images.
 
 #### 2009
 ##### libesedb
