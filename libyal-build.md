@@ -65,7 +65,12 @@ dch --release trusty
 
 post-dpkg.sh
 ```
-dput ppa:libyal/testing ${PROJECT}_${VERSION}-1ppa1_source.changes
+PROJECT=$1;
+VERSION=$2;
+LOCAL=$3;
+ARCHITECTURE=$4;
+
+dput ppa:libyal/testing ${PROJECT}_${VERSION}-1${LOCAL}1_${ARCHITECTURE}.changes
 ```
 
 **Note that the source package needs to be signed and therefore a GPG key needs to be set for "${NAME} <${EMAIL}>".**
