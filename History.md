@@ -93,9 +93,9 @@ The [libbde project](https://github.com/libyal/libbde) provides a library and to
 The [libevtx project](https://github.com/libyal/libevtx) provides a library and tooling to read Windows EventLog (EVTX) files. The EVT format was superseded by the EVTX format in Windows Vista. The EVTX format used a binary XML variant with templating to store the events.
 
 ##### libevt
-The [libevt project](https://github.com/libyal/libevt) provides a library and tooling for reading Windows EventLog (EVT) files. The project aims to improve the currently available tooling. To fully reconstruct the event logs, information from the Windows Registry is needed to determine the name of the PE/COFF executable files that contain the event messages strings.
+The [libevt project](https://github.com/libyal/libevt) provides a library and tooling for reading Windows EventLog (EVT) files.
 
-During the project the additional cross-platform libraries libexe and libwrc were created for this purpose. Making this work cross-platform can be tricky because of the difference in case-sensitivity between the various operating systems and file systems.
+To fully reconstruct the event logs, information from the Windows Registry is needed to determine the name of the PE/COFF executable files that contain the event messages strings. The libraries libexe and libwrc were created for this purpose.
 
 ##### libexe
 The [libexe project](https://github.com/libyal/libexe) provides a library and tooling for reading DOS/Windows executable files. This functionality was initially needed for retrieving EventLog message strings from executable files.
@@ -104,7 +104,7 @@ The [libexe project](https://github.com/libyal/libexe) provides a library and to
 The [libwrc project](https://github.com/libyal/libwrc) provides a library and tooling reading resource structures from the .rsrc stream in PE/COFF files. This functionality was initially needed for retrieving EventLog message strings, which requires being able to parse part of the multi-language user interface (MUI) resources in PE/COFF executable files.
 
 ##### libscca
-The [libscca project](https://github.com/libyal/libscca) provides a library and tooling to read Windows Prefetch (PF) files, which have a SCCA file signature. The project aims to improve the currently available tooling.
+The [libscca project](https://github.com/libyal/libscca) provides a library and tooling to read Windows Prefetch (PF) files, which have a SCCA file signature.
 
 This project was previously known as libpf, but the name was changed due to name conflicts with existing projects.
 
@@ -122,7 +122,7 @@ The [libodraw project](https://github.com/libyal/libodraw) provides a library to
 The [libfsntfs project](https://github.com/libyal/libfsntfs) provides a library support the New Technology File System (NTFS).
 
 ##### libfsclfs
-The [libfsclfs project](https://github.com/libyal/libfsclfs) provides a library support the Windows Common Log File System (CFLS). CLFS is a transaction journal/log format used in Transactional NTFS (TxF) and Transactional Registry (TxR). The project aims to look for artifacts useful for incident response and forensic analysis.
+The [libfsclfs project](https://github.com/libyal/libfsclfs) provides a library support the Windows Common Log File System (CFLS). CLFS is a transaction journal/log format used in Transactional NTFS (TxF) and Transactional Registry (TxR).
 
 ##### libwtcdb
 The [libwtcdb project](https://github.com/libyal/libwtcdb) provides a library to support the Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db).
