@@ -35,3 +35,74 @@ A historical overview of the libyal projects and related publications, listed by
 [Native EnCase evidence file support within the SleuthKit](http://www.sleuthkit.org/informer/sleuthkit-informer-23.txt) discusses Expert Witness Compression format and the integration of libewf into the SleuthKit.
 
 ### Projects
+#### 2014
+##### libsigscan
+The [libagdb project](https://github.com/libyal/libagdb) provides a library and tooling for binary signature scanning. It is C rewrite of the Python signature scanner used in [dfVFS](https://github.com/log2timeline/dfvfs) and [plaso](https://github.com/log2timeline/plaso) at the time.
+
+##### documentation
+The [documentation project](https://github.com/libyal/documentation) provides a home for various file format working documents.
+
+##### libagdb
+The [libagdb project](https://github.com/libyal/libagdb) provides a library and tooling for reading Windows SuperFetch database (AGDB) format. SuperFetch used by Windows, which we occasionally encounter in investigations.
+
+##### libmdmp
+The [libmdmp project](https://github.com/libyal/libmdmp) provides a library and tooling for reading Windows Minidump (MDPM) format. Minidump is primarily used by Windows, which we occasionally encounter in investigations.
+
+##### esedb-kb
+The [esedb-kb project](https://github.com/libyal/esedb-kb) is dedicated to various Extensible Storage Engine (ESE) Database File resources initially intended for forensics analysis.
+
+##### libvslvm
+The [libvslvm project](https://github.com/libyal/libvslvm) provides a library and tooling for reading Linux Logical Volume Manager (LVM) volume system format. LVM is used by Linux, which we occasionally encounter in investigations.
+
+#### 2013
+##### Digital Forensics Virtual File System (dfVFS)
+The Digital Forensics Virtual File System or [dfVFS project](https://github.com/log2timeline/dfvfs/) provides read-only access to file-system objects from various storage media types and file formats. The goal of dfVFS is to provide a generic interface for accessing file-system objects, for which it uses several back-ends that provide the actual implementation of the various storage media types, volume systems and file systems.
+
+##### libluksde
+The [libluksde project](https://github.com/libyal/libluksde) provides a library and tooling for reading LUKS Disk Encryption encrypted volumes. LUKS is used by Linux, which we occasionally encounter in investigations.
+
+##### libcreg
+The [libcreg project](https://github.com/libyal/libcreg) provides a library and tooling to support the Windows 9x/Me Registry File (CREG) format. The Windows Registry contain useful artifacts for incident response and forensic analysis.
+
+##### winevt-kb
+The [winevt-kb project](https://github.com/libyal/winevt-kb) is dedicated to various Windows Event Log resources initially intended for forensics analysis.
+
+##### winreg-kb
+The [winreg-kb project](https://github.com/libyal/winreg-kb) is dedicated to various Windows Registry resources initially intended for forensics analysis.
+
+#### 2012
+##### libvhdi
+The [libvhdi project](https://github.com/libyal/libvhdi) provides a library and tooling for reading the Virtual Hard Disk (VHD) image format. VHD is used by various Microsoft virtualization products like Virtual PC, Virtual Server and Hyper-V Server, which we occasionally encounter in investigations.
+
+##### libyal
+The [libyal project](https://github.com/libyal/libyal) provides an overview of the different projects and home for scripts to help maintain the projects.
+
+#### 2011
+
+#### 2010
+
+#### 2009
+
+#### 2008
+##### libolecf
+The [libolecf project](https://github.com/libyal/libolecf) provides a library and tools to support the OLE 2 Compound File (OLECF) format. The OLECF format is used to store Microsoft Office files, the Windows XP thumbnail database (thumbs.db) and contain useful artifacts for forensic analysis.
+
+##### libuna
+The [libuna project](https://github.com/libyal/libuna) provides a library and tooling for ASCII to Unicode conversion. It provides support for various Windows codepages, like 874, 932, 936, 949, 950, 1250 through 1258, the ISO 8859 and KOI8 codepages. Is also supports various Unicode encodings like UTF 7, 8, 16 and 32, and base 16, 32 and 64 encoding. The tooling also provides functionality to perform byte-order mark (BOM) and end of line conversions. It was initially created to support the various encodings in libpff but proved to be useful in nearly every library that read a Windows format.
+
+##### libpff
+The [libpff project](https://github.com/libyal/libpff) provides a library to support the Personal Folder File (PFF) format and tooling to process such files. The PFF format is used in Outlook PST and OST files which contain useful artifacts for forensic analysis. It is a complete rewrite for forensic analysis purposes based on the versions of [libpst](http://www.five-ten-sg.com/libpst/) available at the time.
+
+##### libtableau
+The [libtableau project](https://github.com/libyal/libtableau) provides Linux/Unix library to support reading values from the Tableau(TM) forensic bridges (write blockers) based on [tableau-parm](http://projects.sentinelchicken.org/tableau-parm/).
+
+#### 2007
+##### revit07
+[revit07](https://github.com/libyal/reviveit), still a proof-of-concept, is a rewrite of revit06. The engine for file format carving was improved, using other characteristics like byte entropy drops and rises. Also basic fragmentation handling was added.
+
+#### 2006
+##### revit06
+[revit06](https://github.com/libyal/reviveit) is a proof-of-concept file carving application. This carver implement the concept of file format carving to larger extent than carver tools before. It also is one of the first carvers that distinguishes between known fragments and completely carved files.
+
+##### libewf
+The [libewf project](https://github.com/libyal/libewf) provides a library and tooling to support the Expert Witness Compression Format (EWF). It support various EWF variant from EnCase 1 to 7, FTK Imager (E01 and Ex01), SMART (s01) and Logical Evidence Files (L01 and Lx01). The extension to the EWF version 1 format have not been made public by Guidance Software. Guidance Software has published part of the EWF version 2 format specification.
