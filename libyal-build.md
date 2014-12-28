@@ -33,7 +33,7 @@ The dpkg build target can be used to build deb files. For this the libyal-build 
 
 Make sure that build dependencies are installed on your build system at the moment the libyal-build script does not install these for you and the batch build will be interrupted.
 ```
-sudo apt-get install build-essential autoconf automake autopoint libtool gettext pkg-config debhelper fakeroot quilt autotools-dev zlib1g-dev libssl-dev libfuse-dev libfuse-dev python-dev python-setuptools
+sudo apt-get install build-essential autoconf automake autopoint libtool gettext pkg-config debhelper fakeroot quilt autotools-dev zlib1g-dev libbz2-dev libssl-dev libfuse-dev libfuse-dev python-dev python-setuptools
 ```
 
 To run:
@@ -48,6 +48,25 @@ To customize your dpkg build the following scripts can be used:
 The libyal-build script expects these scripts to be located in the current working directory.
 
 The resulting packages can be found in the current working directory.
+
+## Build target: dpkg-source
+The dpkg-source build target can be used to build source deb files. For this the libyal-build script uses "debuild" and relies on "debhelper".
+
+The dpkg-source build targed is similar to the dpkg build target and therefore the `prep-dpkg.sh` and `post-dpkg.sh` scripts can be used to prepare the dpkg packaging files and upload it to a PPA e.g.
+
+prep-dpkg.sh
+```
+export NAME="Joachim Metz";
+export EMAIL="joachim.metz@gmail.com";
+
+dch --urgency low --local ppa NAME="Joachim Metz" EMAIL="joachim.metz@gmail.com" "Modifications for PPA release."
+dch --release trusty
+```
+
+post-dpkg.sh
+```
+dput ppa:libyal/testing ${PROJECT}_${VERSION}-1ppa1_source.changes
+```
 
 ## Build target: git
 The git build target can be used to build the source from git repositories.
