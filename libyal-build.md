@@ -68,6 +68,8 @@ post-dpkg.sh
 dput ppa:libyal/testing ${PROJECT}_${VERSION}-1ppa1_source.changes
 ```
 
+**Note that the source package needs to be signed and therefore a GPG key needs to be set for "${NAME} <${EMAIL}>".**
+
 ## Build target: git
 The git build target can be used to build the source from git repositories.
 
