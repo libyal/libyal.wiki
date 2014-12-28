@@ -43,16 +43,16 @@ The [libagdb project](https://github.com/libyal/libagdb) provides a library and 
 The [documentation project](https://github.com/libyal/documentation) provides a home for various file format working documents.
 
 ##### libagdb
-The [libagdb project](https://github.com/libyal/libagdb) provides a library and tooling for reading Windows SuperFetch database (AGDB) format. SuperFetch used by Windows, which we occasionally encounter in investigations.
+The [libagdb project](https://github.com/libyal/libagdb) provides a library and tooling for reading Windows SuperFetch database (AGDB) format.
 
 ##### libmdmp
-The [libmdmp project](https://github.com/libyal/libmdmp) provides a library and tooling for reading Windows Minidump (MDPM) format. Minidump is primarily used by Windows, which we occasionally encounter in investigations.
+The [libmdmp project](https://github.com/libyal/libmdmp) provides a library and tooling for reading Windows Minidump (MDPM) format.
 
 ##### esedb-kb
-The [esedb-kb project](https://github.com/libyal/esedb-kb) is dedicated to various Extensible Storage Engine (ESE) Database File resources initially intended for forensics analysis.
+The [esedb-kb project](https://github.com/libyal/esedb-kb) is dedicated to various Extensible Storage Engine (ESE) Database File resources.
 
 ##### libvslvm
-The [libvslvm project](https://github.com/libyal/libvslvm) provides a library and tooling for reading Linux Logical Volume Manager (LVM) volume system format. LVM is used by Linux, which we occasionally encounter in investigations.
+The [libvslvm project](https://github.com/libyal/libvslvm) provides a library and tooling for reading Linux Logical Volume Manager (LVM) volume system format.
 
 #### 2013
 ##### Digital Forensics Virtual File System (dfVFS)
@@ -61,23 +61,23 @@ The Digital Forensics Virtual File System or [dfVFS project](https://github.com/
 Though dfVFS is not a libyal project it is closely related. dfVFS relies on several libyal projects like libqcow and libvshadow and is used libyal projects like winreg-kb and winevt-kb.
 
 ##### libluksde
-The [libluksde project](https://github.com/libyal/libluksde) provides a library and tooling for reading LUKS Disk Encryption encrypted volumes. LUKS is used by Linux, which we occasionally encounter in investigations.
+The [libluksde project](https://github.com/libyal/libluksde) provides a library and tooling for reading LUKS Disk Encryption encrypted volumes.
 
 ##### libcreg
 The [libcreg project](https://github.com/libyal/libcreg) provides a library and tooling to support the Windows 9x/Me Registry File (CREG) format. The Windows Registry contain useful artifacts for incident response and forensic analysis.
 
 ##### winevt-kb
-The [winevt-kb project](https://github.com/libyal/winevt-kb) is dedicated to various Windows Event Log resources initially intended for forensics analysis.
+The [winevt-kb project](https://github.com/libyal/winevt-kb) is dedicated to various Windows Event Log resources.
 
 ##### winreg-kb
-The [winreg-kb project](https://github.com/libyal/winreg-kb) is dedicated to various Windows Registry resources initially intended for forensics analysis.
+The [winreg-kb project](https://github.com/libyal/winreg-kb) is dedicated to various Windows Registry resources.
 
 #### 2012
 ##### libfsrefs
-The [libfsrefs project](https://github.com/libyal/libfsrefs) provides a library support the Resilient File System (ReFS). The ReFs format has not been made public by Microsoft.
+The [libfsrefs project](https://github.com/libyal/libfsrefs) provides a library support the Resilient File System (ReFS).
 
 ##### libvhdi
-The [libvhdi project](https://github.com/libyal/libvhdi) provides a library and tooling for reading the Virtual Hard Disk (VHD) image format. VHD is used by various Microsoft virtualization products like Virtual PC, Virtual Server and Hyper-V Server, which we occasionally encounter in investigations.
+The [libvhdi project](https://github.com/libyal/libvhdi) provides a library and tooling for reading the Virtual Hard Disk (VHD) image format. VHD is used by various Microsoft virtualization products like Virtual PC, Virtual Server and Hyper-V Server.
 
 ##### libyal
 The [libyal project](https://github.com/libyal/libyal) provides an overview of the different projects and home for scripts to help maintain the projects.
@@ -109,7 +109,7 @@ The [libscca project](https://github.com/libyal/libscca) provides a library and 
 This project was previously known as libpf, but the name was changed due to name conflicts with existing projects.
 
 ##### libvshadow
-The [libvshadow project](https://github.com/libyal/libvshadow) provides a library and tooling for reading Volume Service Snapshot (VSS) volumes. As of Vista the Windows operating system can make snapshots of volumes using VSS. These snapshots can be used to reconstruct earlier versions of the file system and file data. The VSS format has not been made public by Microsoft.
+The [libvshadow project](https://github.com/libyal/libvshadow) provides a library and tooling for reading Volume Service Snapshot (VSS) volumes. As of Vista the Windows operating system can make snapshots of volumes using VSS. These snapshots can be used to reconstruct earlier versions of the file system and file data.
 
 ##### libqcow
 The [libqcow project](https://github.com/libyal/libqcow) provides a library and tooling to support the QEMU Copy-On-Write (QCOW) image format. It was initially created to be access QCOW images from other forensic tooling like the SleuthKit, but was extended with a FUSE mount tool to be less dependent on the roadmap of other projects.
@@ -119,20 +119,19 @@ The [libodraw project](https://github.com/libyal/libodraw) provides a library to
 
 #### 2010
 ##### libfsntfs
-The [libfsntfs project](https://github.com/libyal/libfsntfs) provides a library support the New Technology File System (NTFS). The NTFS format has not been made public by Microsoft.
+The [libfsntfs project](https://github.com/libyal/libfsntfs) provides a library support the New Technology File System (NTFS).
 
 ##### libfsclfs
-The [libfsclfs project](https://github.com/libyal/libfsclfs) provides a library support the Windows Common Log File System (CFLS). CLFS is a transaction journal/log format used in Transactional NTFS (TxF) and Transactional Registry (TxR). The project aims to look for artifacts useful for incident response and forensic analysis. The CLFS, TxF and TxR formats have not been made public by Microsoft.
+The [libfsclfs project](https://github.com/libyal/libfsclfs) provides a library support the Windows Common Log File System (CFLS). CLFS is a transaction journal/log format used in Transactional NTFS (TxF) and Transactional Registry (TxR). The project aims to look for artifacts useful for incident response and forensic analysis.
 
 ##### libwtcdb
-The [libwtcdb project](https://github.com/libyal/libwtcdb) provides a library to support the Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db). The thumbcache.db format has not been made public by Microsoft.
+The [libwtcdb project](https://github.com/libyal/libwtcdb) provides a library to support the Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db).
 
 ##### libnsfdb
-The [libnsfdb project](https://github.com/libyal/libnsfdb) provides a library and tools to read the Notes Storage Facility (NSF) database file format. The NSF database format is used in Lotus Notes/Domino files which contain useful artifacts for forensic analysis. The NSF format has not been made public by Lotus/IBM.
-This project currently only provides basic format access.
+The [libnsfdb project](https://github.com/libyal/libnsfdb) provides a library and tools to read the Notes Storage Facility (NSF) database file format. The NSF database format is used in Lotus Notes/Domino files.
 
 ##### libfwsi
-The [libfwsi project](https://github.com/libyal/libfwsi) provides a Windows Shell Item format as used in other file formats like Windows Shortcut files and the Windows Registry. The Shell Item format has not been made public by Microsoft.
+The [libfwsi project](https://github.com/libyal/libfwsi) provides a Windows Shell Item format as used in other file formats like Windows Shortcut files and the Windows Registry.
 
 ##### libfguid
 The [libfguid project](https://github.com/libyal/libfguid) provides a library to support the GUID/UUID format as used in other file formats. It was initially created to support the GUID format in libpff but proved to be useful in nearly every library that read a Windows format.
@@ -145,10 +144,10 @@ The [libsmraw project](https://github.com/libyal/libsmraw) provides a library an
 
 #### 2009
 ##### libesedb
-The [libesedb project](https://github.com/libyal/libesedb) provides a library and tooling to support the Extensible Storage Engine (ESE) database format. This database format is used by various subsystems in Microsoft products, e.g. Windows Search, Exchange Server, Active Directory. These databases contain useful artifacts for incident response and forensic analysis. The ESEDB format has not been made public by Microsoft.
+The [libesedb project](https://github.com/libyal/libesedb) provides a library and tooling to support the Extensible Storage Engine (ESE) database format. This database format is used by various subsystems in Microsoft products, e.g. Windows Search, Exchange Server, Active Directory. These databases contain useful artifacts for incident response and forensic analysis.
 
 ##### libvmdk
-The [libvmdk project](https://github.com/libyal/libvmdk) provides a library and tooling t to support the VMware Virtual Disk (VMDK) format. VMDK is used by various VMWare virtualization products like VMWare Workstation, VMWare Server and ESX Server, which we occasionally encounter in investigations.
+The [libvmdk project](https://github.com/libyal/libvmdk) provides a library and tooling t to support the VMware Virtual Disk (VMDK) format. VMDK is used by various VMWare virtualization products like VMWare Workstation, VMWare Server and ESX Server.
 
 ##### liblnk
 The [liblnk project](https://github.com/libyal/liblnk) provides a library and tooling to support the Windows Shortcut File (LNK) format. Shortcuts contain useful artifacts for incident response and forensic analysis.
@@ -157,10 +156,10 @@ The [liblnk project](https://github.com/libyal/liblnk) provides a library and to
 The [libregf project](https://github.com/libyal/libregf) provides a library and tooling to support the Windows NT Registry File (REGF) format. The Windows Registry contain useful artifacts for incident response and forensic analysis.
 
 ##### libmsiecf
-The [libmsiecf project](https://github.com/libyal/libmsiecf) provides a library and tooling to support the Microsoft Internet Explorer (MSIE) Cache File format. These files are also referred to index.dat files and can provide information about browsed history which are useful artifacts for incident response and forensic analysis. The index.dat format has not been made public by Microsoft.
+The [libmsiecf project](https://github.com/libyal/libmsiecf) provides a library and tooling to support the Microsoft Internet Explorer (MSIE) Cache File format. These files are also referred to index.dat files and can provide information about browsed history which are useful artifacts for incident response and forensic analysis.
 
 ##### libnk2
-The [libnk2 project](https://github.com/libyal/libnk2) provides a library and tooling to support the Nickfile (NK2) format. NK2 files are also known as the Outlook aliases files which contain useful artifacts for forensic analysis. The NK2 format has not been made public by Microsoft.
+The [libnk2 project](https://github.com/libyal/libnk2) provides a library and tooling to support the Nickfile (NK2) format. NK2 files are also known as the Outlook aliases files.
 
 ##### libfdatetime
 The [libfdatetime project](https://github.com/libyal/libfdatetime) provides a library to support various data and time formats as used in other file formats. It provides support for Windows filetime, DOS/FAT date and/or time, NSF Julian Day, Unix/POSIX 32-bit timestamp. It was initially created to support the various date time formats in libpff but proved to be useful in nearly every library that read a Windows format.
@@ -170,13 +169,13 @@ The [libbfio project](https://github.com/libyal/libbfio) provides a library to p
 
 #### 2008
 ##### libolecf
-The [libolecf project](https://github.com/libyal/libolecf) provides a library and tools to support the OLE 2 Compound File (OLECF) format. The OLECF format is used to store Microsoft Office files, the Windows XP thumbnail database (thumbs.db) and contain useful artifacts for forensic analysis.
+The [libolecf project](https://github.com/libyal/libolecf) provides a library and tools to support the OLE 2 Compound File (OLECF) format. The OLECF format is used to store Microsoft Office files, the Windows XP thumbnail database (thumbs.db).
 
 ##### libuna
 The [libuna project](https://github.com/libyal/libuna) provides a library and tooling for ASCII to Unicode conversion. It provides support for various Windows codepages, like 874, 932, 936, 949, 950, 1250 through 1258, the ISO 8859 and KOI8 codepages. Is also supports various Unicode encodings like UTF 7, 8, 16 and 32, and base 16, 32 and 64 encoding. The tooling also provides functionality to perform byte-order mark (BOM) and end of line conversions. It was initially created to support the various encodings in libpff but proved to be useful in nearly every library that read a Windows format.
 
 ##### libpff
-The [libpff project](https://github.com/libyal/libpff) provides a library to support the Personal Folder File (PFF) format and tooling to process such files. The PFF format is used in Outlook PST and OST files which contain useful artifacts for forensic analysis. It is a complete rewrite for forensic analysis purposes based on the versions of [libpst](http://www.five-ten-sg.com/libpst/) available at the time.
+The [libpff project](https://github.com/libyal/libpff) provides a library to support the Personal Folder File (PFF) format and tooling to process such files. The PFF format is used in Outlook PST and OST files. It is a complete rewrite for forensic analysis purposes based on the versions of [libpst](http://www.five-ten-sg.com/libpst/) available at the time.
 
 ##### libtableau
 The [libtableau project](https://github.com/libyal/libtableau) provides Linux/Unix library to support reading values from the Tableau(TM) forensic bridges (write blockers) based on [tableau-parm](http://projects.sentinelchicken.org/tableau-parm/).
@@ -190,4 +189,4 @@ The [libtableau project](https://github.com/libyal/libtableau) provides Linux/Un
 [revit06](https://github.com/libyal/reviveit) is a proof-of-concept file carving application. This carver implement the concept of file format carving to larger extent than carver tools before. It also is one of the first carvers that distinguishes between known fragments and completely carved files.
 
 ##### libewf
-The [libewf project](https://github.com/libyal/libewf) provides a library and tooling to support the Expert Witness Compression Format (EWF). It support various EWF variant from EnCase 1 to 7, FTK Imager (E01 and Ex01), SMART (s01) and Logical Evidence Files (L01 and Lx01). The extension to the EWF version 1 format have not been made public by Guidance Software. Guidance Software has published part of the EWF version 2 format specification.
+The [libewf project](https://github.com/libyal/libewf) provides a library and tooling to support the Expert Witness Compression Format (EWF). It support various EWF variant from EnCase 1 to 7, FTK Imager (E01 and Ex01), SMART (s01) and Logical Evidence Files (L01 and Lx01).
