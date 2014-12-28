@@ -80,6 +80,39 @@ The [libvhdi project](https://github.com/libyal/libvhdi) provides a library and 
 The [libyal project](https://github.com/libyal/libyal) provides an overview of the different projects and home for scripts to help maintain the projects.
 
 #### 2011
+##### libfvde
+The [libfvde project](https://github.com/libyal/libfvde) provides a library and tooling for reading FileVault2 Drive Encryption (FVDE) encrypted volumes. As of Lion the MacOS-X operating system provide the functionality to encrypt the system volume. The project aimed to provided more insight into this format and to the create tooling. Currently work is in progress to add support for CoreStorage encrypted non-system volumes and Mac OS X 10.8 support.
+
+##### libbde
+The [libbde project](https://github.com/libyal/libbde) provides a library and tooling for reading BitLocker Drive Encryption (BDE) encrypted volumes. As of Vista some version of the Windows operating system provide the functionality to encrypt the system volume. The project aimed to improve the currently available tooling, additionally it provided more insight into this format.
+
+##### libevtx
+The [libevtx project](https://github.com/libyal/libevtx) provides a library and tooling to read Windows EventLog (EVTX) files. The EVT format was superseded by the EVTX format in Windows Vista. The EVTX format used a binary XML variant with templating to store the events. The project aims to improve the currently available tooling.
+
+##### libevt
+The [libevt project](https://github.com/libyal/libevt) provides a library and tooling for reading Windows EventLog (EVT) files. The project aims to improve the currently available tooling. To fully reconstruct the event logs, information from the Windows Registry is needed to determine the name of the PE/COFF executable files that contain the event messages strings.
+
+During the project the additional cross-platform libraries libexe and libwrc were created for this purpose. Making this work cross-platform can be tricky because of the difference in case-sensitivity between the various operating systems and file systems.
+
+##### libexe
+The [libexe project](https://github.com/libyal/libexe) provides a library and tooling for reading DOS/Windows executable files. This functionality was initially needed for retrieving EventLog message strings from executable files.
+
+##### libwrc
+The [libwrc project](https://github.com/libyal/libwrc) provides a library and tooling reading resource structures from the .rsrc stream in PE/COFF files. This functionality was initially needed for retrieving EventLog message strings, which requires being able to parse part of the multi-language user interface (MUI) resources in PE/COFF executable files.
+
+##### libscca
+The [libscca project](https://github.com/libyal/libscca) provides a library and tooling to read Windows Prefetch (PF) files, which have a SCCA file signature. The project aims to improve the currently available tooling.
+
+This project was previously known as libpf, but the name was changed due to name conflicts with existing projects.
+
+##### libvshadow
+The [libvshadow project](https://github.com/libyal/libvshadow) provides a library and tooling for reading Volume Service Snapshot (VSS) volumes. As of Vista the Windows operating system can make snapshots of volumes using VSS. These snapshots can be used to reconstruct earlier versions of the file system and file data. The VSS format has not been made public by Microsoft.
+
+##### libqcow
+The [libqcow project](https://github.com/libyal/libqcow) provides a library and tooling to support the QEMU Copy-On-Write (QCOW) image format. It was initially created to be access QCOW images from other forensic tooling like the SleuthKit, but was extended with a FUSE mount tool to be less dependent on the roadmap of other projects.
+
+##### libodraw
+The [libodraw project](https://github.com/libyal/libodraw) provides a library to support the RAW optical disc images. These images a typical 'dd' or raw copies of optical discs like CD-ROM, DVD, BD that come in the form of BIN/CUE or ISO/CUE. It was initially created to be used in the tooling provided by libewf.
 
 #### 2010
 
