@@ -82,6 +82,29 @@ The [libyal project](https://github.com/libyal/libyal) provides an overview of t
 #### 2010
 
 #### 2009
+##### libesedb
+The [libesedb project](https://github.com/libyal/libesedb) provides a library and tooling to support the Extensible Storage Engine (ESE) database format. This database format is used by various subsystems in Microsoft products, e.g. Windows Search, Exchange Server, Active Directory. These databases contain useful artifacts for incident response and forensic analysis. The ESEDB format has not been made public by Microsoft.
+
+##### libvmdk
+The [libvmdk project](https://github.com/libyal/libvmdk) provides a library and tooling t to support the VMware Virtual Disk (VMDK) format. VMDK is used by various VMWare virtualization products like VMWare Workstation, VMWare Server and ESX Server, which we occasionally encounter in investigations.
+
+##### liblnk
+The [liblnk project](https://github.com/libyal/liblnk) provides a library and tooling to support the Windows Shortcut File (LNK) format. Shortcuts contain useful artifacts for incident response and forensic analysis.
+
+##### libregf
+The [libregf project](https://github.com/libyal/libregf) provides a library and tooling to support the Windows NT Registry File (REGF) format. The Windows Registry contain useful artifacts for incident response and forensic analysis.
+
+##### libmsiecf
+The [libmsiecf project](https://github.com/libyal/libmsiecf) provides a library and tooling to support the Microsoft Internet Explorer (MSIE) Cache File format. These files are also referred to index.dat files and can provide information about browsed history which are useful artifacts for incident response and forensic analysis. The index.dat format has not been made public by Microsoft.
+
+##### libnk2
+The [libnk2 project](https://github.com/libyal/libnk2) provides a library and tooling to support the Nickfile (NK2) format. NK2 files are also known as the Outlook aliases files which contain useful artifacts for forensic analysis. The NK2 format has not been made public by Microsoft.
+
+##### libfdatetime
+The [libfdatetime project](https://github.com/libyal/libfdatetime) provides a library to support various data and time formats as used in other file formats. It provides support for Windows filetime, DOS/FAT date and/or time, NSF Julian Day, Unix/POSIX 32-bit timestamp. It was initially created to support the various date time formats in libpff but proved to be useful in nearly every library that read a Windows format.
+
+##### libbfio
+The [libbfio project](https://github.com/libyal/libbfio) provides a library to provide basic file input/output abstraction. Libbfio is used in multiple other libraries like libewf, libmsiecf, libnk2, libolecf and libpff. It is used to chain I/O to support file-in-file access to e.g. interface with Python file-like objects.
 
 #### 2008
 ##### libolecf
