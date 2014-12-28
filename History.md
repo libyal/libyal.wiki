@@ -84,13 +84,13 @@ The [libyal project](https://github.com/libyal/libyal) provides an overview of t
 
 #### 2011
 ##### libfvde
-The [libfvde project](https://github.com/libyal/libfvde) provides a library and tooling for reading FileVault2 Drive Encryption (FVDE) encrypted volumes. As of Lion the MacOS-X operating system provide the functionality to encrypt the system volume. The project aimed to provided more insight into this format and to the create tooling. Currently work is in progress to add support for CoreStorage encrypted non-system volumes and Mac OS X 10.8 support.
+The [libfvde project](https://github.com/libyal/libfvde) provides a library and tooling for reading FileVault2 Drive Encryption (FVDE) encrypted volumes. As of Lion the MacOS-X operating system provide the functionality to encrypt the system volume.
 
 ##### libbde
-The [libbde project](https://github.com/libyal/libbde) provides a library and tooling for reading BitLocker Drive Encryption (BDE) encrypted volumes. As of Vista some version of the Windows operating system provide the functionality to encrypt the system volume. The project aimed to improve the currently available tooling, additionally it provided more insight into this format.
+The [libbde project](https://github.com/libyal/libbde) provides a library and tooling for reading BitLocker Drive Encryption (BDE) encrypted volumes. As of Vista some version of the Windows operating system provide the functionality to encrypt the system volume.
 
 ##### libevtx
-The [libevtx project](https://github.com/libyal/libevtx) provides a library and tooling to read Windows EventLog (EVTX) files. The EVT format was superseded by the EVTX format in Windows Vista. The EVTX format used a binary XML variant with templating to store the events. The project aims to improve the currently available tooling.
+The [libevtx project](https://github.com/libyal/libevtx) provides a library and tooling to read Windows EventLog (EVTX) files. The EVT format was superseded by the EVTX format in Windows Vista. The EVTX format used a binary XML variant with templating to store the events.
 
 ##### libevt
 The [libevt project](https://github.com/libyal/libevt) provides a library and tooling for reading Windows EventLog (EVT) files. The project aims to improve the currently available tooling. To fully reconstruct the event logs, information from the Windows Registry is needed to determine the name of the PE/COFF executable files that contain the event messages strings.
