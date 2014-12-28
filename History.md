@@ -73,6 +73,9 @@ The [winevt-kb project](https://github.com/libyal/winevt-kb) is dedicated to var
 The [winreg-kb project](https://github.com/libyal/winreg-kb) is dedicated to various Windows Registry resources initially intended for forensics analysis.
 
 #### 2012
+##### libfsrefs
+The [libfsrefs project](https://github.com/libyal/libfsrefs) provides a library support the Resilient File System (ReFS). The ReFs format has not been made public by Microsoft.
+
 ##### libvhdi
 The [libvhdi project](https://github.com/libyal/libvhdi) provides a library and tooling for reading the Virtual Hard Disk (VHD) image format. VHD is used by various Microsoft virtualization products like Virtual PC, Virtual Server and Hyper-V Server, which we occasionally encounter in investigations.
 
@@ -115,6 +118,12 @@ The [libqcow project](https://github.com/libyal/libqcow) provides a library and 
 The [libodraw project](https://github.com/libyal/libodraw) provides a library to support the RAW optical disc images. These images a typical 'dd' or raw copies of optical discs like CD-ROM, DVD, BD that come in the form of BIN/CUE or ISO/CUE. It was initially created to be used in the tooling provided by libewf.
 
 #### 2010
+##### libfsntfs
+The [libfsntfs project](https://github.com/libyal/libfsntfs) provides a library support the New Technology File System (NTFS). The NTFS format has not been made public by Microsoft.
+
+##### libfsclfs
+The [libfsclfs project](https://github.com/libyal/libfsclfs) provides a library support the Windows Common Log File System (CFLS). CLFS is a transaction journal/log format used in Transactional NTFS (TxF) and Transactional Registry (TxR). The project aims to look for artifacts useful for incident response and forensic analysis. The CLFS, TxF and TxR formats have not been made public by Microsoft.
+
 ##### libwtcdb
 The [libwtcdb project](https://github.com/libyal/libwtcdb) provides a library to support the Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db). The thumbcache.db format has not been made public by Microsoft.
 
