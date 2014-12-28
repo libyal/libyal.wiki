@@ -52,6 +52,11 @@ The resulting packages can be found in the current working directory.
 ## Build target: dpkg-source
 The dpkg-source build target can be used to build source deb files. For this the libyal-build script uses "debuild" and relies on "debhelper".
 
+To run:
+```
+python libyal/libyal-build.py dpkg-source
+```
+
 The dpkg-source build targed is similar to the dpkg build target and therefore the `prep-dpkg.sh` and `post-dpkg.sh` scripts can be used to prepare the dpkg packaging files and upload it to a PPA e.g.
 
 prep-dpkg.sh
