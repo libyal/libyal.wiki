@@ -58,6 +58,8 @@ The [libvslvm project](https://github.com/libyal/libvslvm) provides a library an
 ##### Digital Forensics Virtual File System (dfVFS)
 The Digital Forensics Virtual File System or [dfVFS project](https://github.com/log2timeline/dfvfs/) provides read-only access to file-system objects from various storage media types and file formats. The goal of dfVFS is to provide a generic interface for accessing file-system objects, for which it uses several back-ends that provide the actual implementation of the various storage media types, volume systems and file systems.
 
+Though dfVFS is not a libyal project it is closely related. dfVFS relies on several libyal projects like libqcow and libvshadow and is used libyal projects like winreg-kb and winevt-kb.
+
 ##### libluksde
 The [libluksde project](https://github.com/libyal/libluksde) provides a library and tooling for reading LUKS Disk Encryption encrypted volumes. LUKS is used by Linux, which we occasionally encounter in investigations.
 
