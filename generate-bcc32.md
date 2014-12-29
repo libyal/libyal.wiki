@@ -1,7 +1,7 @@
 # Introduction
 generate-bcc32 is a Unix shell script to create Borland's C++ Compiler 5.5 Makefiles for the libyal projects.
 
-[Borland's C++ Compiler 5.5](http://forms.embarcadero.com/BCC32CompilerDownload) is a freely available stand-alone build environment of Borland's C++ suite.
+Borland's C++ Compiler 5.5 is a [freely available](http://forms.embarcadero.com/BCC32CompilerDownload) stand-alone build environment of Borland's C++ suite.
 
 **Note that the usage of Borland's C++ Compiler 5.5 is discouraged for modern systems but might be the only option for some use cases.**
 
