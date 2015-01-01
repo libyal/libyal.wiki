@@ -107,6 +107,8 @@ Project | Description | Build status
 [libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk)
 
 # Utility libraries
+Several libraries for different "utility" functionality:
+
 Project | Description | Build status
 --- | --- | ---
 [libbfio](https://github.com/libyal/libbfio/wiki/) | basic file input/output abstraction | [![build status](https://travis-ci.org/libyal/libbfio.svg?branch=master)](https://travis-ci.org/libyal/libbfio)
