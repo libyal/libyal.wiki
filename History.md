@@ -37,7 +37,7 @@ A historical overview of the libyal projects and related publications, listed by
 ### Projects
 #### 2014
 ##### libsigscan
-The [libagdb project](https://github.com/libyal/libagdb) provides a library and tooling for binary signature scanning. It is C rewrite of the Python signature scanner used in [dfVFS](https://github.com/log2timeline/dfvfs) and [plaso](https://github.com/log2timeline/plaso) at the time.
+The [libsigscan project](https://github.com/libyal/libsigscan) provides a library and tooling for binary signature scanning. It is C rewrite of the Python signature scanner used in [dfVFS](https://github.com/log2timeline/dfvfs) and [plaso](https://github.com/log2timeline/plaso) at the time.
 
 ##### documentation
 The [documentation project](https://github.com/libyal/documentation) provides a home for various file format working documents.
