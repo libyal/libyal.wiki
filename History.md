@@ -46,7 +46,7 @@ The [documentation project](https://github.com/libyal/documentation) provides a 
 The [libagdb project](https://github.com/libyal/libagdb) provides a library and tooling for reading Windows SuperFetch database (AGDB) format.
 
 ##### libmdmp
-The [libmdmp project](https://github.com/libyal/libmdmp) provides a library and tooling for reading Windows Minidump (MDPM) format.
+The [libmdmp project](https://github.com/libyal/libmdmp) provides a library and tooling for reading Windows Minidump (MDMP) format.
 
 ##### esedb-kb
 The [esedb-kb project](https://github.com/libyal/esedb-kb) is dedicated to various Extensible Storage Engine (ESE) Database File resources.
