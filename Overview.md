@@ -3,20 +3,20 @@ This is an overview of the libyal projects, check the project sites themselves f
 # Cross-platform functionality
 Several libraries for cross-platform C functions:
 
-Project | Description | Build status
---- | --- | ---
-[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | [![build status](https://travis-ci.org/libyal/libcdata.svg?branch=master)](https://travis-ci.org/libyal/libcdata)
-[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | [![build status](https://travis-ci.org/libyal/libcdatetime.svg?branch=master)](https://travis-ci.org/libyal/libcdatetime)
-[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | [![build status](https://travis-ci.org/libyal/libcdirectory.svg?branch=master)](https://travis-ci.org/libyal/libcdirectory)
-[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | [![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)](https://travis-ci.org/libyal/libcerror) [![Build status](https://ci.appveyor.com/api/projects/status/13vtcjv2hftsr5wl?svg=true)](https://ci.appveyor.com/project/joachimmetz/libcerror)
-[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | [![build status](https://travis-ci.org/libyal/libclocale.svg?branch=master)](https://travis-ci.org/libyal/libclocale)
-[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | [![build status](https://travis-ci.org/libyal/libcnotify.svg?branch=master)](https://travis-ci.org/libyal/libcnotify)
-[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | [![build status](https://travis-ci.org/libyal/libcfile.svg?branch=master)](https://travis-ci.org/libyal/libcfile)
-[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | [![build status](https://travis-ci.org/libyal/libcpath.svg?branch=master)](https://travis-ci.org/libyal/libcpath)
-[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | [![build status](https://travis-ci.org/libyal/libcsplit.svg?branch=master)](https://travis-ci.org/libyal/libcsplit)
-[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | [![build status](https://travis-ci.org/libyal/libcstring.svg?branch=master)](https://travis-ci.org/libyal/libcstring)
-[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | [![build status](https://travis-ci.org/libyal/libcsystem.svg?branch=master)](https://travis-ci.org/libyal/libcsystem)
-[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | [![build status](https://travis-ci.org/libyal/libcthreads.svg?branch=master)](https://travis-ci.org/libyal/libcthreads)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | [![build status](https://travis-ci.org/libyal/libcdata.svg?branch=master)](https://travis-ci.org/libyal/libcdata) |
+[libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | [![build status](https://travis-ci.org/libyal/libcdatetime.svg?branch=master)](https://travis-ci.org/libyal/libcdatetime) |
+[libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | [![build status](https://travis-ci.org/libyal/libcdirectory.svg?branch=master)](https://travis-ci.org/libyal/libcdirectory) |
+[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | [![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)](https://travis-ci.org/libyal/libcerror) | [![Build status](https://ci.appveyor.com/api/projects/status/13vtcjv2hftsr5wl?svg=true)](https://ci.appveyor.com/project/joachimmetz/libcerror)
+[libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | [![build status](https://travis-ci.org/libyal/libclocale.svg?branch=master)](https://travis-ci.org/libyal/libclocale) |
+[libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | [![build status](https://travis-ci.org/libyal/libcnotify.svg?branch=master)](https://travis-ci.org/libyal/libcnotify) |
+[libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | [![build status](https://travis-ci.org/libyal/libcfile.svg?branch=master)](https://travis-ci.org/libyal/libcfile) |
+[libcpath](https://github.com/libyal/libcpath/wiki/) | path functions | [![build status](https://travis-ci.org/libyal/libcpath.svg?branch=master)](https://travis-ci.org/libyal/libcpath) |
+[libcsplit](https://github.com/libyal/libcsplit/wiki/) | split string functions | [![build status](https://travis-ci.org/libyal/libcsplit.svg?branch=master)](https://travis-ci.org/libyal/libcsplit) |
+[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | [![build status](https://travis-ci.org/libyal/libcstring.svg?branch=master)](https://travis-ci.org/libyal/libcstring) |
+[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | [![build status](https://travis-ci.org/libyal/libcsystem.svg?branch=master)](https://travis-ci.org/libyal/libcsystem) |
+[libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | [![build status](https://travis-ci.org/libyal/libcthreads.svg?branch=master)](https://travis-ci.org/libyal/libcthreads) | [![Build status](https://ci.appveyor.com/api/projects/status/k9ye91bxbnu6t2ug?svg=true)](https://ci.appveyor.com/project/joachimmetz/libcthreads)
 
 # Data formats
 Several libraries for different types of file format data:
