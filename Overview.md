@@ -8,7 +8,7 @@ Project | Description | Build status
 [libcdata](https://github.com/libyal/libcdata/wiki/) | generic data functions | [![build status](https://travis-ci.org/libyal/libcdata.svg?branch=master)](https://travis-ci.org/libyal/libcdata)
 [libcdatetime](https://github.com/libyal/libcdatetime/wiki/) | date and time functions | [![build status](https://travis-ci.org/libyal/libcdatetime.svg?branch=master)](https://travis-ci.org/libyal/libcdatetime)
 [libcdirectory](https://github.com/libyal/libcdirectory/wiki/) | directory functions | [![build status](https://travis-ci.org/libyal/libcdirectory.svg?branch=master)](https://travis-ci.org/libyal/libcdirectory)
-[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | [![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)](https://travis-ci.org/libyal/libcerror)
+[libcerror](https://github.com/libyal/libcerror/wiki/) | error functions  | [![build status](https://travis-ci.org/libyal/libcerror.svg?branch=master)](https://travis-ci.org/libyal/libcerror) [![Build status](https://ci.appveyor.com/api/projects/status/13vtcjv2hftsr5wl?svg=true)](https://ci.appveyor.com/project/joachimmetz/libcerror)
 [libclocale](https://github.com/libyal/libclocale/wiki/) | locale functions | [![build status](https://travis-ci.org/libyal/libclocale.svg?branch=master)](https://travis-ci.org/libyal/libclocale)
 [libcnotify](https://github.com/libyal/libcnotify/wiki/) | notification functions | [![build status](https://travis-ci.org/libyal/libcnotify.svg?branch=master)](https://travis-ci.org/libyal/libcnotify)
 [libcfile](https://github.com/libyal/libcfile/wiki/) | file functions | [![build status](https://travis-ci.org/libyal/libcfile.svg?branch=master)](https://travis-ci.org/libyal/libcfile)
