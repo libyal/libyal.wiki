@@ -53,7 +53,7 @@ Project | Description | Build status
 [libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | [![build status](https://travis-ci.org/libyal/libevtx.svg?branch=master)](https://travis-ci.org/libyal/libevtx)
 [libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | [![build status](https://travis-ci.org/libyal/libexe.svg?branch=master)](https://travis-ci.org/libyal/libexe)
 [liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | [![build status](https://travis-ci.org/libyal/liblnk.svg?branch=master)](https://travis-ci.org/libyal/liblnk)
-[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDPM) format | [![build status](https://travis-ci.org/libyal/libmdmp.svg?branch=master)](https://travis-ci.org/libyal/libmdmp)
+[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDMP) format | [![build status](https://travis-ci.org/libyal/libmdmp.svg?branch=master)](https://travis-ci.org/libyal/libmdmp)
 [libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | [![build status](https://travis-ci.org/libyal/libmsiecf.svg?branch=master)](https://travis-ci.org/libyal/libmsiecf)
 [libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | [![build status](https://travis-ci.org/libyal/libnk2.svg?branch=master)](https://travis-ci.org/libyal/libnk2)
 [libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | [![build status](https://travis-ci.org/libyal/libnsfdb.svg?branch=master)](https://travis-ci.org/libyal/libnsfdb)
