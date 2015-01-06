@@ -21,47 +21,47 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 # Data formats
 Several libraries for different types of file format data:
 
-Project | Description | Build status
---- | --- | ---
-[libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | [![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)](https://travis-ci.org/libyal/libcaes)
-[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | [![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)](https://travis-ci.org/libyal/libfcache)
-[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | [![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)](https://travis-ci.org/libyal/libfdata)
-[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | [![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)](https://travis-ci.org/libyal/libfdatetime)
-[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | [![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)](https://travis-ci.org/libyal/libfguid)
-[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | [![build status](https://travis-ci.org/libyal/libfmapi.svg?branch=master)](https://travis-ci.org/libyal/libfmapi)
-[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | [![build status](https://travis-ci.org/libyal/libfole.svg?branch=master)](https://travis-ci.org/libyal/libfole)
-[libftxf](https://github.com/libyal/libftxf/wiki/) | for Transactional NTFS (TxF) data types | [![build status](https://travis-ci.org/libyal/libftxf.svg?branch=master)](https://travis-ci.org/libyal/libftxf)
-[libftxr](https://github.com/libyal/libftxr/wiki/) | for Transactional Registry (TxR) data types | [![build status](https://travis-ci.org/libyal/libftxr.svg?branch=master)](https://travis-ci.org/libyal/libftxr)
-[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | [![build status](https://travis-ci.org/libyal/libfusn.svg?branch=master)](https://travis-ci.org/libyal/libfusn)
-[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | [![build status](https://travis-ci.org/libyal/libfvalue.svg?branch=master)](https://travis-ci.org/libyal/libfvalue)
-[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | [![build status](https://travis-ci.org/libyal/libfwevt.svg?branch=master)](https://travis-ci.org/libyal/libfwevt)
-[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | [![build status](https://travis-ci.org/libyal/libfwnt.svg?branch=master)](https://travis-ci.org/libyal/libfwnt)
-[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | [![build status](https://travis-ci.org/libyal/libfwps.svg?branch=master)](https://travis-ci.org/libyal/libfwps)
-[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | [![build status](https://travis-ci.org/libyal/libfwsi.svg?branch=master)](https://travis-ci.org/libyal/libfwsi)
-[libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | [![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)](https://travis-ci.org/libyal/libhmac)
-[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | [![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)](https://travis-ci.org/libyal/libuna)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | [![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)](https://travis-ci.org/libyal/libcaes) | 
+[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | [![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)](https://travis-ci.org/libyal/libfcache) | 
+[libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | [![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)](https://travis-ci.org/libyal/libfdata) | 
+[libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | [![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)](https://travis-ci.org/libyal/libfdatetime) | 
+[libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | [![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)](https://travis-ci.org/libyal/libfguid) | 
+[libfmapi](https://github.com/libyal/libfmapi/wiki/) | for MAPI data types | [![build status](https://travis-ci.org/libyal/libfmapi.svg?branch=master)](https://travis-ci.org/libyal/libfmapi) | 
+[libfole](https://github.com/libyal/libfole/wiki/) | for OLE data types | [![build status](https://travis-ci.org/libyal/libfole.svg?branch=master)](https://travis-ci.org/libyal/libfole) | 
+[libftxf](https://github.com/libyal/libftxf/wiki/) | for Transactional NTFS (TxF) data types | [![build status](https://travis-ci.org/libyal/libftxf.svg?branch=master)](https://travis-ci.org/libyal/libftxf) | 
+[libftxr](https://github.com/libyal/libftxr/wiki/) | for Transactional Registry (TxR) data types | [![build status](https://travis-ci.org/libyal/libftxr.svg?branch=master)](https://travis-ci.org/libyal/libftxr) | 
+[libfusn](https://github.com/libyal/libfusn/wiki/) | for Update Sequence Number (USN) Journal data types | [![build status](https://travis-ci.org/libyal/libfusn.svg?branch=master)](https://travis-ci.org/libyal/libfusn) | 
+[libfvalue](https://github.com/libyal/libfvalue/wiki/) | generic file value functions | [![build status](https://travis-ci.org/libyal/libfvalue.svg?branch=master)](https://travis-ci.org/libyal/libfvalue) | 
+[libfwevt](https://github.com/libyal/libfwevt/wiki/) | for Windows XML Event Log (EVTX) data types | [![build status](https://travis-ci.org/libyal/libfwevt.svg?branch=master)](https://travis-ci.org/libyal/libfwevt) | 
+[libfwnt](https://github.com/libyal/libfwnt/wiki/) | for Windows NT data types | [![build status](https://travis-ci.org/libyal/libfwnt.svg?branch=master)](https://travis-ci.org/libyal/libfwnt) | 
+[libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | [![build status](https://travis-ci.org/libyal/libfwps.svg?branch=master)](https://travis-ci.org/libyal/libfwps) | 
+[libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | [![build status](https://travis-ci.org/libyal/libfwsi.svg?branch=master)](https://travis-ci.org/libyal/libfwsi) | 
+[libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | [![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)](https://travis-ci.org/libyal/libhmac) | 
+[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | [![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)](https://travis-ci.org/libyal/libuna) | 
 
 # File formats
 Several libraries for different types of file formats:
 
-Project | Description | Build status
---- | --- | ---
-[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | [![build status](https://travis-ci.org/libyal/libagdb.svg?branch=master)](https://travis-ci.org/libyal/libagdb)
-[libcreg](https://github.com/libyal/libcreg/wiki/) | Windows 9x/Me Registry File (CREG) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**) |  
-[libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format | [![build status](https://travis-ci.org/libyal/libesedb.svg?branch=master)](https://travis-ci.org/libyal/libesedb)
-[libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | [![build status](https://travis-ci.org/libyal/libevt.svg?branch=master)](https://travis-ci.org/libyal/libevt)
-[libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | [![build status](https://travis-ci.org/libyal/libevtx.svg?branch=master)](https://travis-ci.org/libyal/libevtx)
-[libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | [![build status](https://travis-ci.org/libyal/libexe.svg?branch=master)](https://travis-ci.org/libyal/libexe)
-[liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | [![build status](https://travis-ci.org/libyal/liblnk.svg?branch=master)](https://travis-ci.org/libyal/liblnk)
-[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDMP) format | [![build status](https://travis-ci.org/libyal/libmdmp.svg?branch=master)](https://travis-ci.org/libyal/libmdmp)
-[libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | [![build status](https://travis-ci.org/libyal/libmsiecf.svg?branch=master)](https://travis-ci.org/libyal/libmsiecf)
-[libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | [![build status](https://travis-ci.org/libyal/libnk2.svg?branch=master)](https://travis-ci.org/libyal/libnk2)
-[libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | [![build status](https://travis-ci.org/libyal/libnsfdb.svg?branch=master)](https://travis-ci.org/libyal/libnsfdb)
-[libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | [![build status](https://travis-ci.org/libyal/libolecf.svg?branch=master)](https://travis-ci.org/libyal/libolecf)
-[libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | [![build status](https://travis-ci.org/libyal/libpff.svg?branch=master)](https://travis-ci.org/libyal/libpff)
-[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | [![build status](https://travis-ci.org/libyal/libregf.svg?branch=master)](https://travis-ci.org/libyal/libregf)
-[libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | [![build status](https://travis-ci.org/libyal/libscca.svg?branch=master)](https://travis-ci.org/libyal/libscca)
-[libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | [![build status](https://travis-ci.org/libyal/libwtcdb.svg?branch=master)](https://travis-ci.org/libyal/libwtcdb)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | [![build status](https://travis-ci.org/libyal/libagdb.svg?branch=master)](https://travis-ci.org/libyal/libagdb) | 
+[libcreg](https://github.com/libyal/libcreg/wiki/) | Windows 9x/Me Registry File (CREG) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**) | | 
+[libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format | [![build status](https://travis-ci.org/libyal/libesedb.svg?branch=master)](https://travis-ci.org/libyal/libesedb) | 
+[libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | [![build status](https://travis-ci.org/libyal/libevt.svg?branch=master)](https://travis-ci.org/libyal/libevt) | 
+[libevtx](https://github.com/libyal/libevtx/wiki/) | Windows XML Event Log (EVTX) format | [![build status](https://travis-ci.org/libyal/libevtx.svg?branch=master)](https://travis-ci.org/libyal/libevtx) | 
+[libexe](https://github.com/libyal/libexe/wiki/) | PE/COFF Executable (EXE) format | [![build status](https://travis-ci.org/libyal/libexe.svg?branch=master)](https://travis-ci.org/libyal/libexe) | 
+[liblnk](https://github.com/libyal/liblnk/wiki/) | Windows Shortcut File (LNK) format | [![build status](https://travis-ci.org/libyal/liblnk.svg?branch=master)](https://travis-ci.org/libyal/liblnk) | 
+[libmdmp](https://github.com/libyal/libmdmp/wiki/) | Windows Minidump (MDMP) format | [![build status](https://travis-ci.org/libyal/libmdmp.svg?branch=master)](https://travis-ci.org/libyal/libmdmp) | 
+[libmsiecf](https://github.com/libyal/libmsiecf/wiki/) | Microsoft Internet Explorer (MSIE) Cache File (index.dat) format | [![build status](https://travis-ci.org/libyal/libmsiecf.svg?branch=master)](https://travis-ci.org/libyal/libmsiecf) | 
+[libnk2](https://github.com/libyal/libnk2/wiki/) | Microsoft Outlook Nickfile (NK2) format | [![build status](https://travis-ci.org/libyal/libnk2.svg?branch=master)](https://travis-ci.org/libyal/libnk2) | 
+[libnsfdb](https://github.com/libyal/libnsfdb/wiki/) | Notes Storage Facility (NSF) database file format | [![build status](https://travis-ci.org/libyal/libnsfdb.svg?branch=master)](https://travis-ci.org/libyal/libnsfdb) | 
+[libolecf](https://github.com/libyal/libolecf/wiki/) | OLE 2 Compound File (OLECF) format | [![build status](https://travis-ci.org/libyal/libolecf.svg?branch=master)](https://travis-ci.org/libyal/libolecf) | 
+[libpff](https://github.com/libyal/libpff/wiki/) | Personal Folder File (PFF) format | [![build status](https://travis-ci.org/libyal/libpff.svg?branch=master)](https://travis-ci.org/libyal/libpff) | 
+[libregf](https://github.com/libyal/libregf/wiki/) | Windows NT Registry File (REGF) format | [![build status](https://travis-ci.org/libyal/libregf.svg?branch=master)](https://travis-ci.org/libyal/libregf) | 
+[libscca](https://github.com/libyal/libscca/wiki/) | Windows Prefetch File (SCCA) format | [![build status](https://travis-ci.org/libyal/libscca.svg?branch=master)](https://travis-ci.org/libyal/libscca) | 
+[libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | [![build status](https://travis-ci.org/libyal/libwtcdb.svg?branch=master)](https://travis-ci.org/libyal/libwtcdb) | 
 
 # In-file formats
 Several libraries for different types of in-file formats:
