@@ -64,6 +64,10 @@ prep-dpkg.sh
 export NAME="Joachim Metz";
 export EMAIL="joachim.metz@gmail.com";
 
+PROJECT=$1;
+VERSION=$2;
+ARCHITECTURE=$3;
+
 dch --urgency low --local ppa "Modifications for PPA release."
 dch --release trusty
 ```
