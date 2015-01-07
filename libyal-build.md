@@ -67,9 +67,9 @@ export EMAIL="joachim.metz@gmail.com";
 PROJECT=$1;
 VERSION=$2;
 ARCHITECTURE=$3;
+DISTRIBUTION="trusty";
 
-dch --urgency low --local ppa "Modifications for PPA release."
-dch --release trusty
+dch -v ${VERSION}-1ppa1~${DISTRIBUTION} --distribution ${DISTRIBUTION} --urgency low "Modifications for PPA release."
 ```
 
 post-dpkg.sh
