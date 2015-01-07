@@ -109,11 +109,11 @@ Project | Description | Build status
 # Utility libraries
 Several libraries for different "utility" functionality:
 
-Project | Description | Build status
---- | --- | ---
-[libbfio](https://github.com/libyal/libbfio/wiki/) | basic file input/output abstraction | [![build status](https://travis-ci.org/libyal/libbfio.svg?branch=master)](https://travis-ci.org/libyal/libbfio)
-[libsigscan](https://github.com/libyal/libbfio/wiki/) | binary signature scanning | [![build status](https://travis-ci.org/libyal/libsigscan.svg?branch=master)](https://travis-ci.org/libyal/libsigscan)
-[libtableau](https://github.com/libyal/libtableau/wiki/) | read metadata from Tableau(TM) forensic bridges (write blockers) | 
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libbfio](https://github.com/libyal/libbfio/wiki/) | basic file input/output abstraction | [![build status](https://travis-ci.org/libyal/libbfio.svg?branch=master)](https://travis-ci.org/libyal/libbfio) | [![Build status](https://ci.appveyor.com/api/projects/status/oo54jy6wtv83586v?svg=true)](https://ci.appveyor.com/project/joachimmetz/libbfio)
+[libsigscan](https://github.com/libyal/libbfio/wiki/) | binary signature scanning | [![build status](https://travis-ci.org/libyal/libsigscan.svg?branch=master)](https://travis-ci.org/libyal/libsigscan) | 
+[libtableau](https://github.com/libyal/libtableau/wiki/) | read metadata from Tableau(TM) forensic bridges (write blockers) | | 
 
 # Non-library projects
 * [Documentation](https://github.com/libyal/documentation); documentation on various formats
