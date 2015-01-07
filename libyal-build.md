@@ -77,8 +77,9 @@ post-dpkg.sh
 PROJECT=$1;
 VERSION=$2;
 ARCHITECTURE=$3;
+DISTRIBUTION="trusty";
 
-dput ppa:libyal/testing ../${PROJECT}_${VERSION}-1ppa1_${ARCHITECTURE}.changes
+dput ppa:libyal/testing ../${PROJECT}_${VERSION}-1ppa1~${DISTRIBUTION}_${ARCHITECTURE}.changes
 ```
 
 **Note that the source package needs to be signed and therefore a GPG key needs to be set for "${NAME} <${EMAIL}>".**
