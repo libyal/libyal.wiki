@@ -66,45 +66,45 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 # In-file formats
 Several libraries for different types of in-file formats:
 
-Project | Description | Build status
---- | --- | ---
-[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | [![build status](https://travis-ci.org/libyal/libmapidb.svg?branch=master)](https://travis-ci.org/libyal/libmapidb)
-[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | [![build status](https://travis-ci.org/libyal/libwrc.svg?branch=master)](https://travis-ci.org/libyal/libwrc)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | [![build status](https://travis-ci.org/libyal/libmapidb.svg?branch=master)](https://travis-ci.org/libyal/libmapidb) | 
+[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | [![build status](https://travis-ci.org/libyal/libwrc.svg?branch=master)](https://travis-ci.org/libyal/libwrc) | 
 
 # File system formats
 Several libraries for different types of file systems.
 
-Project | Description | Build status
---- | --- | ---
-[libfsclfs](https://github.com/libyal/libfsclfs/wiki/) | Common Log File System (CLFS) format | [![build status](https://travis-ci.org/libyal/libfsclfs.svg?branch=master)](https://travis-ci.org/libyal/libfsclfs)
-[libfshfs](https://github.com/libyal/libfshfs/wiki/) | Hierarchical File System (HFS) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSTXUyRFBlNTBSV1k/) only**) | 
-[libfsntfs](https://github.com/libyal/libfsntfs/wiki/) | New Technology File System (NTFS) format | [![build status](https://travis-ci.org/libyal/libfsntfs.svg?branch=master)](https://travis-ci.org/libyal/libfsntfs)
-[libfsrefs](https://github.com/libyal/libfsrefs/wiki/) | Resilient File System (ReFS) format | [![build status](https://travis-ci.org/libyal/libfsrefs.svg?branch=master)](https://travis-ci.org/libyal/libfsrefs)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libfsclfs](https://github.com/libyal/libfsclfs/wiki/) | Common Log File System (CLFS) format | [![build status](https://travis-ci.org/libyal/libfsclfs.svg?branch=master)](https://travis-ci.org/libyal/libfsclfs) | 
+[libfshfs](https://github.com/libyal/libfshfs/wiki/) | Hierarchical File System (HFS) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSTXUyRFBlNTBSV1k/) only**) | | 
+[libfsntfs](https://github.com/libyal/libfsntfs/wiki/) | New Technology File System (NTFS) format | [![build status](https://travis-ci.org/libyal/libfsntfs.svg?branch=master)](https://travis-ci.org/libyal/libfsntfs) | 
+[libfsrefs](https://github.com/libyal/libfsrefs/wiki/) | Resilient File System (ReFS) format | [![build status](https://travis-ci.org/libyal/libfsrefs.svg?branch=master)](https://travis-ci.org/libyal/libfsrefs) | 
 
 # Volume (system) formats
 Several libraries for different types of volume (system) formats:
 
-Project | Description | Build status
---- | --- | ---
-[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | [![build status](https://travis-ci.org/libyal/libbde.svg?branch=master)](https://travis-ci.org/libyal/libbde)
-[libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | [![build status](https://travis-ci.org/libyal/libfvde.svg?branch=master)](https://travis-ci.org/libyal/libfvde)
-[libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | [![build status](https://travis-ci.org/libyal/libluksde.svg?branch=master)](https://travis-ci.org/libyal/libluksde)
-[libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | [![build status](https://travis-ci.org/libyal/libvslvm.svg?branch=master)](https://travis-ci.org/libyal/libvslvm)
-[libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | [![build status](https://travis-ci.org/libyal/libvshadow.svg?branch=master)](https://travis-ci.org/libyal/libvshadow)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | [![build status](https://travis-ci.org/libyal/libbde.svg?branch=master)](https://travis-ci.org/libyal/libbde) | 
+[libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | [![build status](https://travis-ci.org/libyal/libfvde.svg?branch=master)](https://travis-ci.org/libyal/libfvde) | 
+[libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | [![build status](https://travis-ci.org/libyal/libluksde.svg?branch=master)](https://travis-ci.org/libyal/libluksde) | 
+[libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | [![build status](https://travis-ci.org/libyal/libvslvm.svg?branch=master)](https://travis-ci.org/libyal/libvslvm) | 
+[libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | [![build status](https://travis-ci.org/libyal/libvshadow.svg?branch=master)](https://travis-ci.org/libyal/libvshadow) | 
 
 # Storage media image formats
 Several libraries for different types of storage media image formats:
 
-Project | Description | Build status
---- | --- | ---
-[libewf](https://github.com/libyal/libewf/wiki/) | Expert Witness Compression Format (EWF) image format | [![build status](https://travis-ci.org/libyal/libewf.svg?branch=master)](https://travis-ci.org/libyal/libewf)
-[libhibr](https://github.com/libyal/libhibr/wiki/) | Windows Hibernation File (hiberfil.sys) format | [![build status](https://travis-ci.org/libyal/libhibr.svg?branch=master)](https://travis-ci.org/libyal/libhibr)
-[libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | [![build status](https://travis-ci.org/libyal/libodraw.svg?branch=master)](https://travis-ci.org/libyal/libodraw)
-[libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | [![build status](https://travis-ci.org/libyal/libqcow.svg?branch=master)](https://travis-ci.org/libyal/libqcow)
-[libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | [![build status](https://travis-ci.org/libyal/libsmdev.svg?branch=master)](https://travis-ci.org/libyal/libsmdev)
-[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | [![build status](https://travis-ci.org/libyal/libsmraw.svg?branch=master)](https://travis-ci.org/libyal/libsmraw)
-[libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | [![build status](https://travis-ci.org/libyal/libvhdi.svg?branch=master)](https://travis-ci.org/libyal/libvhdi)
-[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk)
+Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
+--- | --- | --- | ---
+[libewf](https://github.com/libyal/libewf/wiki/) | Expert Witness Compression Format (EWF) image format | [![build status](https://travis-ci.org/libyal/libewf.svg?branch=master)](https://travis-ci.org/libyal/libewf) | 
+[libhibr](https://github.com/libyal/libhibr/wiki/) | Windows Hibernation File (hiberfil.sys) format | [![build status](https://travis-ci.org/libyal/libhibr.svg?branch=master)](https://travis-ci.org/libyal/libhibr) | 
+[libodraw](https://github.com/libyal/libodraw/wiki/) | optical disc (split) RAW image format (bin/cue, iso/cue) | [![build status](https://travis-ci.org/libyal/libodraw.svg?branch=master)](https://travis-ci.org/libyal/libodraw) | 
+[libqcow](https://github.com/libyal/libqcow/wiki/) | QEMU Copy-On-Write (QCOW) image format | [![build status](https://travis-ci.org/libyal/libqcow.svg?branch=master)](https://travis-ci.org/libyal/libqcow) | 
+[libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | [![build status](https://travis-ci.org/libyal/libsmdev.svg?branch=master)](https://travis-ci.org/libyal/libsmdev) | 
+[libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | [![build status](https://travis-ci.org/libyal/libsmraw.svg?branch=master)](https://travis-ci.org/libyal/libsmraw) | 
+[libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | [![build status](https://travis-ci.org/libyal/libvhdi.svg?branch=master)](https://travis-ci.org/libyal/libvhdi) | 
+[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk) | 
 
 # Utility libraries
 Several libraries for different "utility" functionality:
