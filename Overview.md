@@ -39,7 +39,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libfwps](https://github.com/libyal/libfwps/wiki/) | for Windows Property Store data types | [![build status](https://travis-ci.org/libyal/libfwps.svg?branch=master)](https://travis-ci.org/libyal/libfwps) | 
 [libfwsi](https://github.com/libyal/libfwsi/wiki/) | for Windows Shell Item data types | [![build status](https://travis-ci.org/libyal/libfwsi.svg?branch=master)](https://travis-ci.org/libyal/libfwsi) | 
 [libhmac](https://github.com/libyal/libhmac/wiki/) | Hash-based Message Authentication Codes (HMAC) | [![build status](https://travis-ci.org/libyal/libhmac.svg?branch=master)](https://travis-ci.org/libyal/libhmac) | 
-[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | [![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)](https://travis-ci.org/libyal/libuna) | 
+[libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | [![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)](https://travis-ci.org/libyal/libuna) | [![Build status](https://ci.appveyor.com/api/projects/status/48eevji5d7rkoujv?svg=true)](https://ci.appveyor.com/project/joachimmetz/libuna)
 
 # File formats
 Several libraries for different types of file formats:
