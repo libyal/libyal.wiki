@@ -24,7 +24,7 @@ Several libraries for different types of file format data:
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
 [libcaes](https://github.com/libyal/libcaes/wiki/) | AES encryption functions | [![build status](https://travis-ci.org/libyal/libcaes.svg?branch=master)](https://travis-ci.org/libyal/libcaes) | 
-[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | [![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)](https://travis-ci.org/libyal/libfcache) | 
+[libfcache](https://github.com/libyal/libfcache/wiki/) | generic file data cache functions | [![build status](https://travis-ci.org/libyal/libfcache.svg?branch=master)](https://travis-ci.org/libyal/libfcache) | [![Build status](https://ci.appveyor.com/api/projects/status/3hwfwmrrgw5fi36l?svg=true)](https://ci.appveyor.com/project/joachimmetz/libfcache)
 [libfdata](https://github.com/libyal/libfdata/wiki/) | generic file data functions | [![build status](https://travis-ci.org/libyal/libfdata.svg?branch=master)](https://travis-ci.org/libyal/libfdata) | 
 [libfdatetime](https://github.com/libyal/libfdatetime/wiki/) | for date and time data types | [![build status](https://travis-ci.org/libyal/libfdatetime.svg?branch=master)](https://travis-ci.org/libyal/libfdatetime) | 
 [libfguid](https://github.com/libyal/libfguid/wiki/) | for GUID/UUID data types | [![build status](https://travis-ci.org/libyal/libfguid.svg?branch=master)](https://travis-ci.org/libyal/libfguid) | 
