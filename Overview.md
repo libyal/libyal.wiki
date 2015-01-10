@@ -104,7 +104,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libsmdev](https://github.com/libyal/libsmdev/wiki/) | storage media devices | [![build status](https://travis-ci.org/libyal/libsmdev.svg?branch=master)](https://travis-ci.org/libyal/libsmdev) | 
 [libsmraw](https://github.com/libyal/libsmraw/wiki/) | (split) RAW image format | [![build status](https://travis-ci.org/libyal/libsmraw.svg?branch=master)](https://travis-ci.org/libyal/libsmraw) | 
 [libvhdi](https://github.com/libyal/libvhdi/wiki/) | Virtual Hard Disk (VHD) image format | [![build status](https://travis-ci.org/libyal/libvhdi.svg?branch=master)](https://travis-ci.org/libyal/libvhdi) | 
-[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk) | 
+[libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk) | [![Build status](https://ci.appveyor.com/api/projects/status/v5bbdadsfac4vtre?svg=true)](https://ci.appveyor.com/project/joachimmetz/libvmdk)
 
 # Utility libraries
 Several libraries for different "utility" functionality:
