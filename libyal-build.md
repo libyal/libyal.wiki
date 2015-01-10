@@ -66,20 +66,22 @@ export EMAIL="joachim.metz@gmail.com";
 
 PROJECT=$1;
 VERSION=$2;
-ARCHITECTURE=$3;
-DISTRIBUTION="trusty";
+VERSION_SUFFIX=$3;
+DISTRIBUTION=$4;
+ARCHITECTURE=$5;
 
-dch -v ${VERSION}-1ppa1~${DISTRIBUTION} --distribution ${DISTRIBUTION} --urgency low "Modifications for PPA release."
+dch -v ${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION} --distribution ${DISTRIBUTION} --urgency low "Modifications for PPA release."
 ```
 
 post-dpkg.sh
 ```
 PROJECT=$1;
 VERSION=$2;
-ARCHITECTURE=$3;
-DISTRIBUTION="trusty";
+VERSION_SUFFIX=$3;
+DISTRIBUTION=$4;
+ARCHITECTURE=$5;
 
-dput ppa:libyal/testing ../${PROJECT}_${VERSION}-1ppa1~${DISTRIBUTION}_${ARCHITECTURE}.changes
+dput ppa:libyal/testing ../${PROJECT}_${VERSION}-1${VERSION_SUFFIX}~${DISTRIBUTION}_${ARCHITECTURE}.changes
 ```
 
 **Note that the source package needs to be signed and therefore a GPG key needs to be set for "${NAME} <${EMAIL}>".**
