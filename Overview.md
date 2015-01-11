@@ -68,8 +68,8 @@ Several libraries for different types of in-file formats:
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
-[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | [![build status](https://travis-ci.org/libyal/libmapidb.svg?branch=master)](https://travis-ci.org/libyal/libmapidb) | 
-[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | [![build status](https://travis-ci.org/libyal/libwrc.svg?branch=master)](https://travis-ci.org/libyal/libwrc) | 
+[libmapidb](https://github.com/libyal/libmapidb/wiki/) | Exchange MAPI database format | [![build status](https://travis-ci.org/libyal/libmapidb.svg?branch=master)](https://travis-ci.org/libyal/libmapidb) | [![Build status](https://ci.appveyor.com/api/projects/status/itf0vucy0l88788l?svg=true)](https://ci.appveyor.com/project/joachimmetz/libmapidb)
+[libwrc](https://github.com/libyal/libwrc/wiki/) | Windows Resource Compiler (WRC) format | [![build status](https://travis-ci.org/libyal/libwrc.svg?branch=master)](https://travis-ci.org/libyal/libwrc) | [![Build status](https://ci.appveyor.com/api/projects/status/5jq0ha277u1opinl?svg=true)](https://ci.appveyor.com/project/joachimmetz/libwrc)
 
 # File system formats
 Several libraries for different types of file systems.
