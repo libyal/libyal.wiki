@@ -46,7 +46,7 @@ Several libraries for different types of file formats:
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
-[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | [![build status](https://travis-ci.org/libyal/libagdb.svg?branch=master)](https://travis-ci.org/libyal/libagdb) | 
+[libagdb](https://github.com/libyal/libagdb/wiki/) | Windows SuperFetch database format | [![build status](https://travis-ci.org/libyal/libagdb.svg?branch=master)](https://travis-ci.org/libyal/libagdb) | [![Build status](https://ci.appveyor.com/api/projects/status/tkn6yy8by1n3c0lh?svg=true)](https://ci.appveyor.com/project/joachimmetz/libagdb)
 [libcreg](https://github.com/libyal/libcreg/wiki/) | Windows 9x/Me Registry File (CREG) format (**at the moment [documentation](https://googledrive.com/host/0B3fBvzttpiiSMzRWbE1EYzRWeDA/) only**) | | 
 [libesedb](https://github.com/libyal/libesedb/wiki/) | Extensible Storage Engine (ESE) Database File (EDB) format | [![build status](https://travis-ci.org/libyal/libesedb.svg?branch=master)](https://travis-ci.org/libyal/libesedb) | 
 [libevt](https://github.com/libyal/libevt/wiki/) | Windows Event Log (EVT) format | [![build status](https://travis-ci.org/libyal/libevt.svg?branch=master)](https://travis-ci.org/libyal/libevt) | 
