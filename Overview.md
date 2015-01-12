@@ -86,7 +86,7 @@ Several libraries for different types of volume (system) formats:
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
-[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | [![build status](https://travis-ci.org/libyal/libbde.svg?branch=master)](https://travis-ci.org/libyal/libbde) | 
+[libbde](https://github.com/libyal/libbde/wiki/) | BitLocker drive encryption (BDE) | [![build status](https://travis-ci.org/libyal/libbde.svg?branch=master)](https://travis-ci.org/libyal/libbde) | [![Build status](https://ci.appveyor.com/api/projects/status/s9iodhl9opo0s4gd?svg=true)](https://ci.appveyor.com/project/joachimmetz/libbde)
 [libfvde](https://github.com/libyal/libfvde/wiki/) | FileVault drive encryption (FVDE) | [![build status](https://travis-ci.org/libyal/libfvde.svg?branch=master)](https://travis-ci.org/libyal/libfvde) | 
 [libluksde](https://github.com/libyal/libluksde/wiki/) | LUKS Disk Encryption | [![build status](https://travis-ci.org/libyal/libluksde.svg?branch=master)](https://travis-ci.org/libyal/libluksde) | 
 [libvslvm](https://github.com/libyal/libvslvm/wiki/) | Linux Logical Volume Manager (LVM) volume system format | [![build status](https://travis-ci.org/libyal/libvslvm.svg?branch=master)](https://travis-ci.org/libyal/libvslvm) | 
