@@ -116,7 +116,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libtableau](https://github.com/libyal/libtableau/wiki/) | read metadata from Tableau(TM) forensic bridges (write blockers) | | 
 
 # Non-library projects
-* [Documentation](https://github.com/libyal/documentation); documentation on various formats
+* [Assorted](https://github.com/libyal/assorted); experimentation scripts and documentation on various formats
 * [ReviveIt (revit)](https://github.com/libyal/reviveit/); proof of concept file carver that uses the concept of Smart Carving
 
 # Knowledge base projects
