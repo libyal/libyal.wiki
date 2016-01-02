@@ -1,7 +1,7 @@
 This is an overview of the libyal projects, check the project sites themselves for more information about the status of the individual projects.
 
 # Cross-platform functionality
-Several libraries for cross-platform C functions:
+Several libraries for cross-platform C functions.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
@@ -19,7 +19,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libcthreads](https://github.com/libyal/libcthreads/wiki/) | threads functions | [![build status](https://travis-ci.org/libyal/libcthreads.svg?branch=master)](https://travis-ci.org/libyal/libcthreads) | [![Build status](https://ci.appveyor.com/api/projects/status/k9ye91bxbnu6t2ug?svg=true)](https://ci.appveyor.com/project/joachimmetz/libcthreads)
 
 # Data formats
-Several libraries for different types of file format data:
+Several libraries for different types of file format data.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
@@ -42,7 +42,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libuna](https://github.com/libyal/libuna/wiki/) | Unicode and ASCII (byte string) conversions | [![build status](https://travis-ci.org/libyal/libuna.svg?branch=master)](https://travis-ci.org/libyal/libuna) | [![Build status](https://ci.appveyor.com/api/projects/status/48eevji5d7rkoujv?svg=true)](https://ci.appveyor.com/project/joachimmetz/libuna)
 
 # File formats
-Several libraries for different types of file formats:
+Several libraries for different types of file formats.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
@@ -64,7 +64,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libwtcdb](https://github.com/libyal/libwtcdb/wiki/) | Windows (Vista/7) Explorer thumbnail cache database format (thumbcache.db) | [![build status](https://travis-ci.org/libyal/libwtcdb.svg?branch=master)](https://travis-ci.org/libyal/libwtcdb) | [![Build status](https://ci.appveyor.com/api/projects/status/syap8vch6ktkr1wk?svg=true)](https://ci.appveyor.com/project/joachimmetz/libwtcdb)
 
 # In-file formats
-Several libraries for different types of in-file formats:
+Several libraries for different types of in-file formats.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
@@ -83,7 +83,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libfsrefs](https://github.com/libyal/libfsrefs/wiki/) | Resilient File System (ReFS) format | [![build status](https://travis-ci.org/libyal/libfsrefs.svg?branch=master)](https://travis-ci.org/libyal/libfsrefs) | [![Build status](https://ci.appveyor.com/api/projects/status/fldm7fjdohijmc93?svg=true)](https://ci.appveyor.com/project/joachimmetz/libfsrefs)
 
 # Volume (system) formats
-Several libraries for different types of volume (system) formats:
+Several libraries for different types of volume (system) formats.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
@@ -94,7 +94,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libvshadow](https://github.com/libyal/libvshadow/wiki/) | Volume Shadow Snapshot (VSS) format | [![build status](https://travis-ci.org/libyal/libvshadow.svg?branch=master)](https://travis-ci.org/libyal/libvshadow) | [![Build status](https://ci.appveyor.com/api/projects/status/ey4ng7bkrp4mwxk1?svg=true)](https://ci.appveyor.com/project/joachimmetz/libvshadow)
 
 # Storage media image formats
-Several libraries for different types of storage media image formats:
+Several libraries for different types of storage media image formats.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
@@ -109,7 +109,7 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libvmdk](https://github.com/libyal/libvmdk/wiki/) | VMware Virtual Disk (VMDK) format | [![build status](https://travis-ci.org/libyal/libvmdk.svg?branch=master)](https://travis-ci.org/libyal/libvmdk) | [![Build status](https://ci.appveyor.com/api/projects/status/v5bbdadsfac4vtre?svg=true)](https://ci.appveyor.com/project/joachimmetz/libvmdk)
 
 # Utility libraries
-Several libraries for different "utility" functionality:
+Several libraries for different "utility" functionality.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com)
 --- | --- | --- | ---
