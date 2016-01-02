@@ -1,5 +1,13 @@
 This is a status overview of the libyal projects.
-
+* [M4 scripts](#m4-scripts)
+* [Cross-platform functionality](#cross-platform-functionality)
+* [Data formats](#data-formats)
+* [File formats](#file-formats)
+* [In-file formats](#in-file-formats)
+* [File system formats](#file-system-formats)
+* [Volume (system) formats](#volume-(system)-formats)
+* [Storage media image formats](#storage-media-image-formats)
+* [Utility libraries](#utility-libraries)
 # M4 scripts
 
 ## common.m4
