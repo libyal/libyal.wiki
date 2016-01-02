@@ -1,6 +1,6 @@
 This is a status overview of the libyal projects.
 * [M4 scripts](Status#m4-scripts)
-** [common.m4](Status#common.m4)
+  * [common.m4](Status#common.m4)
 ** [libbfio.m4](Status#libbfio.m4)
 ** [libcaes.m4](Status#libcaes.m4)
 ** [libcdata.m4](Status#libcdata.m4)
