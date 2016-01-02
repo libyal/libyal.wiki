@@ -111,7 +111,6 @@ Version | Used by
 
 Version | Used by
 --- | ---
-missing | libvshadow
 20150825 | libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm<br>libewf, libhibr, libphdi, libqcow, libsmraw, libvhdi, libvmdk
 20150412 | libfsext
 
@@ -131,7 +130,6 @@ Version | Used by
 
 Version | Used by
 --- | ---
-missing | libagdb, libevt, libevtx, libmdmp, libscca<br>libwrc
 20120414 | libesedb, libnk2, libpff
 
 ## libfole.m4
@@ -206,7 +204,6 @@ Version | Used by
 
 Version | Used by
 --- | ---
-missing | libevtx
 20120414 | libesedb
 
 ## libodraw.m4
