@@ -120,11 +120,12 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libtableau](https://github.com/libyal/libtableau/wiki/) | read metadata from Tableau(TM) forensic bridges (write blockers) |  | 
 
 # Non-library projects
-* [Assorted](https://github.com/libyal/assorted); experimentation scripts and documentation on various formats
-* [ReviveIt (revit)](https://github.com/libyal/reviveit/); proof of concept file carver that uses the concept of Smart Carving
+
+* [assorted](https://github.com/libyal/assorted); Assorted documentation, scripts and tools
+* [ReviveIt (revit)](https://github.com/libyal/reviveit); Proof of concept file carver that uses Smart Carving
 
 # Knowledge base projects
-* [esedb-kb](https://github.com/libyal/esedb-kb/wiki/); Extensible Storage Engine (ESE) Database File Knowledge Base
-* [winevt-kb](https://github.com/libyal/winevt-kb/wiki/); Windows Event Log Knowledge Base
-* [winreg-kb](https://github.com/libyal/winreg-kb/wiki/); Windows Registry Knowledge Base
 
+* [esedb-kb](https://github.com/libyal/esedb-kb); Extensible Storage Engine (ESE) Database File Knowledge Base
+* [winevt-kb](https://github.com/libyal/winevt-kb); Windows Event Log Knowledge Base
+* [winreg-kb](https://github.com/libyal/winreg-kb); Windows Registry Knowledge Base
