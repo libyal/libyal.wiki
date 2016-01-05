@@ -359,8 +359,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160105 | libcdata, libcdatetime, libclocale, libcnotify, libcsplit
-20151221 | libcthreads<br>libuna<br>libcdirectory<br>libsigscan<br>libfdata, libfvalue, libfwevt, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libevt, libevtx, libexe, liblnk, libmsiecf, libolecf, libregf, libscca<br>libfsntfs<br>libbde, libvslvm<br>libqcow, libvmdk<br>assorted
+20160105 | libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit
+20151221 | libuna<br>libcdirectory<br>libsigscan<br>libfdata, libfvalue, libfwevt, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libevt, libevtx, libexe, liblnk, libmsiecf, libolecf, libregf, libscca<br>libfsntfs<br>libbde, libvslvm<br>libqcow, libvmdk<br>assorted
 20150904 | libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfwnt, libfwps<br>libesedb, libmdmp, libnk2, libnsfdb, libpff, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsrefs<br>libfvde, libluksde, libvshadow, libvsmbr<br>libewf, libhibr, libodraw, libphdi, libsmdev, libsmraw, libvhdi
 20150407 | libfsext
 
@@ -407,8 +407,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160105 | libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit
-20151221 | libcerror<br>libuna<br>libcdirectory<br>libsigscan<br>libfdata, libfvalue, libfwevt, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libevt, libevtx, libexe, liblnk, libmsiecf, libolecf, libregf, libscca<br>libfsntfs<br>libbde, libvslvm<br>libqcow, libvmdk<br>assorted
+20160105 | libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit
+20151221 | libuna<br>libcdirectory<br>libsigscan<br>libfdata, libfvalue, libfwevt, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libevt, libevtx, libexe, liblnk, libmsiecf, libolecf, libregf, libscca<br>libfsntfs<br>libbde, libvslvm<br>libqcow, libvmdk<br>assorted
 20150101 | libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfwnt, libfwps<br>libesedb, libmdmp, libnk2, libnsfdb, libpff, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsrefs<br>libfvde, libluksde, libvshadow, libvsmbr<br>libewf, libhibr, libodraw, libphdi, libsmdev, libsmraw, libvhdi
 
 ## libcsystem
