@@ -1,5 +1,9 @@
 This is a status overview of the libyal projects.
-* [SH scripts](Status#sh-scripts)
+* [Scripts](Status#scripts)
+  * [autogen.ps1](Status#autogenps1)
+  * [autogen.sh](Status#autogensh)
+  * [runtests.sh](Status#runtestssh)
+  * [setup.py](Status#setuppy)
 * [M4 scripts](Status#m4-scripts)
   * [common.m4](Status#commonm4)
   * [libbfio.m4](Status#libbfiom4)
@@ -125,6 +129,36 @@ This is a status overview of the libyal projects.
   * [libtableau](Status#libtableau)
 
 # SH scripts
+
+## autogen.ps1
+
+Version | Used by
+--- | ---
+20150105 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+
+## autogen.sh
+
+Version | Used by
+--- | ---
+20160106 | libevt, libevtx, liblnk, libregf
+20141007 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted
+
+## runtests.sh
+
+Version | Used by
+--- | ---
+20160106 | libevt, libevtx, liblnk, libregf
+20151219 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libfsntfs<br>libbde, libvshadow, libvslvm<br>libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted
+20141218 | libmapidb, libwrc<br>libfsclfs, libfsext, libfsrefs<br>libfvde, libluksde, libvsmbr<br>libewf, libhibr, libodraw
+
+## setup.py
+
+Version | Used by
+--- | ---
+20160107 | libevt, libevtx, liblnk, libregf
+20151228 | libesedb, libmsiecf, libolecf, libscca
+20151219 | libsigscan<br>libfwps, libfwsi<br>libcaes<br>libexe<br>libfsntfs<br>libbde, libvshadow<br>libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20151005 | libfvde
 
 # M4 scripts
 
