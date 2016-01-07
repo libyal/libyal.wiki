@@ -1,4 +1,5 @@
 This is a status overview of the libyal projects.
+* [SH scripts](Status#sh-scripts)
 * [M4 scripts](Status#m4-scripts)
   * [common.m4](Status#commonm4)
   * [libbfio.m4](Status#libbfiom4)
@@ -122,6 +123,8 @@ This is a status overview of the libyal projects.
   * [libbfio](Status#libbfio)
   * [libsigscan](Status#libsigscan)
   * [libtableau](Status#libtableau)
+
+# SH scripts
 
 # M4 scripts
 
@@ -654,7 +657,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160103 | 
+20160107 | 
 
 ## libexe
 
@@ -710,7 +713,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160106 | 
+20160107 | 
 20150105 | libevt, libevtx
 
 ## libscca
