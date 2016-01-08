@@ -147,16 +147,16 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160106 | libevt, libevtx, liblnk, libmsiecf, libregf<br>libvslvm
-20151219 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libbde, libvshadow<br>libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted
+20160106 | libevt, libevtx, liblnk, libmsiecf, libregf<br>libvslvm<br>libqcow, libsmdev, libsmraw
+20151219 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libbde, libvshadow<br>libphdi, libvhdi, libvmdk<br>assorted
 20141218 | libfvde, libluksde, libvsmbr<br>libewf, libhibr, libodraw
 
 ## setup.py
 
 Version | Used by
 --- | ---
-20160107 | libevt, libevtx, liblnk, libmsiecf, libolecf, libregf
-20151228 | libesedb, libscca<br>libfsntfs<br>libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20160107 | libevt, libevtx, liblnk, libmsiecf, libolecf, libregf<br>libqcow, libsmdev, libsmraw
+20151228 | libesedb, libscca<br>libfsntfs<br>libvhdi, libvmdk
 20151219 | libsigscan<br>libfwps, libfwsi<br>libcaes<br>libexe<br>libbde, libvshadow<br>libphdi
 20151005 | libfvde
 
