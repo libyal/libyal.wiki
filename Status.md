@@ -140,24 +140,24 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160106 | libevt, libevtx, liblnk, libmsiecf, libolecf, libregf<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libvslvm<br>libqcow, libsmdev, libsmraw, libvhdi, libvmdk
-20141007 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libpff, libscca, libwtcdb<br>libbde, libfvde, libluksde, libvshadow, libvsmbr<br>libewf, libhibr, libodraw, libphdi<br>assorted
+20160106 | libsigscan<br>libevt, libevtx, liblnk, libmsiecf, libolecf, libregf<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libvslvm<br>libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20141007 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libpff, libscca, libwtcdb<br>libbde, libfvde, libluksde, libvshadow, libvsmbr<br>libewf, libhibr, libodraw, libphdi<br>assorted
 
 ## runtests.sh
 
 Version | Used by
 --- | ---
-20160106 | libevt, libevtx, liblnk, libmsiecf, libregf<br>libvslvm<br>libqcow, libsmdev, libsmraw
-20151219 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libbde, libvshadow<br>libphdi, libvhdi, libvmdk<br>assorted
+20160106 | libsigscan<br>libevt, libevtx, liblnk, libmsiecf, libregf<br>libvslvm<br>libqcow, libsmdev, libsmraw
+20151219 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsntfs, libfsrefs<br>libbde, libvshadow<br>libphdi, libvhdi, libvmdk<br>assorted
 20141218 | libfvde, libluksde, libvsmbr<br>libewf, libhibr, libodraw
 
 ## setup.py
 
 Version | Used by
 --- | ---
-20160107 | libevt, libevtx, liblnk, libmsiecf, libolecf, libregf<br>libqcow, libsmdev, libsmraw
+20160107 | libsigscan<br>libevt, libevtx, liblnk, libmsiecf, libolecf, libregf<br>libqcow, libsmdev, libsmraw
 20151228 | libesedb, libscca<br>libfsntfs<br>libvhdi, libvmdk
-20151219 | libsigscan<br>libfwps, libfwsi<br>libcaes<br>libexe<br>libbde, libvshadow<br>libphdi
+20151219 | libfwps, libfwsi<br>libcaes<br>libexe<br>libbde, libvshadow<br>libphdi
 20151005 | libfvde
 
 # M4 scripts
@@ -864,7 +864,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160108 | 
+20160109 | 
 20150105 | libewf
 
 ## libsmraw
@@ -900,4 +900,4 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160105 | 
+20160109 | 
