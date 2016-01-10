@@ -147,16 +147,16 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160106 | libcdata<br>libsigscan<br>libevt, libevtx, liblnk, libmsiecf, libregf, libscca<br>libfsntfs<br>libvshadow, libvslvm<br>libqcow, libsmdev, libsmraw, libvhdi, libvmdk
-20151219 | libcstring, libcerror, libcthreads<br>libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libexe, libmdmp, libnk2, libnsfdb, libolecf, libpff, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsrefs<br>libbde, libfvde, libluksde, libvsmbr<br>libewf, libhibr, libodraw, libphdi<br>assorted
+20160106 | libcdata<br>libsigscan<br>libfwsi<br>libesedb, libevt, libevtx, libexe, liblnk, libmsiecf, libregf, libscca<br>libfsntfs<br>libvshadow, libvslvm<br>libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20151219 | libcstring, libcerror, libcthreads<br>libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps<br>libcaes, libhmac<br>libagdb, libcreg, libmdmp, libnk2, libnsfdb, libolecf, libpff, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfsrefs<br>libbde, libfvde, libluksde, libvsmbr<br>libewf, libhibr, libodraw, libphdi<br>assorted
 
 ## setup.py
 
 Version | Used by
 --- | ---
-20160107 | libsigscan<br>libevt, libevtx, liblnk, libmsiecf, libolecf, libregf, libscca<br>libfsntfs<br>libvshadow, libvslvm<br>libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
-20151228 | libesedb<br>libbde, libfvde
-20151219 | libfwps, libfwsi<br>libcaes<br>libexe
+20160107 | libsigscan<br>libfwsi<br>libesedb, libevt, libevtx, libexe, liblnk, libmsiecf, libolecf, libregf, libscca<br>libfsntfs<br>libvshadow, libvslvm<br>libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20151228 | libbde, libfvde
+20151219 | libfwps<br>libcaes
 
 # M4 scripts
 
@@ -601,6 +601,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
+20160110 | 
 20160106 | libcreg, liblnk, libregf
 
 ## libhmac
@@ -633,7 +634,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160107 | 
+20160110 | 
 
 ## libevt
 
@@ -651,7 +652,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160107 | 
+20160110 | 
 20150118 | libevt, libevtx
 20150105 | libwrc
 
@@ -788,7 +789,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20160109 | 
+20160110 | 
 
 ## libvsmbr
 
