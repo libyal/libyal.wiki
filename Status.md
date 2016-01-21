@@ -1,5 +1,6 @@
 This is a status overview of the libyal projects.
-* [Configuration files](Status#configuration)
+* [Configurations](Status#configurations)
+  * [.gitignore](Status#gitignore)
 * [Scripts](Status#scripts)
   * [autogen.ps1](Status#autogenps1)
   * [autogen.sh](Status#autogensh)
@@ -132,6 +133,16 @@ This is a status overview of the libyal projects.
   * [libtableau](Status#libtableau)
 
 # Configurations
+
+## .gitignore
+
+Version | Used by
+--- | ---
+missing | esedb-kb, winevt-kb, winreg-kb
+libsmdev | libsmdev
+20151228 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libsigscan<br>libcaes<br>liblnk<br>libvslvm
+20150927 | libesedb, libevt, libevtx, libexe, libmsiecf, libnk2, libolecf, libregf<br>libfsntfs<br>libphdi, libvhdi<br>assorted
+20150725 | libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libmdmp, libnsfdb, libpff, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfshfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvsmbr<br>libewf, libhibr, libodraw, libqcow, libsmraw, libvmdk
 
 # Scripts
 
