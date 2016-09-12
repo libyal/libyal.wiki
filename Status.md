@@ -137,6 +137,13 @@ This is a status overview of the libyal projects.
   * [libbfio](Status#libbfio)
   * [libsigscan](Status#libsigscan)
   * [libtableau](Status#libtableau)
+* [Test scripts](Status#test-scripts)
+  * [test_api_functions.ps1](Status#test_api_functionsps1)
+  * [test_api_functions.sh](Status#test_api_functionssh)
+  * [test_api_types.ps1](Status#test_api_typesps1)
+  * [test_api_types.sh](Status#test_api_typessh)
+  * [test_python_functions.sh](Status#test_python_functionssh)
+  * [test_set_ascii_codepage.sh](Status#test_set_ascii_codepagesh)
 
 # Configurations
 
@@ -178,8 +185,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-missing | libcthreads<br>libcdata
-20160911 | libcerror
+20160911 | libcerror, libcthreads<br>libcdata
 
 ## runtests.sh
 
@@ -972,3 +978,39 @@ Version | Used by
 Version | Used by
 --- | ---
 20080511 | 
+
+## test_api_functions.ps1
+
+Version | Used by
+--- | ---
+20160912 | libcerror, libcthreads<br>libcdata
+
+## test_api_functions.sh
+
+Version | Used by
+--- | ---
+20160420 | libcstring, libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath, libcsystem<br>libbfio, libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libfmapi, libfole, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libodraw, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+
+## test_api_types.ps1
+
+Version | Used by
+--- | ---
+20160912 | libcerror, libcthreads<br>libcdata
+
+## test_api_types.sh
+
+Version | Used by
+--- | ---
+20160327 | libcerror, libcthreads<br>libcdata, libcdatetime, libcsplit<br>libcdirectory, libcfile<br>libsigscan<br>libfcache, libfdata, libfdatetime, libfguid, libftxf, libftxr, libfusn, libfvalue<br>libhmac
+
+## test_python_functions.sh
+
+Version | Used by
+--- | ---
+20160420 | libcaes<br>libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmsiecf, libnk2, libolecf, libpff, libregf, libscca<br>libwrc<br>libfsntfs<br>libbde, libluksde, libvshadow<br>libewf, libqcow, libsmraw, libvhdi, libvmdk
+
+## test_set_ascii_codepage.sh
+
+Version | Used by
+--- | ---
+20160328 | libcreg, libevt, libevtx, libexe, liblnk, libmsiecf, libnk2, libolecf, libpff, libregf<br>libwrc<br>libodraw
