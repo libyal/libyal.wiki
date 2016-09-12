@@ -50,7 +50,6 @@ This is a status overview of the libyal projects.
   * [libuna.m4](Status#libunam4)
   * [libuuid.m4](Status#libuuidm4)
   * [libwrc.m4](Status#libwrcm4)
-  * [libxml2.m4](Status#libxml2m4)
   * [pthread.m4](Status#pthreadm4)
   * [python.m4](Status#pythonm4)
   * [tests.m4](Status#testsm4)
@@ -454,12 +453,6 @@ Version | Used by
 Version | Used by
 --- | ---
 20120501 | libevt, libevtx
-
-## libxml2.m4
-
-Version | Used by
---- | ---
-20121217 | 
 
 ## pthread.m4
 
