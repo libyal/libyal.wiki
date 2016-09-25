@@ -1,6 +1,6 @@
 The following is a rough roadmap for the libyal projects:
 
-* Continue to automate code/project maintenance
+* [Improve source management](https://github.com/libyal/libyal/projects/2)
 * [Improve test coverage](https://github.com/libyal/libyal/projects/1)
 * Implement thread safety
 * [Improve project documentation](https://github.com/libyal/libscca/issues/3)
