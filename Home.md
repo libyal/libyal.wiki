@@ -1,3 +1,5 @@
+libyal is a collection of libraries that are used to access various data formats, such as the OLE Compound File or NT File System. The original use case for the libraries is for analyzing data formats or their content for analysis in the context of digital forensics and incident response (DFIR).
+
 The name libyal was initially a pun on the naming theme of the various library projects. Now it serves the purpose of providing an [Overview](https://github.com/libyal/libyal/wiki/Overview) of the available projects in a single location and as a home for scripts to help maintain the projects.
 
 If you think the world needs more libraries add a [feature request](https://github.com/libyal/libyal/issues); who knows.
