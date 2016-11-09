@@ -8,4 +8,5 @@ The libyal projects use the following project status indications:
 * **experimental**; still very much work in progress, things will very likely break and change;
 * **alpha**; code is a bit more mature than experimental but still work in progress, things will likely change;
 * **beta**; code is fairly mature, things will less likely change and should have basic test coverage;
-* **stable**; code is mature and should have fair test coverage.
+* **stable**; code is mature and should have fair test coverage;
+* **deperated**; code has been replaced by an alternative solution and is considered end-of-life.
