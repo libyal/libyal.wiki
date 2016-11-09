@@ -24,7 +24,6 @@ This is a status overview of the libyal projects.
   * [libcnotify.m4](Status#libcnotifym4)
   * [libcpath.m4](Status#libcpathm4)
   * [libcsplit.m4](Status#libcsplitm4)
-  * [libcstring.m4](Status#libcstringm4)
   * [libcsystem.m4](Status#libcsystemm4)
   * [libcthreads.m4](Status#libcthreadsm4)
   * [libexe.m4](Status#libexem4)
@@ -296,12 +295,6 @@ Version | Used by
 --- | ---
 20130406 | libcpath<br>libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk
 20120701 | assorted
-
-## libcstring.m4
-
-Version | Used by
---- | ---
-20141014 | 
 
 ## libcsystem.m4
 
