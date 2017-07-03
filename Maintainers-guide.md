@@ -17,3 +17,4 @@ python setup.py sdist upload -r pypitest
 ### Also see:
 
 * [How to submit a package to PyPI](http://peterdowns.com/posts/first-time-with-pypi.html)
+* [Migrating to PyPI.org](https://packaging.python.org/guides/migrating-to-pypi-org)
