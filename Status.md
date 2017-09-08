@@ -135,7 +135,7 @@ This is a status overview of the libyal projects.
   * [libbfio](Status#libbfio)
   * [libsigscan](Status#libsigscan)
   * [libtableau](Status#libtableau)
-* [Legacy projects, which will be discontinued](Status#legacy-projects,-which-will-be-discontinued)
+* [Legacy projects](Status#legacy-projects)
   * [libcstring](Status#libcstring)
   * [libcsystem](Status#libcsystem)
   * [libewf-legacy](Status#libewf-legacy)
@@ -991,7 +991,7 @@ Version | Used by
 --- | ---
 20170903 | 
 
-# Legacy projects, which will be discontinued
+# Legacy projects
 
 ## libcstring
 

@@ -122,8 +122,8 @@ Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https:/
 [libsigscan](https://github.com/libyal/libsigscan/wiki/) | binary signature scanning | [![Build status](https://travis-ci.org/libyal/libsigscan.svg?branch=master)](https://travis-ci.org/libyal/libsigscan) | [![Build status](https://ci.appveyor.com/api/projects/status/b2duexcst7xv00pd?svg=true)](https://ci.appveyor.com/project/joachimmetz/libsigscan) | [![codecov](https://codecov.io/gh/libyal/libsigscan/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/libsigscan) | [![Coverity Scan Build Status](https://scan.coverity.com/projects/13596/badge.svg)](https://scan.coverity.com/projects/libyal-libsigscan)
 [libtableau](https://github.com/libyal/libtableau/wiki/) | read metadata from Tableau(TM) forensic bridges (write blockers) | [![Build status](https://travis-ci.org/libyal/libtableau.svg?branch=master)](https://travis-ci.org/libyal/libtableau) | [![Build status](https://ci.appveyor.com/api/projects/status/k1m0m2flqahmnvv0?svg=true)](https://ci.appveyor.com/project/joachimmetz/libtableau) | [![codecov](https://codecov.io/gh/libyal/libtableau/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/libtableau) | 
 
-# Legacy projects, which will be discontinued
-.
+# Legacy projects
+Projects that will be discontinued.
 
 Project | Description | [Travis-CI](https://travis-ci.org/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/) | [Coverity](https://scan.coverity.com/)
 --- | --- | --- | --- | --- | ---
