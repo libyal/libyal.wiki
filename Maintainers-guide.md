@@ -4,11 +4,6 @@ Set up `.pypirc` to have both `pypitest` and `pypi`.
 
 Always first test changes on `pypitest` before making changes to `pypi`.
 
-To register a project or update its metadata run:
-```
-python setup.py register -r pypitest
-```
-
 To upload a new release:
 ```
 python setup.py sdist upload -r pypitest
