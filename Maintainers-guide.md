@@ -11,7 +11,7 @@ python setup.py sdist upload -r pypitest
 
 ## PyPI
 
-Set up `.pypirc` to have both `pypitest` and `pypi`.
+Set up `.pypirc` to `pypi`.
 
 Always first test changes on `pypitest` before making changes to `pypi`.
 
