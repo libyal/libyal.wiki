@@ -13,8 +13,6 @@ python setup.py sdist upload -r pypitest
 
 Set up `.pypirc` to `pypi`.
 
-Always first test changes on `pypitest` before making changes to `pypi`.
-
 To upload a new release:
 ```
 rm -rf build/ dist/
