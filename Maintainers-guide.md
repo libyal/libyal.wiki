@@ -22,9 +22,10 @@ python setup.py sdist
 DIST_PACKAGE=`ls -1 dist/*.tar.gz`
 gpg --armor --detach-sign --output ${DIST_PACKAGE}.asc ${DIST_PACKAGE}
 ```
+
 To upload a new release to pypitest:
 ```
-twine upload --repository-url https://test.pypi.org/legacy/ ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
+twine upload --repository pypitest ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
 ```
 
 To upload a new release to pypi:
