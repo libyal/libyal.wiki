@@ -12,7 +12,6 @@ python setup.py sdist upload -r pypitest
 ## PyPI
 
 Set up `.pypirc` to have both `pypitest` and `pypi`.
-Also see: [Packaging and Distributing Projects - Create an account](https://packaging.python.org/tutorials/distributing-packages/#create-an-account)
 
 Always first test changes on `pypitest` before making changes to `pypi`.
 
@@ -29,3 +28,6 @@ twine upload ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
 
 * [How to submit a package to PyPI](http://peterdowns.com/posts/first-time-with-pypi.html)
 * [Migrating to PyPI.org](https://packaging.python.org/guides/migrating-to-pypi-org)
+* [Packaging and Distributing Projects - Create an account](https://packaging.python.org/tutorials/distributing-packages/#create-an-account)
+* [Packaging and Distributing Projects - Upload your distributions](https://packaging.python.org/tutorials/distributing-packages/#upload-your-distributions)
+
