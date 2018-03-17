@@ -13,12 +13,16 @@ python setup.py sdist upload -r pypitest
 
 Set up `.pypirc` to `pypi`.
 
-To upload a new release:
+To create a new release:
 ```
 rm -rf build/ dist/
 python setup.py sdist
 DIST_PACKAGE=`ls -1 dist/*.tar.gz`
 gpg --armor --detach-sign --output ${DIST_PACKAGE}.asc ${DIST_PACKAGE}
+```
+
+To upload a new release:
+```
 twine upload ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
 ```
 
