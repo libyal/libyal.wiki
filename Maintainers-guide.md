@@ -1,4 +1,4 @@
-## PyPI
+## PyPI legacy
 
 Set up `.pypirc` to have both `pypitest` and `pypi`.
 
@@ -7,6 +7,22 @@ Always first test changes on `pypitest` before making changes to `pypi`.
 To upload a new release:
 ```
 python setup.py sdist upload -r pypitest
+```
+
+## PyPI
+
+Set up `.pypirc` to have both `pypitest` and `pypi`.
+Also see: [Packaging and Distributing Projects - Create an account](https://packaging.python.org/tutorials/distributing-packages/#create-an-account)
+
+Always first test changes on `pypitest` before making changes to `pypi`.
+
+To upload a new release:
+```
+rm -rf build/ dist/
+python setup.py sdist
+DIST_PACKAGE=`ls -1 dist/*.tar.gz`
+gpg --armor --detach-sign --output ${DIST_PACKAGE}.asc ${DIST_PACKAGE}
+twine upload ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
 ```
 
 ### Also see:
