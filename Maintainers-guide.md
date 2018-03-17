@@ -11,7 +11,9 @@ python setup.py sdist upload -r pypitest
 
 ## PyPI
 
-Set up `.pypirc` to `pypi`.
+Set up `.pypirc` to have both `pypitest` and `pypi`.
+
+Always first test changes on `pypitest` before making changes to `pypi`.
 
 To create a new release:
 ```
@@ -20,8 +22,12 @@ python setup.py sdist
 DIST_PACKAGE=`ls -1 dist/*.tar.gz`
 gpg --armor --detach-sign --output ${DIST_PACKAGE}.asc ${DIST_PACKAGE}
 ```
+To upload a new release to pypitest:
+```
+twine upload --repository-url https://test.pypi.org/legacy/ ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
+```
 
-To upload a new release:
+To upload a new release to pypi:
 ```
 twine upload ${DIST_PACKAGE} ${DIST_PACKAGE}.asc
 ```
