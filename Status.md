@@ -152,7 +152,7 @@ This is a status overview of the libyal projects.
 Version | Used by
 --- | ---
 missing | dtfabric, winevt-kb, winreg-kb
-20171105 | libsigscan<br>libfwnt, libfwps, libfwsi<br>libcaes<br>libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmsiecf, libnk2, libolecf, libpff, libregf, libscca<br>libwrc<br>libfsext, libfshfs, libfsntfs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libmodi, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20180317 | libsigscan<br>libfwnt, libfwps, libfwsi<br>libcaes<br>libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmsiecf, libnk2, libolecf, libpff, libregf, libscca<br>libwrc<br>libfsext, libfshfs, libfsntfs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libmodi, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
 20160316 | libewf-legacy
 
 # M4 scripts
@@ -180,7 +180,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20170904 | libbfio, libsigscan<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libewf-legacy
+20180316 | libbfio, libsigscan<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
+20170904 | libewf-legacy
 20160108 | assorted
 
 ## libcdatetime.m4
@@ -241,8 +242,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180217 | libcreg, libesedb, libexe, liblnk, libmdmp, libmsiecf, libolecf, libregf
-20170903 | libcpath<br>libbfio, libsigscan<br>libhmac<br>libagdb, libevt, libevtx, libnk2, libnsfdb, libpff, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
+20180217 | libcpath<br>libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk
+20170903 | libewf-legacy
 20120701 | assorted
 
 ## libcthreads.m4
@@ -262,7 +263,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20170904 | libfdata<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
+20170904 | libfdata<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 
 ## libfcrypto.m4
 
@@ -275,7 +276,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20170905 | libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
+20180316 | libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk
+20170905 | libewf-legacy
 
 ## libfdatetime.m4
 
@@ -293,7 +295,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20170906 | libesedb, libnk2, libpff
+20180405 | libnk2, libpff
+20170906 | libesedb
 
 ## libfole.m4
 
@@ -323,8 +326,9 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180108 | libfvde
-20130409 | libcreg, libolecf, libregf<br>libbde, libluksde, libvshadow, libvslvm<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
+20180403 | libewf, libhibr
+20180108 | libfvde, libluksde, libvshadow, libvslvm<br>libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk
+20130409 | libcreg, libolecf, libregf<br>libbde<br>libewf-legacy
 
 ## libfusn.m4
 
@@ -342,6 +346,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
+20180404 | 
 20170908 | libevt, libevtx<br>libwrc
 
 ## libfwnt.m4
@@ -355,7 +360,8 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180217 | libfwsi<br>liblnk, libolecf
+20180404 | liblnk
+20180217 | libfwsi<br>libolecf
 
 ## libfwsi.m4
 
@@ -463,89 +469,78 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180215 | 
-20180103 | libbfio, libsigscan<br>libfwps, libfwsi<br>libcreg, libevt, libevtx, libnk2<br>libwrc<br>libfsclfs, libfshfs, libfsrefs<br>libbde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libodraw, libphdi, libqcow, libsmdev, libvhdi
-20180102 | libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt<br>libagdb, libesedb, libexe, liblnk, libmdmp, libmsiecf, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libewf-legacy
-20171014 | libfsntfs
+20180326 | 
+20180102 | libbfio, libsigscan<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 20170828 | assorted
 
 ## libcdatetime
 
 Version | Used by
 --- | ---
-20180216 | 
-20180105 | libuna<br>libewf
-20170609 | libewf-legacy
+20180326 | 
+20170609 | libuna<br>libewf<br>libewf-legacy
 
 ## libcdirectory
 
 Version | Used by
 --- | ---
-20180216 | 
-20171004 | libevt, libevtx<br>libphdi
-20170104 | libmodi
+20180326 | 
+20170104 | libevt, libevtx<br>libmodi, libphdi
 
 ## libcerror
 
 Version | Used by
 --- | ---
-20180314 | 
-20180102 | libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath<br>libbfio, libsigscan<br>libfcache, libfcrypto, libfdata, libfdatetime, libfguid, libfmapi, libfole, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfshfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libcsystem, libewf-legacy, libtableau
-20171107 | libfsntfs
+20180326 | 
+20180102 | libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath<br>libbfio, libsigscan<br>libfcache, libfcrypto, libfdata, libfdatetime, libfguid, libfmapi, libfole, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libcsystem, libewf-legacy, libtableau
 20170828 | assorted
 
 ## libcfile
 
 Version | Used by
 --- | ---
-20180216 | 
-20180102 | libuna<br>libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsrefs<br>libbde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libvhdi
-20171006 | libfsntfs
+20180326 | 
+20180102 | libuna<br>libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk
 20170828 | assorted
-20170105 | libwtcdb<br>libfvde<br>libsmraw, libvmdk<br>libewf-legacy
+20170105 | libewf-legacy
 
 ## libclocale
 
 Version | Used by
 --- | ---
-20180217 | 
-20171006 | libuna<br>libbfio, libsigscan<br>libfwps<br>libcreg, libevt, libevtx, libnk2<br>libwrc<br>libfsclfs, libfshfs, libfsntfs, libfsrefs<br>libbde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libodraw, libphdi, libqcow, libsmdev, libvhdi<br>libtableau
+20180326 | 
 20170828 | assorted
-20170105 | libcdirectory, libcfile, libcpath<br>libhmac<br>libagdb, libesedb, libexe, liblnk, libmdmp, libmsiecf, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libcsystem, libewf-legacy
+20170105 | libuna<br>libcdirectory, libcfile, libcpath<br>libbfio, libsigscan<br>libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libcsystem, libewf-legacy, libtableau
 
 ## libcnotify
 
 Version | Used by
 --- | ---
-20180217 | 
-20180102 | libuna<br>libcfile<br>libbfio, libsigscan<br>libfdata, libfmapi, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfshfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libcsystem, libewf-legacy, libtableau
-20171006 | libfsntfs
+20180326 | 
+20180102 | libuna<br>libcfile<br>libbfio, libsigscan<br>libfdata, libfmapi, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libcsystem, libewf-legacy, libtableau
 20170902 | assorted
 
 ## libcpath
 
 Version | Used by
 --- | ---
-20180217 | 
-20180103 | libsigscan<br>libcreg, libevt, libevtx, libnk2<br>libwrc<br>libfsclfs, libfsrefs<br>libbde, libluksde, libvshadow<br>libewf, libodraw, libphdi, libvhdi
-20171210 | libbfio<br>libhmac<br>libagdb, libesedb, libexe, liblnk, libmdmp, libmsiecf, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libfsext, libfshfs, libfsntfs<br>libfvde, libvslvm, libvsmbr<br>libhibr, libmodi, libqcow, libsmraw, libvmdk<br>libewf-legacy
+20180326 | 
+20171210 | libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 
 ## libcsplit
 
 Version | Used by
 --- | ---
-20180218 | 
-20180103 | libcpath<br>libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
-20171021 | libfsntfs
+20180326 | 
+20180103 | libcpath<br>libbfio, libsigscan<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 
 ## libcthreads
 
 Version | Used by
 --- | ---
-20180215 | 
-20171111 | libbfio, libsigscan<br>libfwps, libfwsi<br>libcreg, libevt, libevtx, libnk2<br>libwrc<br>libfsclfs, libfshfs, libfsntfs, libfsrefs<br>libbde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libodraw, libphdi, libqcow, libsmdev, libvhdi<br>libtableau
+20180326 | 
 20170828 | assorted
-20170101 | libcdata<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt<br>libagdb, libesedb, libexe, liblnk, libmdmp, libmsiecf, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libewf-legacy
+20170101 | libcdata<br>libbfio, libsigscan<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libewf-legacy, libtableau
 
 # Data formats
 
@@ -553,17 +548,16 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180108 | libbde, libluksde<br>libewf
-20171007 | libqcow
-20170110 | libfvde<br>libewf-legacy
+20180327 | 
+20180108 | libbde, libfvde, libluksde<br>libewf, libqcow
+20170110 | libewf-legacy
 
 ## libfcache
 
 Version | Used by
 --- | ---
-20180219 | 
-20171005 | libcreg, libevt, libevtx<br>libwrc<br>libfsclfs, libfshfs, libfsntfs, libfsrefs<br>libbde, libluksde, libvslvm<br>libewf, libphdi, libqcow, libvhdi
-20170111 | libfdata<br>libagdb, libesedb, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libewf-legacy
+20180327 | 
+20170111 | libfdata<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 
 ## libfcrypto
 
@@ -576,130 +570,115 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180219 | 
-20171103 | libcreg, libevt, libevtx<br>libwrc<br>libfsclfs, libfshfs, libfsntfs, libfsrefs<br>libbde, libluksde, libvslvm<br>libewf, libphdi, libqcow, libvhdi
-20170112 | libagdb, libesedb, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libewf-legacy
+20180327 | 
+20170112 | libagdb, libcreg, libesedb, libevt, libevtx, libexe, libmdmp, libnsfdb, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 
 ## libfdatetime
 
 Version | Used by
 --- | ---
-20180219 | 
-20180116 | libfmapi, libfvalue, libfwevt, libfwps, libfwsi<br>libagdb, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfsrefs<br>libbde, libvshadow<br>libhibr
-20171219 | libftxf, libftxr, libfusn<br>libfshfs
-20171006 | libfsntfs
+20180327 | 
+20180116 | libfmapi, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwps, libfwsi<br>libagdb, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libvshadow<br>libhibr
 
 ## libfguid
 
 Version | Used by
 --- | ---
-20180219 | libfmapi<br>libesedb, liblnk, libmsiecf
-20180109 | libftxf, libftxr, libfwps, libfwsi<br>libevt, libevtx, libnk2<br>libwrc<br>libfsclfs, libfsrefs<br>libbde, libluksde, libvshadow<br>libewf, libvhdi
-20171126 | libfshfs, libfsntfs
-20170112 | libfplist, libfvalue, libfwevt<br>libolecf, libpff<br>libfsext<br>libfvde<br>libmodi<br>libewf-legacy
+20180328 | 
+20180219 | libfmapi, libfplist, libftxf, libftxr, libfvalue, libfwevt, libfwps, libfwsi<br>libesedb, libevt, libevtx, liblnk, libmsiecf, libnk2, libolecf, libpff<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow<br>libewf, libmodi, libvhdi
+20170112 | libewf-legacy
 
 ## libfmapi
 
 Version | Used by
 --- | ---
-20180220 | 
-20180128 | libnk2
-20170112 | libesedb, libpff
+20180331 | 
+20170112 | libesedb, libnk2, libpff
 
 ## libfole
 
 Version | Used by
 --- | ---
-20180220 | 
-20171006 | libfwps, libfwsi
-20170502 | liblnk, libmsiecf, libolecf
+20180331 | 
+20170502 | libfwps, libfwsi<br>liblnk, libmsiecf, libolecf
 
 ## libfplist
 
 Version | Used by
 --- | ---
-20180223 | 
-20180125 | libmodi
-20180108 | libfvde
+20180331 | 
+20180125 | libfvde<br>libmodi
 
 ## libftxf
 
 Version | Used by
 --- | ---
-20180224 | 
-20170509 | libfsclfs
+20180331 | 
+20170113 | libfsclfs
 
 ## libftxr
 
 Version | Used by
 --- | ---
-20180225 | 
-20170510 | libfsclfs
+20180331 | 
+20170113 | libfsclfs
 
 ## libfusn
 
 Version | Used by
 --- | ---
-20180226 | 
-20171105 | libftxf, libftxr<br>libfsclfs, libfsntfs, libfsrefs
+20180331 | 
+20170314 | libftxf, libftxr<br>libfsclfs, libfsntfs, libfsrefs
 
 ## libfvalue
 
 Version | Used by
 --- | ---
-20180227 | 
-20180122 | libfplist, libfwevt<br>libesedb, libevt, libevtx, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libscca, libwtcdb<br>libwrc<br>libewf, libmodi, libsmraw, libvmdk<br>libewf-legacy
-20171008 | libbde, libvslvm
-20170113 | libfvde
+20180331 | 
+20180122 | libfplist, libfwevt<br>libesedb, libevt, libevtx, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libscca<br>libwrc<br>libbde, libfvde, libvslvm<br>libewf, libmodi, libsmraw, libvmdk<br>libewf-legacy
 
 ## libfwevt
 
 Version | Used by
 --- | ---
-20180228 | 
+20180331 | 
 20180124 | libevt, libevtx<br>libwrc
 
 ## libfwnt
 
 Version | Used by
 --- | ---
-20180301 | 
-20180117 | libfmapi, libfvalue<br>libagdb, libesedb, libevt, libevtx, libnk2, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsrefs<br>libhibr
-20171127 | libfsntfs
+20180331 | 
+20180117 | libfmapi, libfvalue<br>libagdb, libesedb, libevt, libevtx, libnk2, libpff, libregf, libscca<br>libwrc<br>libfsclfs, libfsntfs, libfsrefs<br>libhibr
 20170829 | assorted
 
 ## libfwps
 
 Version | Used by
 --- | ---
-20180302 | 
-20171106 | libfwsi
-20170116 | liblnk, libolecf
+20180330 | libfwsi<br>liblnk, libolecf
 
 ## libfwsi
 
 Version | Used by
 --- | ---
-20180303 | 
-20171103 | liblnk
+20180330 | liblnk
 
 ## libhmac
 
 Version | Used by
 --- | ---
-20180129 | libluksde
-20171007 | libbde<br>libewf, libodraw
+20180331 | 
 20170829 | assorted
-20170117 | libfvde<br>libsmraw<br>libewf-legacy
+20170117 | libbde, libfvde, libluksde<br>libewf, libodraw, libsmraw<br>libewf-legacy
 
 ## libuna
 
 Version | Used by
 --- | ---
-20180129 | libsigscan<br>libnk2<br>libfsrefs<br>libluksde, libvshadow<br>libphdi, libsmdev<br>libtableau
-20171007 | libbfio<br>libftxf, libftxr, libfusn, libfwps, libfwsi<br>libcreg, libevt, libevtx<br>libwrc<br>libfsclfs, libfshfs, libfsntfs<br>libbde, libvslvm, libvsmbr<br>libewf, libodraw, libqcow, libvhdi
+20180401 | 
 20170829 | assorted
-20170825 | libcdirectory, libcfile, libcpath<br>libfmapi, libfplist, libfvalue, libfwevt<br>libhmac<br>libagdb, libesedb, libexe, liblnk, libmdmp, libmsiecf, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libcsystem, libewf-legacy
+20170825 | libcdirectory, libcfile, libcpath<br>libbfio, libsigscan<br>libfmapi, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>libcsystem, libewf-legacy, libtableau
 
 # File formats
 
@@ -707,99 +686,99 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180217 | 
+20180401 | 
 
 ## libcreg
 
 Version | Used by
 --- | ---
-20180306 | 
+20180401 | 
 
 ## libesedb
 
 Version | Used by
 --- | ---
-20180315 | 
+20180401 | 
 
 ## libevt
 
 Version | Used by
 --- | ---
-20180125 | 
+20180401 | 
 
 ## libevtx
 
 Version | Used by
 --- | ---
-20180125 | 
+20180401 | 
 
 ## libexe
 
 Version | Used by
 --- | ---
-20180310 | 
+20180402 | 
 20170123 | libevt, libevtx<br>libwrc
 
 ## liblnk
 
 Version | Used by
 --- | ---
-20180312 | 
+20180405 | 
 
 ## libmdmp
 
 Version | Used by
 --- | ---
-20180313 | 
+20180402 | 
 
 ## libmsiecf
 
 Version | Used by
 --- | ---
-20180314 | 
+20180402 | 
 
 ## libnk2
 
 Version | Used by
 --- | ---
-20180213 | 
+20180402 | 
 
 ## libnsfdb
 
 Version | Used by
 --- | ---
-20180204 | 
+20180402 | 
 
 ## libolecf
 
 Version | Used by
 --- | ---
-20180218 | 
+20180402 | 
 
 ## libpff
 
 Version | Used by
 --- | ---
-20180205 | 
+20180402 | 
 
 ## libregf
 
 Version | Used by
 --- | ---
-20180219 | 
+20180402 | 
 20170130 | libevt, libevtx
 
 ## libscca
 
 Version | Used by
 --- | ---
-20180201 | 
+20180402 | 
 
 ## libwtcdb
 
 Version | Used by
 --- | ---
-20180210 | 
+20180402 | 
 
 # In-file formats
 
@@ -807,13 +786,14 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180204 | 
+20180402 | 
 20170304 | libesedb
 
 ## libwrc
 
 Version | Used by
 --- | ---
+20180402 | 
 20180124 | libevt, libevtx
 
 # File system formats
@@ -822,31 +802,31 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180128 | 
+20180402 | 
 
 ## libfsext
 
 Version | Used by
 --- | ---
-20180129 | 
+20180402 | 
 
 ## libfshfs
 
 Version | Used by
 --- | ---
-20180101 | 
+20180402 | 
 
 ## libfsntfs
 
 Version | Used by
 --- | ---
-20180101 | 
+20180402 | 
 
 ## libfsrefs
 
 Version | Used by
 --- | ---
-20180203 | 
+20180402 | 
 
 # Volume (system) formats
 
@@ -854,37 +834,37 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180119 | 
+20180402 | 
 
 ## libfvde
 
 Version | Used by
 --- | ---
-20180108 | 
+20180402 | 
 
 ## libluksde
 
 Version | Used by
 --- | ---
-20180130 | 
+20180402 | 
 
 ## libvshadow
 
 Version | Used by
 --- | ---
-20180131 | 
+20180403 | 
 
 ## libvslvm
 
 Version | Used by
 --- | ---
-20180112 | 
+20180403 | 
 
 ## libvsmbr
 
 Version | Used by
 --- | ---
-20180112 | 
+20180403 | 
 
 # Storage media image formats
 
@@ -892,64 +872,65 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180204 | 
+20180403 | 
 20140803 | libewf-legacy
 
 ## libhibr
 
 Version | Used by
 --- | ---
-20180130 | 
+20180403 | 
 
 ## libmodi
 
 Version | Used by
 --- | ---
-20180131 | 
+20180403 | 
 
 ## libodraw
 
 Version | Used by
 --- | ---
-20180123 | 
+20180403 | 
 20171105 | libewf<br>libewf-legacy
 
 ## libphdi
 
 Version | Used by
 --- | ---
-20180202 | 
+20180403 | 
 
 ## libqcow
 
 Version | Used by
 --- | ---
-20180107 | 
+20180403 | 
 
 ## libsmdev
 
 Version | Used by
 --- | ---
-20180204 | 
+20180403 | 
 20171112 | libewf<br>libewf-legacy
 
 ## libsmraw
 
 Version | Used by
 --- | ---
+20180403 | 
 20180123 | libewf<br>libewf-legacy
 
 ## libvhdi
 
 Version | Used by
 --- | ---
-20180128 | 
+20180403 | 
 
 ## libvmdk
 
 Version | Used by
 --- | ---
-20180128 | 
+20180403 | 
 
 # Utility libraries
 
@@ -957,21 +938,20 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20180117 | 
-20171007 | libsigscan<br>libcreg, libevt, libevtx, libnk2<br>libwrc<br>libfsclfs, libfshfs, libfsntfs, libfsrefs<br>libbde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libodraw, libphdi, libqcow, libvhdi
-20170123 | libagdb, libesedb, libexe, liblnk, libmdmp, libmsiecf, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libfsext<br>libfvde<br>libhibr, libmodi, libsmraw, libvmdk<br>libewf-legacy
+20180403 | 
+20170123 | libsigscan<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs<br>libbde, libfvde, libluksde, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmraw, libvhdi, libvmdk<br>libewf-legacy
 
 ## libsigscan
 
 Version | Used by
 --- | ---
-20180204 | 
+20180403 | 
 
 ## libtableau
 
 Version | Used by
 --- | ---
-20180205 | 
+20180404 | 
 
 # Legacy projects
 
