@@ -143,7 +143,9 @@ Project | Description | [Travis-CI](https://travis-ci.com/) | [AppVeyor](https:/
 
 # Knowledge base projects
 
-* [esedb-kb](https://github.com/libyal/esedb-kb); Extensible Storage Engine (ESE) Database File Knowledge Base
-* [olecf-kb](https://github.com/libyal/olecf-kb); OLE Compound File (OLECF) Knowledge Base
-* [winevt-kb](https://github.com/libyal/winevt-kb); Windows Event Log Knowledge Base
-* [winreg-kb](https://github.com/libyal/winreg-kb); Windows Registry Knowledge Base
+Project | Description | [Travis-CI](https://travis-ci.com/) | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
+--- | --- | --- | --- | ---
+[esedb-kb](https://github.com/libyal/esedb-kb) | Extensible Storage Engine (ESE) Database File Knowledge Base | [![Build status](https://travis-ci.com/libyal/esedb-kb.svg?branch=master)](https://travis-ci.com/libyal/esedb-kb) | |
+[olecf-kb](https://github.com/libyal/olecf-kb) | OLE Compound File (OLECF) Knowledge Base | [![Build status](https://travis-ci.com/libyal/olecf-kb.svg?branch=master)](https://travis-ci.com/libyal/olecf-kb) | |
+[winevt-kb](https://github.com/libyal/winevt-kb) | Windows Event Log Knowledge Base | [![Build status](https://travis-ci.com/libyal/winevt-kb.svg?branch=master)](https://travis-ci.com/libyal/winevt-kb) | |
+[winreg-kb](https://github.com/libyal/winreg-kb) | Windows Registry Knowledge Base | [![Build status](https://travis-ci.com/libyal/winreg-kb.svg?branch=master)](https://travis-ci.com/libyal/winreg-kb) | |
