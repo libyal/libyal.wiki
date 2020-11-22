@@ -476,29 +476,29 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20201013 | 
+20201121 | 
 20200509 | libbfio, libsigscan<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libgzipf, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsapfs, libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs, libfsxfs<br>libbde, libfvde, libluksde, libvsgpt, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted, libewf-legacy
 
 ## libcdatetime
 
 Version | Used by
 --- | ---
-20201014 | 
+20201121 | 
 20200426 | libuna<br>libewf<br>libewf-legacy
 
 ## libcdirectory
 
 Version | Used by
 --- | ---
-20201015 | 
+20201122 | 
 20200702 | libevt, libevtx<br>libmodi, libphdi
 
 ## libcerror
 
 Version | Used by
 --- | ---
-20201121 | 
-20200615 | libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify, libcsplit<br>libuna<br>libcdirectory, libcfile, libcpath<br>libbfio, libsigscan<br>libfcache, libfcrypto, libfdata, libfdatetime, libfguid, libfmapi, libfole, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libgzipf, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsapfs, libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs, libfsxfs<br>libbde, libfvde, libluksde, libvsgpt, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted, libewf-legacy, libtableau
+20201121 | libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify<br>libcdirectory
+20200615 | libcsplit<br>libuna<br>libcfile, libcpath<br>libbfio, libsigscan<br>libfcache, libfcrypto, libfdata, libfdatetime, libfguid, libfmapi, libfole, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libcaes, libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libgzipf, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libmapidb, libwrc<br>libfsapfs, libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs, libfsxfs<br>libbde, libfvde, libluksde, libvsgpt, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted, libewf-legacy, libtableau
 20180102 | libcsystem
 
 ## libcfile
@@ -512,7 +512,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20201017 | 
+20201122 | 
 20200913 | libcdirectory, libcfile, libcpath<br>libsigscan<br>libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libgzipf, liblnk, libmsiecf, libnk2, libolecf, libregf, libscca, libwtcdb<br>libwrc<br>libfsapfs, libfsclfs, libfsext, libfshfs, libfsntfs, libfsxfs<br>libbde, libvshadow<br>libewf, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted, libewf-legacy
 20200428 | libuna<br>libbfio<br>libmdmp, libnsfdb, libpff<br>libfsrefs<br>libfvde, libluksde, libvsgpt, libvslvm, libvsmbr<br>libhibr<br>libtableau
 20170105 | libcsystem
@@ -521,7 +521,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20201020 | 
+20201122 | 
 20200913 | libcfile<br>libsigscan<br>libfdata, libfmapi, libfplist, libftxf, libftxr, libfusn, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libgzipf, liblnk, libmsiecf, libnk2, libolecf, libregf, libscca, libwtcdb<br>libwrc<br>libfsapfs, libfsclfs, libfsext, libfshfs, libfsntfs, libfsxfs<br>libbde, libvshadow<br>libewf, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted, libewf-legacy
 20200627 | libuna<br>libbfio<br>libmdmp, libnsfdb, libpff<br>libmapidb<br>libfsrefs<br>libfvde, libluksde, libvsgpt, libvslvm, libvsmbr<br>libhibr<br>libtableau
 20180102 | libcsystem
@@ -544,7 +544,7 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20201011 | 
+20201121 | 
 20200508 | libcdata<br>libbfio, libsigscan<br>libfcache, libfdata, libfmapi, libfplist, libfvalue, libfwevt, libfwnt, libfwps, libfwsi<br>libhmac<br>libagdb, libcreg, libesedb, libevt, libevtx, libexe, libgzipf, liblnk, libmdmp, libmsiecf, libnk2, libnsfdb, libolecf, libpff, libregf, libscca, libwtcdb<br>libwrc<br>libfsapfs, libfsclfs, libfsext, libfshfs, libfsntfs, libfsrefs, libfsxfs<br>libbde, libfvde, libluksde, libvsgpt, libvshadow, libvslvm, libvsmbr<br>libewf, libhibr, libmodi, libodraw, libphdi, libqcow, libsmdev, libsmraw, libvhdi, libvmdk<br>assorted, libewf-legacy, libtableau
 
 # Data formats
@@ -1010,25 +1010,25 @@ Version | Used by
 
 Version | Used by
 --- | ---
-20201121 | libcerror
+20201121 | libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify<br>libcdirectory
 
 ## pkgbuild.sh
 
 Version | Used by
 --- | ---
-20201121 | libcerror
+20201121 | libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify<br>libcdirectory
 
 ## runtests.sh
 
 Version | Used by
 --- | ---
-20201121 | libcerror
+20201121 | libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify<br>libcdirectory
 
 ## syncsharedlibs.sh
 
 Version | Used by
 --- | ---
-20201121 | libcerror
+20201121 | libcerror, libcthreads<br>libcdata, libcdatetime, libclocale, libcnotify<br>libcdirectory
 
 ## test_library.ps1
 
