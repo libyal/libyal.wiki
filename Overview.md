@@ -149,4 +149,4 @@ Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov]
 [esedb-kb](https://github.com/libyal/esedb-kb/wiki/) | Extensible Storage Engine (ESE) Database File Knowledge Base | | | 
 [olecf-kb](https://github.com/libyal/olecf-kb/wiki/) | OLE Compound File (OLECF) Knowledge Base | | | 
 [winevt-kb](https://github.com/libyal/winevt-kb/wiki/) | Windows Event Log Knowledge Base | | | 
-[winreg-kb](https://github.com/libyal/winreg-kb/wiki/) | Windows Registry Knowledge Base | | | 
+[winreg-kb](https://github.com/libyal/winreg-kb/wiki/) | Windows Registry Knowledge Base | ![test_docker](https://github.com/libyal/winreg-kb/workflows/test_docker/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/6ur5j81a32i1tuyc?svg=true)](https://ci.appveyor.com/project/joachimmetz/winreg-kb) | [![codecov](https://codecov.io/gh/libyal/winreg-kb/branch/master/graph/badge.svg)](https://codecov.io/gh/libyal/winreg-kb)
