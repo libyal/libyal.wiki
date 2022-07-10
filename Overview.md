@@ -132,8 +132,6 @@ Projects that will be discontinued.
 
 Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
 --- | --- | --- | --- | ---
-[libcstring](https://github.com/libyal/libcstring/wiki/) | string functions | | [![Build status](https://ci.appveyor.com/api/projects/status/6h3fpaj6qaj9hdqi?svg=true)](https://ci.appveyor.com/project/libyal/libcstring) | [![codecov](https://codecov.io/gh/libyal/libcstring/branch/main/graph/badge.svg)](https://codecov.io/gh/libyal/libcstring)
-[libcsystem](https://github.com/libyal/libcsystem/wiki/) | system functions | | [![Build status](https://ci.appveyor.com/api/projects/status/spngmadkmelp7jil?svg=true)](https://ci.appveyor.com/project/libyal/libcsystem) | [![codecov](https://codecov.io/gh/libyal/libcsystem/branch/main/graph/badge.svg)](https://codecov.io/gh/libyal/libcsystem)
 [libewf-legacy](https://github.com/libyal/libewf-legacy/wiki/) | Expert Witness Compression Format (EWF) image format | ![build](https://github.com/libyal/libewf-legacy/workflows/build/badge.svg?event=push) | [![Build status](https://ci.appveyor.com/api/projects/status/h3158scqgp8be55v?svg=true)](https://ci.appveyor.com/project/libyal/libewf-legacy) | [![codecov](https://codecov.io/gh/libyal/libewf-legacy/branch/main/graph/badge.svg)](https://codecov.io/gh/libyal/libewf-legacy)
 
 # Non-library projects
