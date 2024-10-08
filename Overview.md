@@ -146,6 +146,7 @@ Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov]
 [dtfabric](https://github.com/libyal/dtfabric) | Data type and structure management | |
 [dtformats](https://github.com/libyal/dtformats) | Collection of data formats | |
 [ReviveIt (revit)](https://github.com/libyal/reviveit) | Proof of concept file carver that uses Smart Carving | |
+[vstools](https://github.com/libyal/vstools) | Visual Studio tools for the libyal projects | |
 
 # Knowledge base projects
 
