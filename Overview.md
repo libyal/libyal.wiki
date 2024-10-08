@@ -140,9 +140,12 @@ Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov]
 
 # Non-library projects
 
-* [assorted](https://github.com/libyal/assorted); Assorted documentation, scripts and tools
-* [dtfabric](https://github.com/libyal/dtfabric); Data type and structure management
-* [ReviveIt (revit)](https://github.com/libyal/reviveit); Proof of concept file carver that uses Smart Carving
+Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
+--- | --- | --- | --- | ---
+[assorted](https://github.com/libyal/assorted) | Assorted documentation, scripts and tools | |
+[dtfabric](https://github.com/libyal/dtfabric) | Data type and structure management | |
+[dtformats](https://github.com/libyal/dtformats) | Collection of data formats | |
+[ReviveIt (revit)](https://github.com/libyal/reviveit) | Proof of concept file carver that uses Smart Carving | |
 
 # Knowledge base projects
 
