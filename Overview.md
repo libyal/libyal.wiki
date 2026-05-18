@@ -143,10 +143,10 @@ Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov]
 Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
 --- | --- | --- | --- | ---
 [assorted](https://github.com/libyal/assorted) | Assorted documentation, scripts and tools | |
-[dtfabric](https://github.com/libyal/dtfabric) | Data type and structure management | |
-[dtformats](https://github.com/libyal/dtformats) | Collection of data formats | |
+[dtfabric](https://github.com/libyal/dtfabric) | Data type and structure management | ![test_tox](https://github.com/libyal/dtfabric/workflows/test_tox/badge.svg) |
+[dtformats](https://github.com/libyal/dtformats) | Collection of data formats | ![test_tox](https://github.com/libyal/dtformats/workflows/test_tox/badge.svg) |
 [ReviveIt (revit)](https://github.com/libyal/reviveit) | Proof of concept file carver that uses Smart Carving | |
-[vstools](https://github.com/libyal/vstools) | Visual Studio tools for the libyal projects | |
+[vstools](https://github.com/libyal/vstools) | Visual Studio tools for the libyal projects | ![test_tox](https://github.com/libyal/vstools/workflows/test_tox/badge.svg) |
 
 # Knowledge base projects
 
