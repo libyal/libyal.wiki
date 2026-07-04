@@ -147,11 +147,11 @@ Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov]
 
 # Python projects
 
-Project | Description | Status | [AppVeyor](https://ci.appveyor.com) | [Codecov](https://codecov.io/)
---- | --- | --- | --- | ---
-[dtfabric](https://github.com/libyal/dtfabric) | Data type and structure management | ![test_tox](https://github.com/libyal/dtfabric/workflows/test_tox/badge.svg) | |
-[dtformats](https://github.com/libyal/dtformats) | Collection of data formats | ![test_tox](https://github.com/libyal/dtformats/workflows/test_tox/badge.svg) | [![Build status](https://ci.appveyor.com/api/projects/status/dtwmbrwm5buk7dvl?svg=true)](https://ci.appveyor.com/project/libyal/dtformats) |
-[vstools](https://github.com/libyal/vstools) | Visual Studio tools for the libyal projects | ![test_tox](https://github.com/libyal/vstools/workflows/test_tox/badge.svg) | |
+Project | Description | Status | [Codecov](https://codecov.io/)
+--- | --- | --- | --- 
+[dtfabric](https://github.com/libyal/dtfabric) | Data type and structure management | ![test_tox](https://github.com/libyal/dtfabric/workflows/test_tox/badge.svg) |
+[dtformats](https://github.com/libyal/dtformats) | Collection of data formats | ![test_tox](https://github.com/libyal/dtformats/workflows/test_tox/badge.svg) |
+[vstools](https://github.com/libyal/vstools) | Visual Studio tools for the libyal projects | ![test_tox](https://github.com/libyal/vstools/workflows/test_tox/badge.svg) |
 
 ## Knowledge base projects
 
